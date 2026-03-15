@@ -21,14 +21,185 @@ export const layoutPages: LayoutPage[] = [
       {
         id: "v1-original",
         name: "Version A — Classic Hotel",
-        description: "Faithful recreation of the original wireframe layout with a traditional hospitality feel. Full-width hero, icon grid amenities, content slider, awards ribbon, zigzag accessibility section, services grid, and FAQ accordion.",
+        description: "Faithful recreation with full-width hero, icon grid amenities, content slider, awards ribbon, zigzag accessibility, services grid, and FAQ accordion.",
         tags: ["Traditional", "Full-width Hero", "Icon Grid", "Slider"],
       },
       {
         id: "v2-modern",
         name: "Version B — Modern Boutique",
-        description: "A reimagined layout with a split-screen hero, card-based amenities, horizontal scroll gallery, stacked awards, side-by-side accessibility, masonry services grid, and inline FAQ.",
+        description: "Reimagined with split-screen hero, card-based amenities, horizontal scroll gallery, stacked awards, masonry services grid, and inline FAQ.",
         tags: ["Modern", "Split Hero", "Card Layout", "Masonry"],
+      },
+    ],
+  },
+  {
+    id: "contact-location",
+    pageName: "Contact & Location",
+    sourceUrl: "https://maple-2024.web4cms.milestoneinternet.info/contact-location",
+    versions: [
+      {
+        id: "v1-original",
+        name: "Version A — Classic",
+        description: "Two-column layout with map placeholder and contact form side by side. Department contacts in accordion below. Hero banner with overlay title.",
+        tags: ["Two-Column", "Contact Form", "Accordion", "Map"],
+      },
+      {
+        id: "v2-modern",
+        name: "Version B — Modern",
+        description: "Clean editorial layout with department contact cards, inline map, and a streamlined form. No hero — content-first approach.",
+        tags: ["Modern", "Card Grid", "Content-First", "Minimal"],
+      },
+    ],
+  },
+  {
+    id: "our-story",
+    pageName: "Our Story",
+    sourceUrl: "https://maple-2024.web4cms.milestoneinternet.info/our-story",
+    versions: [
+      {
+        id: "v1-original",
+        name: "Version A — Classic",
+        description: "Hero banner, tab-based timeline with year buttons, and a vertical timeline with alternating image/text blocks.",
+        tags: ["Timeline", "Tabs", "Alternating Layout", "Hero"],
+      },
+      {
+        id: "v2-modern",
+        name: "Version B — Modern",
+        description: "Split-screen intro with large serif headings, then a clean milestone section with alternating image/text and oversized year numbers.",
+        tags: ["Modern", "Split Intro", "Milestones", "Serif"],
+      },
+    ],
+  },
+  {
+    id: "faqs",
+    pageName: "FAQs",
+    sourceUrl: "https://maple-2024.web4cms.milestoneinternet.info/faqs",
+    versions: [
+      {
+        id: "v1-original",
+        name: "Version A — Classic",
+        description: "Sidebar navigation with category filters, search bar, and accordion FAQ list. Category labels on each question. Hero banner header.",
+        tags: ["Sidebar Nav", "Search", "Categories", "Accordion"],
+      },
+      {
+        id: "v2-modern",
+        name: "Version B — Modern",
+        description: "Centered layout with pill-style category tabs, minimal accordion, and a 'Still have questions?' CTA section. No hero — clean and focused.",
+        tags: ["Modern", "Pill Tabs", "Centered", "CTA Block"],
+      },
+    ],
+  },
+  {
+    id: "pet-friendly",
+    pageName: "Pet Friendly",
+    sourceUrl: "https://maple-2024.web4cms.milestoneinternet.info/pet-friendly",
+    versions: [
+      {
+        id: "v1-original",
+        name: "Version A — Classic",
+        description: "Hero banner, intro text, policy cards in grid, zigzag image/guidelines section, and pet FAQ accordion.",
+        tags: ["Hero Banner", "Policy Cards", "Zigzag", "FAQ"],
+      },
+      {
+        id: "v2-modern",
+        name: "Version B — Modern",
+        description: "Split-screen hero with pet icon badge, policy stats cards, image/checklist guidelines, and minimal FAQ section.",
+        tags: ["Modern", "Split Hero", "Stats Cards", "Checklist"],
+      },
+    ],
+  },
+  {
+    id: "accessibility",
+    pageName: "Accessibility",
+    sourceUrl: "https://maple-2024.web4cms.milestoneinternet.info/accessibility",
+    versions: [
+      {
+        id: "v1-original",
+        name: "Version A — Classic",
+        description: "Hero banner with icon, intro text, accordion-based feature categories, and a contact CTA section.",
+        tags: ["Hero Banner", "Accordion", "CTA", "Categories"],
+      },
+      {
+        id: "v2-modern",
+        name: "Version B — Modern",
+        description: "Dark hero section with icon badge, then a 2x2 card grid showing accessibility features by category. Clean and scannable.",
+        tags: ["Modern", "Dark Hero", "Card Grid", "Scannable"],
+      },
+    ],
+  },
+  {
+    id: "email-offers",
+    pageName: "Email Offers",
+    sourceUrl: "https://maple-2024.web4cms.milestoneinternet.info/email-offers",
+    versions: [
+      {
+        id: "v1-original",
+        name: "Version A — Classic",
+        description: "Hero banner, centered signup form with icon, and a 4-column subscriber benefits grid below.",
+        tags: ["Hero Banner", "Centered Form", "Benefits Grid"],
+      },
+      {
+        id: "v2-modern",
+        name: "Version B — Modern",
+        description: "Full-height split-screen with signup form on the left and lifestyle image on the right. Benefits cards below.",
+        tags: ["Modern", "Split Screen", "Full Height", "Cards"],
+      },
+    ],
+  },
+  {
+    id: "business-travel",
+    pageName: "Business Travel",
+    sourceUrl: "https://maple-2024.web4cms.milestoneinternet.info/business-travel",
+    versions: [
+      {
+        id: "v1-original",
+        name: "Version A — Classic",
+        description: "Hero banner, intro text, icon-list business amenities, zigzag executive room section, and FAQ accordion.",
+        tags: ["Hero Banner", "Icon List", "Zigzag", "FAQ"],
+      },
+      {
+        id: "v2-modern",
+        name: "Version B — Modern",
+        description: "Split-screen hero with icon badge, 4-column services grid, image/checklist executive rooms, and corporate CTA.",
+        tags: ["Modern", "Split Hero", "Services Grid", "Checklist"],
+      },
+    ],
+  },
+  {
+    id: "spa",
+    pageName: "Spa",
+    sourceUrl: "https://maple-2024.web4cms.milestoneinternet.info/spa",
+    versions: [
+      {
+        id: "v1-original",
+        name: "Version A — Classic",
+        description: "Full hero image, intro text, 2x2 services grid with prices, 3-column package cards with booking, and FAQ accordion.",
+        tags: ["Hero Banner", "Services Grid", "Package Cards", "FAQ"],
+      },
+      {
+        id: "v2-modern",
+        name: "Version B — Modern",
+        description: "Split-screen hero, 4-column services with hover effects, dark-mode pricing section with featured package, and zigzag facilities.",
+        tags: ["Modern", "Split Hero", "Dark Pricing", "Hover Effects"],
+      },
+    ],
+  },
+  {
+    id: "golf",
+    pageName: "Golf",
+    sourceUrl: "https://maple-2024.web4cms.milestoneinternet.info/golf/golf",
+    versions: [
+      {
+        id: "v1-original",
+        name: "Version A — Classic",
+        description: "Hero banner, intro text, 2x2 course highlights grid, and 3-column experience cards with pricing and images.",
+        tags: ["Hero Banner", "Highlights Grid", "Experience Cards"],
+      },
+      {
+        id: "v2-modern",
+        name: "Version B — Modern",
+        description: "Cinematic full-bleed hero with gradient overlay, 4-column highlights, and hover-zoom experience gallery cards.",
+        tags: ["Modern", "Cinematic Hero", "Gradient Overlay", "Hover Zoom"],
       },
     ],
   },

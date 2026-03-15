@@ -98,8 +98,13 @@ Website Layout Catalog — a React + Vite frontend-only app for browsing and com
 - Catalog page at `/` shows all pages and their layout versions as browsable cards
 - Preview pages at `/preview/:pageId/:versionId` render full layout recreations
 - Layout data defined in `src/data/layouts.ts`
-- Layout components organized under `src/layouts/v1-original/` (Classic Hotel) and `src/layouts/v2-modern/` (Modern Boutique)
-- Each layout version has: Header, HeroSection, FeaturesGrid/Cards, ContentSlider/GalleryScroll, AwardsSection, AccessibilitySection, ServicesGrid/Masonry, FAQSection, Footer
+- Layout components organized under `src/layouts/` with shared wrappers in `src/layouts/shared/`
+- About & Amenities: `src/layouts/v1-original/` (Classic) and `src/layouts/v2-modern/` (Modern)
+- Additional pages each have `V1.tsx` and `V2.tsx` in their own folder:
+  - `contact-location/`, `our-story/`, `faqs/`, `pet-friendly/`
+  - `accessibility-page/`, `email-offers/`, `business-travel/`, `spa/`, `golf/`
+- Shared V1Layout and V2Layout wrappers handle header/footer reuse
+- 10 total pages x 2 versions each = 20 layout variations in the catalog
 - Uses lucide-react for icons, Tailwind CSS for styling
 - Preview toolbar allows switching between versions and linking back to original wireframe
 - No backend dependencies
