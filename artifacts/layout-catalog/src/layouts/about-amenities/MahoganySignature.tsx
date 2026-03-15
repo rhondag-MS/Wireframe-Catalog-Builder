@@ -11,12 +11,12 @@ const features = [
 ];
 
 const gallery = [
-  { image: "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800&h=1000&fit=crop&q=80", title: "Luxurious Suites", span: "row-span-2" },
-  { image: "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&h=500&fit=crop", title: "Rooftop Lounge", span: "" },
-  { image: "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800&h=500&fit=crop&q=80", title: "Wellness Center", span: "" },
-  { image: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&h=1000&fit=crop", title: "Accessible Rooms", span: "row-span-2" },
-  { image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&h=500&fit=crop", title: "Hotel Exterior", span: "" },
-  { image: "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&h=500&fit=crop&q=80", title: "Evening Views", span: "" },
+  { image: "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800&h=600&fit=crop&q=80", title: "Luxurious Suites" },
+  { image: "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&h=600&fit=crop", title: "Rooftop Lounge" },
+  { image: "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800&h=600&fit=crop&q=80", title: "Wellness Center" },
+  { image: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&h=600&fit=crop", title: "Accessible Rooms" },
+  { image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&h=600&fit=crop", title: "Hotel Exterior" },
+  { image: "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&h=600&fit=crop&q=80", title: "Evening Views" },
 ];
 
 const awards = [
@@ -65,7 +65,7 @@ export default function MahoganySignature() {
         </div>
       </section>
 
-      <section className="py-32 px-8">
+      <section className="py-20 px-8">
         <div className="max-w-5xl mx-auto text-center">
           <h2 className="text-4xl md:text-6xl font-bold tracking-tight mb-8">
             About <span className="text-white/30">&</span> Amenities
@@ -76,14 +76,13 @@ export default function MahoganySignature() {
         </div>
       </section>
 
-      <section className="px-4 pb-32">
+      <section className="px-4 pb-8">
         <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-4 auto-rows-[250px]">
-            {gallery.map((item, i) => (
+          <div className="grid grid-cols-3 grid-rows-2 gap-2 h-[600px]">
+            {gallery.map((item) => (
               <div
                 key={item.title}
-                className={`relative overflow-hidden group cursor-pointer ${item.span}`}
-                
+                className="relative overflow-hidden group cursor-pointer"
               >
                 <img src={item.image} alt={item.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
                 <div className="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-500" />
@@ -96,7 +95,7 @@ export default function MahoganySignature() {
         </div>
       </section>
 
-      <section className="py-32 px-8">
+      <section className="py-16 px-8">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-3xl font-bold mb-16 text-center">Amenities</h2>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8">
