@@ -100,7 +100,7 @@ Website Layout Catalog — a React + Vite frontend-only app for browsing and com
 - Layout data defined in `src/data/layouts.ts`
 - Layout components organized under `src/layouts/` with shared wrappers in `src/layouts/shared/`
 - About & Amenities has 6 design versions named after Milestone Signature themes in `src/layouts/about-amenities/`:
-  - `AspenSignature.tsx` — Dark navy header (#1B2A4A), "MADEUP HOTEL" left, 8 nav links, burnt-orange "BOOK YOUR STAY" CTA; 4-col footer; boutique storytelling body with numbered chapters
+  - `AspenSignature.tsx` — Dark navy header (#1B2A4A), "Hotel ESCAPE" serif logo left, 7 nav links (Our Hotel/Rooms/Specials/Meetings/Weddings/Explore Nearby/Gallery) + phone right, no CTA; dark olive green footer with Hotel Escape branding + address + social icons left, newsletter signup + red Submit button right, bottom nav bar; boutique storytelling body with numbered chapters
   - `MapleSignature.tsx` — Transparent overlay header on hero, "MADEUP hotel" Playfair serif left, 7 nav + phone + red "BOOK NOW" CTA; 4-col dark footer; classic resort luxury body
   - `MahoganySignature.tsx` — White header with hamburger menu + ROOMS/SPECIALS/GALLERY left, centered "Hotel Escape" serif logo, phone + dark green "BOOK NOW" CTA right, gold gradient line; immersive full-bleed hero; staggered 7-image grid
   - `RedwoodSignature.tsx` — White/95 backdrop header, "MADEUP Hotel" Playfair left, 7 nav links + 59°F + phone right (no CTA button); inline booking bar at hero bottom with gold "BOOK YOUR STAY"; minimalist body

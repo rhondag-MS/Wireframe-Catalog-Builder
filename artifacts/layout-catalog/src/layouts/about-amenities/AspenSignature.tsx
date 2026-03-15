@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Wifi, Car, Dumbbell, UtensilsCrossed, Waves, Accessibility, Award, ChevronDown, ArrowRight, Quote } from "lucide-react";
+import { Wifi, Car, Dumbbell, UtensilsCrossed, Waves, Accessibility, Award, ChevronDown, ArrowRight, Quote, Phone } from "lucide-react";
 
 const chapters = [
   {
@@ -48,20 +48,23 @@ export default function AspenSignature() {
 
   return (
     <div className="min-h-screen bg-[#FAF7F2]">
-      <header className="bg-[#1B2A4A]">
+      <header className="bg-[#1B2A4A] sticky top-12 z-50">
         <div className="max-w-7xl mx-auto px-8 h-16 flex items-center justify-between">
           <div className="text-white">
-            <span className="text-lg font-bold tracking-[0.15em] uppercase">MADEUP</span>
-            <span className="block text-[9px] tracking-[0.3em] text-white/60 -mt-1 uppercase">Hotel</span>
+            <span className="block text-[9px] tracking-[0.2em] text-white/60 uppercase" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Hotel</span>
+            <span className="text-2xl tracking-wide uppercase" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
+              Esc<span className="text-lg">A</span>pe
+            </span>
           </div>
-          <nav className="hidden md:flex items-center gap-6 text-[11px] text-white/80 tracking-wider uppercase">
-            {["Rooms", "Specials", "Gallery", "Dining", "Meetings", "Weddings", "Go Local", "Our Hotel"].map((item) => (
+          <nav className="hidden md:flex items-center gap-7 text-[12px] text-white/80">
+            {["Our Hotel", "Rooms", "Specials", "Meetings", "Weddings", "Explore Nearby", "Gallery"].map((item) => (
               <a key={item} href="#" className="hover:text-white transition">{item}</a>
             ))}
           </nav>
-          <button className="bg-[#C64A2C] text-white px-5 py-2 text-[11px] font-medium tracking-wider uppercase hover:bg-[#A83E24] transition">
-            Book Your Stay
-          </button>
+          <div className="flex items-center gap-1.5 text-white/80">
+            <Phone className="w-3.5 h-3.5" />
+            <span className="text-[13px]">888-666-1234</span>
+          </div>
         </div>
       </header>
 
@@ -177,29 +180,66 @@ export default function AspenSignature() {
         </div>
       </section>
 
-      <footer className="py-16 px-8 bg-[#1B2A4A] text-white">
-        <div className="max-w-7xl mx-auto">
-          <div className="grid md:grid-cols-4 gap-8 mb-10">
+      <footer className="bg-[#2D3B2D] text-white pt-14 pb-0">
+        <div className="max-w-5xl mx-auto px-8">
+          <div className="grid md:grid-cols-2 gap-12 mb-12">
             <div>
-              <span className="text-lg font-bold tracking-[0.15em] uppercase">MADEUP</span>
-              <span className="block text-[9px] tracking-[0.3em] text-white/50 -mt-1 uppercase">Hotel</span>
-              <p className="text-sm text-white/40 mt-4">123 Main Street, San Jose, CA 95113</p>
+              <div className="mb-6">
+                <span className="block text-[9px] tracking-[0.2em] text-white/50 uppercase" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Hotel</span>
+                <span className="text-3xl text-white/90" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Escape</span>
+              </div>
+              <p className="text-sm text-white/50 leading-relaxed mb-4">
+                322 Street Name, City, State 12345<br />
+                Reservations: 123-456-789<br />
+                Email: example@email.com
+              </p>
+              <div className="flex gap-4 text-white/50 text-sm">
+                <a href="#" className="hover:text-white transition">f</a>
+                <a href="#" className="hover:text-white transition">X</a>
+                <a href="#" className="hover:text-white transition">
+                  <svg className="w-4 h-4 inline" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" /></svg>
+                </a>
+                <a href="#" className="hover:text-white transition">P</a>
+                <a href="#" className="hover:text-white transition">
+                  <svg className="w-4 h-4 inline" fill="currentColor" viewBox="0 0 24 24"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0C.488 3.45.029 5.804 0 12c.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0C23.512 20.55 23.971 18.196 24 12c-.029-6.185-.484-8.549-4.385-8.816zM9 16V8l8 3.993L9 16z" /></svg>
+                </a>
+              </div>
             </div>
             <div>
-              <h4 className="text-xs font-semibold uppercase tracking-wider mb-4 text-white/60">Quick Links</h4>
-              <div className="space-y-2">{["Rooms", "Specials", "Gallery", "Dining"].map((l) => <a key={l} href="#" className="block text-sm text-white/40 hover:text-white transition">{l}</a>)}</div>
-            </div>
-            <div>
-              <h4 className="text-xs font-semibold uppercase tracking-wider mb-4 text-white/60">Explore</h4>
-              <div className="space-y-2">{["Meetings", "Weddings", "Go Local", "Our Hotel"].map((l) => <a key={l} href="#" className="block text-sm text-white/40 hover:text-white transition">{l}</a>)}</div>
-            </div>
-            <div>
-              <h4 className="text-xs font-semibold uppercase tracking-wider mb-4 text-white/60">Contact</h4>
-              <p className="text-sm text-white/40">Reservations: 123-456-7890</p>
-              <p className="text-sm text-white/40 mt-1">info@madeuphotel.com</p>
+              <h3 className="text-xl italic text-white/90 mb-6 leading-snug" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
+                Subscribe To Receive Our Latest News And Information
+              </h3>
+              <div className="flex gap-3 mb-4">
+                <input type="text" placeholder="NAME" className="flex-1 bg-white/10 border border-white/20 text-white/80 text-sm py-2.5 px-3 placeholder:text-white/30 outline-none focus:border-white/40" />
+                <input type="email" placeholder="EMAIL ADDRESS" className="flex-1 bg-white/10 border border-white/20 text-white/80 text-sm py-2.5 px-3 placeholder:text-white/30 outline-none focus:border-white/40" />
+              </div>
+              <div className="flex flex-col gap-2 text-[11px] text-white/50 mb-4">
+                <label className="flex items-center gap-2 cursor-pointer">
+                  <input type="checkbox" className="w-3.5 h-3.5" />
+                  I Have Read And Agree To The Privacy Policy
+                </label>
+                <label className="flex items-center gap-2 cursor-pointer">
+                  <input type="checkbox" className="w-3.5 h-3.5" />
+                  Yes, I Would Like To Receive Emails With Exclusive Specials And Offers.
+                </label>
+              </div>
+              <div className="flex items-center justify-between">
+                <button className="bg-[#C64A2C] text-white px-6 py-2 text-[12px] font-semibold tracking-wider hover:bg-[#A83E24] transition">
+                  Submit
+                </button>
+                <a href="#" className="text-[11px] text-white/50 flex items-center gap-1 hover:text-white transition">
+                  Get Notifications 🔔
+                </a>
+              </div>
             </div>
           </div>
-          <div className="border-t border-white/10 pt-6 text-center text-xs text-white/30">&copy; 2025 Madeup Hotel. All rights reserved.</div>
+        </div>
+        <div className="border-t border-white/10">
+          <div className="max-w-5xl mx-auto px-8 py-4 flex flex-wrap items-center justify-center gap-6 text-[11px] text-white/40 tracking-wider uppercase">
+            {["Contact", "Press", "Blog", "FAQs", "Event Calendar", "Privacy Policy", "Accessibility", "Sitemap"].map((l) => (
+              <a key={l} href="#" className="hover:text-white transition">{l}</a>
+            ))}
+          </div>
         </div>
       </footer>
     </div>
