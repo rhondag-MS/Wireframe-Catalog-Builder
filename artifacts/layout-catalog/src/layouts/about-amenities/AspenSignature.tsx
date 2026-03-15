@@ -96,34 +96,39 @@ export default function AspenSignature() {
       {chapters.map((ch, i) => (
         <section key={ch.number} className="py-24 px-8">
           <div className="max-w-6xl mx-auto">
-            <div className={`grid lg:grid-cols-2 gap-16 items-center ${i % 2 === 1 ? "" : ""}`}>
+            <div className={`grid lg:grid-cols-2 gap-16 items-center`}>
               <div className={i % 2 === 1 ? "lg:order-2" : ""}>
                 <img src={ch.image} alt={ch.title} className="w-full h-[450px] object-cover" />
               </div>
               <div className={i % 2 === 1 ? "lg:order-1" : ""}>
                 <span className="text-6xl font-bold text-[#E8E0D4]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{ch.number}</span>
                 <h2 className="text-3xl text-[#2C2418] mt-2 mb-6" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{ch.title}</h2>
-                <p className="text-[#8B7355] leading-relaxed text-lg">{ch.body}</p>
+                <p className="text-[#8B7355] leading-relaxed text-lg mb-6">{ch.body}</p>
+                <a href="#" className="inline-flex items-center gap-2 text-[#8B7355] text-sm tracking-wider uppercase hover:text-[#2C2418] transition">
+                  Learn More <ArrowRight className="w-4 h-4" />
+                </a>
               </div>
             </div>
           </div>
         </section>
       ))}
 
-      <section className="py-24 px-8 bg-[#2C2418] text-white">
+      <div className="h-32 bg-gradient-to-b from-[#FAF7F2] to-[#E8F0ED]" />
+
+      <section className="py-24 px-8 bg-[#E8F0ED]">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
-            <p className="text-[#C4A87C] text-sm tracking-[0.3em] uppercase mb-4">What We Offer</p>
-            <h2 className="text-3xl" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Amenities & Services</h2>
+            <p className="text-[#8B7355] text-sm tracking-[0.3em] uppercase mb-4">What We Offer</p>
+            <h2 className="text-3xl text-[#2C2418]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Amenities & Services</h2>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
             {amenityGroups.map((group) => (
               <div key={group.category}>
-                <h3 className="text-lg font-bold text-[#C4A87C] mb-4 tracking-wider uppercase" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{group.category}</h3>
+                <h3 className="text-lg font-bold text-[#2C2418] mb-4 tracking-wider uppercase" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{group.category}</h3>
                 <ul className="space-y-2">
                   {group.items.map((item) => (
-                    <li key={item} className="text-sm text-white/60 flex items-center gap-2">
-                      <span className="w-1 h-1 bg-[#C4A87C] rounded-full" />{item}
+                    <li key={item} className="text-sm text-[#5A6B5A] flex items-center gap-2">
+                      <span className="w-1 h-1 bg-[#8B7355] rounded-full" />{item}
                     </li>
                   ))}
                 </ul>
@@ -132,6 +137,8 @@ export default function AspenSignature() {
           </div>
         </div>
       </section>
+
+      <div className="h-32 bg-gradient-to-b from-[#E8F0ED] to-[#FAF7F2]" />
 
       <section className="py-24 px-8">
         <div className="max-w-4xl mx-auto">
@@ -142,7 +149,7 @@ export default function AspenSignature() {
           <div className="grid sm:grid-cols-2 gap-4">
             {awards.map((a) => (
               <div key={a.name} className="flex items-center gap-4 p-4 border border-[#E8E0D4]">
-                <Award className="w-6 h-6 text-[#C4A87C]" />
+                <Award className="w-6 h-6 text-[#8B7355]" />
                 <div>
                   <p className="text-sm font-medium text-[#2C2418]">{a.name}</p>
                   <p className="text-xs text-[#8B7355]">{a.year}</p>
@@ -153,32 +160,66 @@ export default function AspenSignature() {
         </div>
       </section>
 
-      <section className="py-24 px-8 bg-[#F3EDE4]">
+      <div className="h-32 bg-gradient-to-b from-[#FAF7F2] to-[#E8F0ED]" />
+
+      <section className="py-24 px-8 bg-[#E8F0ED]">
         <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
           <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=700&h=500&fit=crop" alt="Accessible" className="w-full h-[350px] object-cover" />
           <div>
-            <Accessibility className="w-8 h-8 text-[#C4A87C] mb-4" />
+            <Accessibility className="w-8 h-8 text-[#8B7355] mb-4" />
             <h2 className="text-3xl text-[#2C2418] mb-6" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Every Guest Matters</h2>
-            <p className="text-[#8B7355] leading-relaxed">
+            <p className="text-[#5A6B5A] leading-relaxed">
               Accessibility isn't an afterthought — it's woven into our story. ADA-compliant rooms,
               trained staff, and thoughtful design ensure every guest feels welcomed and valued.
             </p>
+            <a href="#" className="inline-flex items-center gap-2 text-[#8B7355] text-sm tracking-wider uppercase mt-6 hover:text-[#2C2418] transition">
+              Learn More <ArrowRight className="w-4 h-4" />
+            </a>
           </div>
         </div>
       </section>
 
-      <section className="py-24 px-8">
+      <div className="h-32 bg-gradient-to-b from-[#E8F0ED] to-[#FAF7F2]" />
+
+      <section className="py-16 px-8">
         <div className="max-w-3xl mx-auto">
-          <h2 className="text-3xl text-center text-[#2C2418] mb-12" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Common Questions</h2>
+          <h2 className="text-3xl text-center text-[#2C2418] mb-2" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>View Traveler Insights</h2>
+          <div className="flex justify-center mb-12">
+            <ChevronDown className="w-5 h-5 text-[#8B7355]" />
+          </div>
           {faqs.map((faq, i) => (
             <div key={i} className="border-b border-[#E8E0D4]">
               <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full flex items-center justify-between py-5 text-left">
-                <span className="text-[#2C2418]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{faq.question}</span>
+                <span className="text-[#2C2418] text-lg" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{faq.question}</span>
                 <ChevronDown className={`w-5 h-5 text-[#8B7355] transition-transform ${openFaq === i ? "rotate-180" : ""}`} />
               </button>
-              {openFaq === i && <p className="pb-5 text-[#8B7355] text-sm leading-relaxed">{faq.answer}</p>}
+              {openFaq === i && (
+                <div className="pb-6">
+                  <p className="text-[#5A6B5A] text-sm leading-relaxed mb-4">{faq.answer}</p>
+                  <a href="#" className="inline-flex items-center gap-2 text-[#8B7355] text-sm tracking-wider uppercase hover:text-[#2C2418] transition">
+                    Learn More <ArrowRight className="w-4 h-4" />
+                  </a>
+                </div>
+              )}
             </div>
           ))}
+        </div>
+      </section>
+
+      <div className="h-16 bg-gradient-to-b from-[#FAF7F2] to-[#E8F0ED]" />
+
+      <section className="bg-[#E8F0ED] py-4 px-8 sticky bottom-0 z-40 border-t border-[#D0DDD8]">
+        <div className="max-w-5xl mx-auto flex items-center justify-between">
+          <div className="flex items-center gap-8 text-[11px] text-gray-600">
+            <div><span className="text-gray-400 block text-[10px]">Arrival</span><span className="text-gray-700 font-medium">May 2, 2023</span></div>
+            <div><span className="text-gray-400 block text-[10px]">Departure</span><span className="text-gray-700 font-medium">May 3, 2023</span></div>
+            <div><span className="text-gray-400 block text-[10px]">Rooms</span><span className="text-gray-700 font-medium">1</span></div>
+            <div><span className="text-gray-400 block text-[10px]">Adults</span><span className="text-gray-700 font-medium">2</span></div>
+            <div><span className="text-gray-400 block text-[10px]">Children</span><span className="text-gray-700 font-medium">0</span></div>
+          </div>
+          <button className="bg-[#C64A2C] text-white px-6 py-2.5 text-[12px] font-semibold tracking-wider uppercase hover:bg-[#A83E24] transition">
+            Book Now
+          </button>
         </div>
       </section>
 
