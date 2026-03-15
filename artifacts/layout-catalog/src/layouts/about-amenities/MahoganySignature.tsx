@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Wifi, Car, Dumbbell, UtensilsCrossed, Waves, Accessibility, Award, ChevronDown, ArrowDown } from "lucide-react";
+import { Wifi, Car, Dumbbell, UtensilsCrossed, Waves, Accessibility, Award, ChevronDown, ArrowDown, Menu, Phone } from "lucide-react";
 
 const features = [
   { icon: Wifi, title: "WiFi", description: "High-speed internet throughout" },
@@ -39,22 +39,29 @@ export default function MahoganySignature() {
 
   return (
     <div className="min-h-screen bg-black text-white">
-      <header className="fixed top-12 left-0 right-0 z-50">
-        <div className="bg-[#1a1a2e]/90 backdrop-blur-sm">
-          <div className="max-w-7xl mx-auto px-8 h-14 flex items-center justify-between">
-            <div className="flex items-center gap-6">
-              <button className="text-white/80 text-[11px] tracking-widest uppercase hover:text-white transition">Menu</button>
-              <span className="text-white/60 text-[11px]">123.456.7890</span>
+      <header className="fixed top-12 left-0 right-0 z-50 bg-white">
+        <div className="max-w-7xl mx-auto px-8 h-16 flex items-center justify-between">
+          <div className="flex items-center gap-6">
+            <Menu className="w-5 h-5 text-gray-700 cursor-pointer" />
+            {["ROOMS", "SPECIALS", "GALLERY"].map((item) => (
+              <a key={item} href="#" className="text-[13px] text-gray-700 tracking-wider hover:text-gray-900 transition">{item}</a>
+            ))}
+          </div>
+          <div className="absolute left-1/2 -translate-x-1/2 text-center">
+            <span className="block text-[9px] tracking-[0.25em] text-gray-500 uppercase">Hotel</span>
+            <span className="text-2xl tracking-wide text-gray-800" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Escape</span>
+          </div>
+          <div className="flex items-center gap-5">
+            <div className="flex items-center gap-1.5 text-gray-600">
+              <Phone className="w-3.5 h-3.5" />
+              <span className="text-[13px]">123-456-7890</span>
             </div>
-            <div className="text-white text-center">
-              <span className="text-lg tracking-[0.2em]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>MADEUP</span>
-              <span className="block text-[8px] tracking-[0.35em] text-white/50 -mt-1" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>hotel</span>
-            </div>
-            <button className="bg-[#9B8A4C] text-white px-5 py-2 text-[11px] font-medium tracking-wider uppercase hover:bg-[#8A7A3F] transition">
-              Reservations
+            <button className="bg-[#2D3B2D] text-white px-5 py-2 text-[12px] font-semibold tracking-wider uppercase hover:bg-[#243024] transition">
+              Book Now
             </button>
           </div>
         </div>
+        <div className="h-px bg-gradient-to-r from-transparent via-[#C4A86C] to-transparent" />
       </header>
 
       <section className="h-screen relative flex items-end">
@@ -168,18 +175,27 @@ export default function MahoganySignature() {
         </div>
       </section>
 
-      <footer className="py-16 px-8 border-t border-white/10">
-        <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
-          <div className="text-center md:text-left">
-            <span className="text-sm tracking-[0.2em] text-white/60" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>MADEUP</span>
-            <span className="block text-[8px] tracking-[0.35em] text-white/30" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>hotel</span>
+      <footer className="bg-[#1a1a1a] py-16 px-8 border-t border-white/10">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-10">
+            <span className="block text-[9px] tracking-[0.25em] text-white/40 uppercase">Hotel</span>
+            <span className="text-xl tracking-wide text-white/70" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Escape</span>
           </div>
-          <div className="flex items-center gap-6 text-xs text-white/30">
-            <a href="#" className="hover:text-white transition">Privacy</a>
-            <a href="#" className="hover:text-white transition">Terms</a>
-            <a href="#" className="hover:text-white transition">Sitemap</a>
+          <div className="flex flex-wrap justify-center gap-8 text-[11px] text-white/30 tracking-wider uppercase mb-10">
+            {["Rooms", "Specials", "Gallery", "Dining", "Events", "Contact"].map((l) => (
+              <a key={l} href="#" className="hover:text-white transition">{l}</a>
+            ))}
           </div>
-          <p className="text-xs text-white/30">&copy; 2025 Madeup Hotel. All rights reserved.</p>
+          <div className="h-px bg-gradient-to-r from-transparent via-[#C4A86C]/30 to-transparent mb-8" />
+          <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-white/20">
+            <span>123-456-7890 &middot; info@hotelescape.com</span>
+            <p>&copy; 2025 Hotel Escape. All rights reserved.</p>
+            <div className="flex gap-4">
+              <a href="#" className="hover:text-white transition">Privacy</a>
+              <a href="#" className="hover:text-white transition">Terms</a>
+              <a href="#" className="hover:text-white transition">Sitemap</a>
+            </div>
+          </div>
         </div>
       </footer>
     </div>

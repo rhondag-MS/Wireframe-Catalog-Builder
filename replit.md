@@ -102,7 +102,7 @@ Website Layout Catalog — a React + Vite frontend-only app for browsing and com
 - About & Amenities has 6 design versions named after Milestone Signature themes in `src/layouts/about-amenities/`:
   - `AspenSignature.tsx` — Dark navy header (#1B2A4A), "MADEUP HOTEL" left, 8 nav links, burnt-orange "BOOK YOUR STAY" CTA; 4-col footer; boutique storytelling body with numbered chapters
   - `MapleSignature.tsx` — Transparent overlay header on hero, "MADEUP hotel" Playfair serif left, 7 nav + phone + red "BOOK NOW" CTA; 4-col dark footer; classic resort luxury body
-  - `MahoganySignature.tsx` — Dark backdrop header with "MENU" + phone left, "MADEUP hotel" centered Playfair, gold (#9B8A4C) "RESERVATIONS" CTA; immersive full-bleed hero; staggered 7-image grid
+  - `MahoganySignature.tsx` — White header with hamburger menu + ROOMS/SPECIALS/GALLERY left, centered "Hotel Escape" serif logo, phone + dark green "BOOK NOW" CTA right, gold gradient line; immersive full-bleed hero; staggered 7-image grid
   - `RedwoodSignature.tsx` — White/95 backdrop header, "MADEUP Hotel" Playfair left, 7 nav links + 59°F + phone right (no CTA button); inline booking bar at hero bottom with gold "BOOK YOUR STAY"; minimalist body
   - `RosewoodSignature.tsx` — Dark navy booking bar (#1B2A4A) top with "RESERVATIONS: 888-664-1234" + dates + "CHECK AVAILABILITY"; white nav below with "MADEUP Hotel" Playfair + 7 nav links; magazine grid body with filter tabs
   - `WalnutSignature.tsx` — Top bar with phone left + "MADEUP hotel" centered + "CHECK AVAILABILITY"; nav: ROOMS & SUITES + 6 more links; city skyline hero; centered serif body
