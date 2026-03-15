@@ -206,7 +206,7 @@ export default function AspenSignature() {
         </div>
       </section>
 
-      <footer className="bg-[#C64A2C] text-white pt-14 pb-0">
+      <footer className="bg-[#E8A0A0] text-white pt-14 pb-0">
         <div className="max-w-5xl mx-auto px-8">
           <div className="grid md:grid-cols-2 gap-12 mb-12">
             <div>
@@ -250,7 +250,7 @@ export default function AspenSignature() {
                 </label>
               </div>
               <div className="flex items-center justify-between">
-                <button className="bg-white text-[#C64A2C] px-6 py-2 text-[12px] font-semibold tracking-wider hover:bg-white/90 transition">
+                <button className="bg-white text-[#E8A0A0] px-6 py-2 text-[12px] font-semibold tracking-wider hover:bg-white/90 transition">
                   Submit
                 </button>
                 <a href="#" className="text-[11px] text-white/70 flex items-center gap-1 hover:text-white transition">
