@@ -35,26 +35,48 @@ export default function RedwoodSignature() {
 
   return (
     <div className="min-h-screen bg-white" style={{ fontFamily: "'Inter', system-ui, sans-serif" }}>
-      <header className="fixed top-12 left-0 right-0 z-50 bg-white/90 backdrop-blur-md">
+      <header className="fixed top-12 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-100">
         <div className="max-w-7xl mx-auto px-8 h-16 flex items-center justify-between">
-          <span className="text-lg font-light tracking-[0.5em] text-gray-900 uppercase">Maple</span>
-          <nav className="hidden md:flex items-center gap-8 text-[13px] text-gray-500">
-            {["About", "Rooms", "Dining", "Wellness", "Contact"].map((item) => (
-              <a key={item} href="#" className="hover:text-gray-900 transition tracking-wide">{item}</a>
+          <div>
+            <span className="text-lg tracking-[0.2em] text-[#1B2A4A]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>MADEUP</span>
+            <span className="block text-[8px] tracking-[0.35em] text-gray-400 -mt-1 uppercase">Hotel</span>
+          </div>
+          <nav className="hidden md:flex items-center gap-5 text-[11px] text-gray-500 tracking-wider uppercase">
+            {["Rooms", "Dining", "Events", "Offers", "Things to Do", "Gallery", "Contact"].map((item) => (
+              <a key={item} href="#" className="hover:text-gray-900 transition">{item}</a>
             ))}
           </nav>
-          <button className="text-[13px] tracking-wider text-gray-900 border-b border-gray-900 pb-0.5 hover:text-gray-600 transition">RESERVE</button>
+          <div className="flex items-center gap-4 text-[11px] text-gray-500">
+            <span>59°F</span>
+            <span>123-456-7890</span>
+          </div>
         </div>
       </header>
 
       <section className="h-screen relative">
         <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1600&h=900&fit=crop&q=80" alt="Hotel" className="w-full h-full object-cover" />
         <div className="absolute inset-0 bg-black/10" />
-        <div className="absolute bottom-20 left-8 md:left-16">
-          <p className="text-white/70 text-xs tracking-[0.4em] uppercase mb-3">San Jose, California</p>
-          <h1 className="text-white text-5xl md:text-7xl font-light tracking-tight leading-none">
-            Maple<br />Hotel
+        <div className="absolute top-1/3 left-8 md:left-16">
+          <h1 className="text-white text-3xl md:text-5xl uppercase tracking-wider leading-snug font-light">
+            Marketing<br />Message<br />Goes Here
           </h1>
+        </div>
+        <div className="absolute bottom-0 left-0 right-0 bg-white/95 backdrop-blur-sm">
+          <div className="max-w-6xl mx-auto px-8 py-4 flex items-center justify-between">
+            <div className="flex items-center gap-8 text-[11px] text-gray-600 tracking-wider">
+              <div><span className="text-gray-400 block text-[10px]">ARRIVAL</span><span className="text-gray-800 font-medium">Sep 10, 2025</span></div>
+              <div><span className="text-gray-400 block text-[10px]">DEPARTURE</span><span className="text-gray-800 font-medium">Sep 11, 2025</span></div>
+              <div><span className="text-gray-400 block text-[10px]">GUESTS</span><span className="text-gray-800 font-medium">02</span></div>
+              <div><span className="text-gray-400 block text-[10px]">ROOMS</span><span className="text-gray-800 font-medium">01</span></div>
+              <div><span className="text-gray-400 block text-[10px]">PROMO CODE</span><span className="text-gray-400 font-medium">Enter Promo Code</span></div>
+            </div>
+            <button className="bg-[#C4963C] text-white px-6 py-2.5 text-[11px] font-bold tracking-wider uppercase hover:bg-[#B38835] transition">
+              Book Your Stay
+            </button>
+          </div>
+          <div className="text-center pb-2">
+            <span className="text-[10px] text-gray-400 tracking-wider">REMIND ME LATER ↓</span>
+          </div>
         </div>
       </section>
 
@@ -161,8 +183,11 @@ export default function RedwoodSignature() {
 
       <footer className="py-16 px-8 border-t border-gray-100">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
-          <span className="text-sm font-light tracking-[0.5em] text-gray-400 uppercase">Maple Hotel</span>
-          <p className="text-xs text-gray-400">&copy; 2025 Maple Hotel. All rights reserved.</p>
+          <div>
+            <span className="text-sm tracking-[0.2em] text-gray-400" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>MADEUP</span>
+            <span className="block text-[8px] tracking-[0.35em] text-gray-300 -mt-1 uppercase">Hotel</span>
+          </div>
+          <p className="text-xs text-gray-400">&copy; 2025 Madeup Hotel. All rights reserved.</p>
           <div className="flex items-center gap-6 text-xs text-gray-400">
             <a href="#" className="hover:text-gray-900 transition">Privacy</a>
             <a href="#" className="hover:text-gray-900 transition">Terms</a>

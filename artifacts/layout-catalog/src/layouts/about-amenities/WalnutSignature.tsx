@@ -111,7 +111,7 @@ export default function WalnutSignature() {
           </h2>
           <div className="w-12 h-0.5 bg-black mx-auto mb-8" />
           <p className="text-gray-500 leading-relaxed text-lg max-w-2xl mx-auto">
-            Nestled in the heart of the city, Maple Hotel offers an unparalleled blend of modern luxury and timeless elegance.
+            Nestled in the heart of the city, Madeup Hotel offers an unparalleled blend of modern luxury and timeless elegance.
             Every detail is crafted to ensure your stay is nothing short of extraordinary.
           </p>
         </div>

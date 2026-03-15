@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Wifi, Car, Dumbbell, UtensilsCrossed, Waves, Accessibility, Award, ChevronDown, ArrowUpRight, Grid3x3 } from "lucide-react";
+import { Wifi, Car, Dumbbell, UtensilsCrossed, Waves, Accessibility, Award, ChevronDown, ArrowUpRight } from "lucide-react";
 
 const heroImages = [
   "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&h=600&fit=crop&q=80",
@@ -40,20 +40,35 @@ export default function RosewoodSignature() {
 
   return (
     <div className="min-h-screen bg-white">
-      <header className="bg-white border-b border-gray-100 sticky top-12 z-50">
-        <div className="max-w-7xl mx-auto px-6 h-14 flex items-center justify-between">
-          <div className="flex items-center gap-3">
-            <div className="w-8 h-8 bg-gray-900 rounded flex items-center justify-center">
-              <Grid3x3 className="w-4 h-4 text-white" />
-            </div>
-            <span className="text-lg font-bold text-gray-900">Maple Hotel</span>
+      <div className="bg-[#1B2A4A] text-white sticky top-12 z-50">
+        <div className="max-w-7xl mx-auto px-6 h-10 flex items-center justify-between text-[11px]">
+          <span className="tracking-wider">RESERVATIONS: 888-664-1234</span>
+          <div className="hidden md:flex items-center gap-4 tracking-wider">
+            <span>ARRIVAL</span>
+            <span className="text-white/40">|</span>
+            <span>DEPARTURE</span>
+            <span className="text-white/40">|</span>
+            <span>ROOMS</span>
+            <span className="text-white/40">|</span>
+            <span>GUESTS</span>
+            <span className="text-white/40">|</span>
+            <span className="text-white/50">I HAVE A PROMO CODE</span>
           </div>
-          <nav className="hidden md:flex items-center gap-6 text-sm text-gray-500">
-            {["About", "Rooms", "Dining", "Wellness", "Events", "Gallery"].map((item) => (
-              <a key={item} href="#" className="hover:text-gray-900 transition font-medium">{item}</a>
+          <button className="bg-white text-[#1B2A4A] px-4 py-1 text-[10px] font-bold tracking-wider uppercase">Check Availability</button>
+        </div>
+      </div>
+      <header className="bg-white border-b border-gray-100 sticky top-[calc(3rem+2.5rem)] z-50">
+        <div className="max-w-7xl mx-auto px-6 h-14 flex items-center justify-between">
+          <div>
+            <span className="text-lg tracking-[0.15em] text-[#1B2A4A]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>MADEUP</span>
+            <span className="block text-[8px] tracking-[0.35em] text-gray-400 -mt-1 uppercase">Hotel</span>
+          </div>
+          <nav className="hidden md:flex items-center gap-6 text-[12px] text-gray-500 tracking-wider uppercase">
+            {["Rooms", "Offers", "Gallery", "Dining", "Go Local", "Groups", "Our Hotel"].map((item) => (
+              <a key={item} href="#" className="hover:text-gray-900 transition">{item}</a>
             ))}
           </nav>
-          <button className="bg-gray-900 text-white px-5 py-2 text-sm font-medium rounded-lg">Book Now</button>
+          <div />
         </div>
       </header>
 
@@ -186,20 +201,18 @@ export default function RosewoodSignature() {
         </div>
       </section>
 
-      <footer className="bg-gray-900 text-white py-12 px-6">
-        <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
-          <div className="flex items-center gap-3">
-            <div className="w-8 h-8 bg-white rounded flex items-center justify-center">
-              <Grid3x3 className="w-4 h-4 text-gray-900" />
-            </div>
-            <span className="font-bold">Maple Hotel</span>
+      <footer className="bg-[#1B2A4A] text-white py-12 px-6">
+        <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+          <div className="text-center md:text-left">
+            <span className="text-sm tracking-[0.15em]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>MADEUP</span>
+            <span className="block text-[8px] tracking-[0.35em] text-white/50 -mt-1">Hotel</span>
           </div>
-          <p className="text-xs text-gray-500">&copy; 2025 Maple Hotel. All rights reserved.</p>
-          <div className="flex gap-4 text-xs text-gray-500">
-            <a href="#" className="hover:text-white">Privacy</a>
-            <a href="#" className="hover:text-white">Terms</a>
-            <a href="#" className="hover:text-white">Sitemap</a>
+          <div className="flex gap-6 text-[11px] text-white/40 tracking-wider uppercase">
+            {["Rooms", "Offers", "Gallery", "Dining", "Go Local", "Groups", "Our Hotel"].map((l) => (
+              <a key={l} href="#" className="hover:text-white transition">{l}</a>
+            ))}
           </div>
+          <p className="text-xs text-white/30">&copy; 2025 Madeup Hotel. All rights reserved.</p>
         </div>
       </footer>
     </div>

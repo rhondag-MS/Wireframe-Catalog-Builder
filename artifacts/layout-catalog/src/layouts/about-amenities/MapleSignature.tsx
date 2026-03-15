@@ -46,39 +46,41 @@ export default function MapleSignature() {
 
   return (
     <div className="min-h-screen bg-white">
-      <header className="bg-white border-b border-gray-200">
-        <div className="bg-[#1a1a2e] text-white">
-          <div className="max-w-6xl mx-auto px-4 py-2 flex items-center justify-between text-xs">
-            <div className="flex items-center gap-4">
-              <span className="flex items-center gap-1"><Phone className="w-3 h-3" /> 408-200-2211</span>
-              <span className="flex items-center gap-1"><Mail className="w-3 h-3" /> info@maplehotel.com</span>
-            </div>
-            <span className="flex items-center gap-1"><MapPin className="w-3 h-3" /> 123 Main Street, San Jose, CA</span>
+      <header className="absolute top-0 left-0 right-0 z-50">
+        <div className="max-w-7xl mx-auto px-8 h-20 flex items-center justify-between">
+          <div className="text-white">
+            <span className="text-xl tracking-[0.2em]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>MADEUP</span>
+            <span className="block text-[9px] tracking-[0.35em] text-white/60 -mt-1" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>hotel</span>
           </div>
-        </div>
-        <div className="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
-          <h1 className="text-xl font-serif font-bold tracking-wider text-[#1a1a2e] uppercase">Maple Hotel</h1>
-          <nav className="hidden md:flex items-center gap-6 text-sm text-gray-600">
-            {["Home", "About Us", "Rooms", "Dining", "Meetings", "Specials", "Gallery"].map((item) => (
-              <a key={item} href="#" className="hover:text-[#1a1a2e] transition uppercase tracking-wide text-xs font-medium">{item}</a>
+          <nav className="hidden md:flex items-center gap-6 text-[11px] text-white/80 tracking-wider uppercase">
+            {["Rooms", "Specials", "Gallery", "Dining", "Meetings", "Weddings", "Things to Do"].map((item) => (
+              <a key={item} href="#" className="hover:text-white transition">{item}</a>
             ))}
           </nav>
-          <button className="bg-[#1a1a2e] text-white px-5 py-2 text-xs font-medium tracking-wider uppercase">Book Now</button>
+          <div className="flex items-center gap-4">
+            <span className="flex items-center gap-1.5 text-white/70 text-[11px]"><Phone className="w-3 h-3" /> 123.456.7890</span>
+            <button className="bg-[#C64A2C] text-white px-5 py-2 text-[11px] font-medium tracking-wider uppercase hover:bg-[#A83E24] transition">
+              Book Now
+            </button>
+          </div>
         </div>
       </header>
 
-      <section className="relative w-full h-[450px] overflow-hidden">
+      <section className="relative w-full h-[550px] overflow-hidden">
         <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1440&h=640&fit=crop" alt="Hotel exterior" className="w-full h-full object-cover" />
-        <div className="absolute inset-0 bg-black/20" />
+        <div className="absolute inset-0 bg-black/30" />
+        <div className="absolute bottom-16 left-0 right-0 text-center">
+          <p className="text-white text-2xl" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Welcome Message Goes Here</p>
+        </div>
       </section>
 
       <section className="py-16 px-4">
         <div className="max-w-3xl mx-auto text-center">
-          <p className="text-sm uppercase tracking-[0.25em] text-[#8B7355] mb-4">Welcome to Maple Hotel</p>
+          <p className="text-sm uppercase tracking-[0.25em] text-[#8B7355] mb-4">Welcome to Madeup Hotel</p>
           <h2 className="text-3xl md:text-4xl font-serif font-bold text-[#1a1a2e] mb-6">Experience Luxury & Comfort</h2>
           <div className="w-16 h-px bg-[#8B7355] mx-auto mb-6" />
           <p className="text-gray-600 leading-relaxed text-lg">
-            Nestled in the heart of the city, Maple Hotel offers an unparalleled blend of modern luxury and timeless elegance.
+            Nestled in the heart of the city, Madeup Hotel offers an unparalleled blend of modern luxury and timeless elegance.
             From our meticulously designed rooms to our world-class amenities, every detail is crafted to ensure your stay is nothing short of extraordinary.
           </p>
         </div>
@@ -215,24 +217,27 @@ export default function MapleSignature() {
       <footer className="bg-[#1a1a2e] text-white py-12 px-4">
         <div className="max-w-6xl mx-auto grid md:grid-cols-4 gap-8">
           <div>
-            <h3 className="font-serif text-lg font-bold mb-4 tracking-wider">MAPLE HOTEL</h3>
+            <div className="mb-2">
+              <span className="text-lg tracking-[0.2em]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>MADEUP</span>
+              <span className="block text-[9px] tracking-[0.35em] text-gray-500 -mt-1" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>hotel</span>
+            </div>
             <p className="text-sm text-gray-400">123 Main Street<br />San Jose, CA 95113</p>
           </div>
           <div>
             <h4 className="text-xs font-semibold uppercase tracking-wider mb-4">Contact Us</h4>
-            <p className="text-sm text-gray-400">Phone: 408-200-2211<br />Email: info@maplehotel.com</p>
+            <p className="text-sm text-gray-400">Phone: 123.456.7890<br />info@madeuphotel.com</p>
           </div>
           <div>
             <h4 className="text-xs font-semibold uppercase tracking-wider mb-4">Quick Links</h4>
-            <div className="space-y-2">{["About Us", "Rooms", "Dining", "Contact"].map((l) => <a key={l} href="#" className="block text-sm text-gray-400 hover:text-white transition">{l}</a>)}</div>
+            <div className="space-y-2">{["Rooms", "Specials", "Gallery", "Dining"].map((l) => <a key={l} href="#" className="block text-sm text-gray-400 hover:text-white transition">{l}</a>)}</div>
           </div>
           <div>
-            <h4 className="text-xs font-semibold uppercase tracking-wider mb-4">Follow Us</h4>
-            <div className="space-y-2">{["Facebook", "Instagram", "Twitter"].map((s) => <a key={s} href="#" className="block text-sm text-gray-400 hover:text-white transition">{s}</a>)}</div>
+            <h4 className="text-xs font-semibold uppercase tracking-wider mb-4">Explore</h4>
+            <div className="space-y-2">{["Meetings", "Weddings", "Things to Do"].map((s) => <a key={s} href="#" className="block text-sm text-gray-400 hover:text-white transition">{s}</a>)}</div>
           </div>
         </div>
         <div className="max-w-6xl mx-auto mt-8 pt-8 border-t border-gray-700 text-center text-xs text-gray-500">
-          &copy; 2025 Maple Hotel. All rights reserved.
+          &copy; 2025 Madeup Hotel. All rights reserved.
         </div>
       </footer>
     </div>

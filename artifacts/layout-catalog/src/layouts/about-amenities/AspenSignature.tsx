@@ -5,7 +5,7 @@ const chapters = [
   {
     number: "01",
     title: "A Place of Belonging",
-    body: "Nestled in the heart of San Jose, Maple Hotel was born from a simple belief: that travel should feel like coming home. Every corner, every detail, tells a story of warmth and intentional hospitality.",
+    body: "Nestled in the heart of San Jose, Madeup Hotel was born from a simple belief: that travel should feel like coming home. Every corner, every detail, tells a story of warmth and intentional hospitality.",
     image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&h=600&fit=crop&q=80",
   },
   {
@@ -48,17 +48,18 @@ export default function AspenSignature() {
 
   return (
     <div className="min-h-screen bg-[#FAF7F2]">
-      <header className="bg-[#FAF7F2] border-b border-[#E8E0D4]">
-        <div className="max-w-6xl mx-auto px-8 h-20 flex items-center justify-between">
-          <span className="text-xl tracking-[0.15em] text-[#2C2418]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
-            <em>Maple</em>
-          </span>
-          <nav className="hidden md:flex items-center gap-8 text-[13px] text-[#8B7355]">
-            {["Our Story", "Rooms", "Dine", "Wellness", "Events"].map((item) => (
-              <a key={item} href="#" className="hover:text-[#2C2418] transition">{item}</a>
+      <header className="bg-[#1B2A4A]">
+        <div className="max-w-7xl mx-auto px-8 h-16 flex items-center justify-between">
+          <div className="text-white">
+            <span className="text-lg font-bold tracking-[0.15em] uppercase">MADEUP</span>
+            <span className="block text-[9px] tracking-[0.3em] text-white/60 -mt-1 uppercase">Hotel</span>
+          </div>
+          <nav className="hidden md:flex items-center gap-6 text-[11px] text-white/80 tracking-wider uppercase">
+            {["Rooms", "Specials", "Gallery", "Dining", "Meetings", "Weddings", "Go Local", "Our Hotel"].map((item) => (
+              <a key={item} href="#" className="hover:text-white transition">{item}</a>
             ))}
           </nav>
-          <button className="text-[13px] text-[#2C2418] border border-[#2C2418] px-5 py-2 hover:bg-[#2C2418] hover:text-white transition">
+          <button className="bg-[#C64A2C] text-white px-5 py-2 text-[11px] font-medium tracking-wider uppercase hover:bg-[#A83E24] transition">
             Book Your Stay
           </button>
         </div>
@@ -176,11 +177,29 @@ export default function AspenSignature() {
         </div>
       </section>
 
-      <footer className="py-16 px-8 bg-[#2C2418] text-white">
-        <div className="max-w-6xl mx-auto text-center">
-          <p className="text-xl mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}><em>Maple Hotel</em></p>
-          <p className="text-sm text-white/40">123 Main Street, San Jose, CA 95113</p>
-          <p className="text-xs text-white/30 mt-6">&copy; 2025 Maple Hotel. All rights reserved.</p>
+      <footer className="py-16 px-8 bg-[#1B2A4A] text-white">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid md:grid-cols-4 gap-8 mb-10">
+            <div>
+              <span className="text-lg font-bold tracking-[0.15em] uppercase">MADEUP</span>
+              <span className="block text-[9px] tracking-[0.3em] text-white/50 -mt-1 uppercase">Hotel</span>
+              <p className="text-sm text-white/40 mt-4">123 Main Street, San Jose, CA 95113</p>
+            </div>
+            <div>
+              <h4 className="text-xs font-semibold uppercase tracking-wider mb-4 text-white/60">Quick Links</h4>
+              <div className="space-y-2">{["Rooms", "Specials", "Gallery", "Dining"].map((l) => <a key={l} href="#" className="block text-sm text-white/40 hover:text-white transition">{l}</a>)}</div>
+            </div>
+            <div>
+              <h4 className="text-xs font-semibold uppercase tracking-wider mb-4 text-white/60">Explore</h4>
+              <div className="space-y-2">{["Meetings", "Weddings", "Go Local", "Our Hotel"].map((l) => <a key={l} href="#" className="block text-sm text-white/40 hover:text-white transition">{l}</a>)}</div>
+            </div>
+            <div>
+              <h4 className="text-xs font-semibold uppercase tracking-wider mb-4 text-white/60">Contact</h4>
+              <p className="text-sm text-white/40">Reservations: 123-456-7890</p>
+              <p className="text-sm text-white/40 mt-1">info@madeuphotel.com</p>
+            </div>
+          </div>
+          <div className="border-t border-white/10 pt-6 text-center text-xs text-white/30">&copy; 2025 Madeup Hotel. All rights reserved.</div>
         </div>
       </footer>
     </div>

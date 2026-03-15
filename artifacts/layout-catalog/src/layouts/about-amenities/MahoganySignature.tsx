@@ -11,12 +11,13 @@ const features = [
 ];
 
 const gallery = [
-  { image: "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800&h=600&fit=crop&q=80", title: "Luxurious Suites" },
-  { image: "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&h=600&fit=crop", title: "Rooftop Lounge" },
-  { image: "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800&h=600&fit=crop&q=80", title: "Wellness Center" },
-  { image: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&h=600&fit=crop", title: "Accessible Rooms" },
-  { image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&h=600&fit=crop", title: "Hotel Exterior" },
-  { image: "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&h=600&fit=crop&q=80", title: "Evening Views" },
+  { image: "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800&h=1000&fit=crop&q=80", title: "Luxurious Suites", span: "row-span-2" },
+  { image: "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&h=500&fit=crop", title: "Rooftop Lounge", span: "" },
+  { image: "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800&h=500&fit=crop&q=80", title: "Wellness Center", span: "" },
+  { image: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&h=1000&fit=crop", title: "Accessible Rooms", span: "row-span-2" },
+  { image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&h=500&fit=crop", title: "Hotel Exterior", span: "" },
+  { image: "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&h=500&fit=crop&q=80", title: "Evening Views", span: "" },
+  { image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&h=500&fit=crop&q=80", title: "Fine Dining", span: "" },
 ];
 
 const awards = [
@@ -38,14 +39,21 @@ export default function MahoganySignature() {
 
   return (
     <div className="min-h-screen bg-black text-white">
-      <header className="fixed top-12 left-0 right-0 z-50 mix-blend-difference">
-        <div className="max-w-7xl mx-auto px-8 h-16 flex items-center justify-between">
-          <span className="text-lg font-bold tracking-[0.3em] uppercase">Maple</span>
-          <nav className="hidden md:flex items-center gap-8 text-xs tracking-widest uppercase">
-            {["Experience", "Rooms", "Dine", "Wellness", "Reserve"].map((item) => (
-              <a key={item} href="#" className="hover:opacity-60 transition">{item}</a>
-            ))}
-          </nav>
+      <header className="fixed top-12 left-0 right-0 z-50">
+        <div className="bg-[#1a1a2e]/90 backdrop-blur-sm">
+          <div className="max-w-7xl mx-auto px-8 h-14 flex items-center justify-between">
+            <div className="flex items-center gap-6">
+              <button className="text-white/80 text-[11px] tracking-widest uppercase hover:text-white transition">Menu</button>
+              <span className="text-white/60 text-[11px]">123.456.7890</span>
+            </div>
+            <div className="text-white text-center">
+              <span className="text-lg tracking-[0.2em]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>MADEUP</span>
+              <span className="block text-[8px] tracking-[0.35em] text-white/50 -mt-1" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>hotel</span>
+            </div>
+            <button className="bg-[#9B8A4C] text-white px-5 py-2 text-[11px] font-medium tracking-wider uppercase hover:bg-[#8A7A3F] transition">
+              Reservations
+            </button>
+          </div>
         </div>
       </header>
 
@@ -78,11 +86,11 @@ export default function MahoganySignature() {
 
       <section className="px-4 pb-8">
         <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-3 grid-rows-2 gap-2 h-[600px]">
+          <div className="grid grid-cols-3 gap-2 auto-rows-[250px]">
             {gallery.map((item) => (
               <div
                 key={item.title}
-                className="relative overflow-hidden group cursor-pointer"
+                className={`relative overflow-hidden group cursor-pointer ${item.span}`}
               >
                 <img src={item.image} alt={item.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
                 <div className="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-500" />
@@ -161,9 +169,17 @@ export default function MahoganySignature() {
       </section>
 
       <footer className="py-16 px-8 border-t border-white/10">
-        <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
-          <span className="text-sm font-bold tracking-[0.3em] uppercase text-white/40">Maple Hotel</span>
-          <p className="text-xs text-white/30">&copy; 2025 All rights reserved.</p>
+        <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+          <div className="text-center md:text-left">
+            <span className="text-sm tracking-[0.2em] text-white/60" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>MADEUP</span>
+            <span className="block text-[8px] tracking-[0.35em] text-white/30" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>hotel</span>
+          </div>
+          <div className="flex items-center gap-6 text-xs text-white/30">
+            <a href="#" className="hover:text-white transition">Privacy</a>
+            <a href="#" className="hover:text-white transition">Terms</a>
+            <a href="#" className="hover:text-white transition">Sitemap</a>
+          </div>
+          <p className="text-xs text-white/30">&copy; 2025 Madeup Hotel. All rights reserved.</p>
         </div>
       </footer>
     </div>
