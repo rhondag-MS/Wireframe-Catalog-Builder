@@ -37,7 +37,7 @@ export default function CatalogPage() {
               <span className="text-sm text-gray-400">{page.versions.length} versions</span>
             </div>
 
-            <div className="grid md:grid-cols-3 gap-5">
+            <div className={`grid gap-5 ${page.versions.length > 3 ? "md:grid-cols-2 lg:grid-cols-3" : "md:grid-cols-3"}`}>
               {page.versions.map((version) => (
                 <Link
                   key={version.id}

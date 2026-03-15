@@ -2,8 +2,11 @@ import { useParams, Link } from "wouter";
 import { ArrowLeft, ExternalLink, Globe, ArrowRight } from "lucide-react";
 import { layoutPages } from "@/data/layouts";
 
-import V1Original from "@/layouts/v1-original";
-import V2Modern from "@/layouts/v2-modern";
+import ClassicFormal from "@/layouts/about-amenities/ClassicFormal";
+import ModernMinimalist from "@/layouts/about-amenities/ModernMinimalist";
+import ImmersiveVisual from "@/layouts/about-amenities/ImmersiveVisual";
+import BoutiqueStorytelling from "@/layouts/about-amenities/BoutiqueStorytelling";
+import MagazineGrid from "@/layouts/about-amenities/MagazineGrid";
 import ContactLocationV1 from "@/layouts/contact-location/V1";
 import ContactLocationV2 from "@/layouts/contact-location/V2";
 import OurStoryV1 from "@/layouts/our-story/V1";
@@ -24,7 +27,7 @@ import GolfV1 from "@/layouts/golf/V1";
 import GolfV2 from "@/layouts/golf/V2";
 
 const layoutComponents: Record<string, Record<string, React.ComponentType>> = {
-  "about-amenities": { "v1-original": V1Original, "v2-modern": V2Modern },
+  "about-amenities": { "classic-formal": ClassicFormal, "modern-minimalist": ModernMinimalist, "immersive-visual": ImmersiveVisual, "boutique-storytelling": BoutiqueStorytelling, "magazine-grid": MagazineGrid },
   "contact-location": { "v1-original": ContactLocationV1, "v2-modern": ContactLocationV2 },
   "our-story": { "v1-original": OurStoryV1, "v2-modern": OurStoryV2 },
   "faqs": { "v1-original": FaqsV1, "v2-modern": FaqsV2 },
