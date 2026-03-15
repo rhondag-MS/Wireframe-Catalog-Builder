@@ -70,13 +70,13 @@ export default function AspenSignature() {
         </div>
       </header>
 
-      <section className="py-24 px-8">
+      <section className="py-12 px-8">
         <div className="max-w-4xl mx-auto text-center">
-          <p className="text-[#8B7355] text-sm tracking-[0.3em] uppercase mb-6">Welcome to</p>
-          <h1 className="text-5xl md:text-7xl text-[#2C2418] mb-8 leading-[1.1]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
+          <p className="text-[#8B7355] text-sm tracking-[0.3em] uppercase mb-4">Welcome to</p>
+          <h1 className="text-5xl md:text-7xl text-[#2C2418] mb-6 leading-[1.1]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
             A Hotel That<br />Tells a Story
           </h1>
-          <div className="flex items-center gap-4 justify-center mb-8">
+          <div className="flex items-center gap-4 justify-center mb-5">
             <div className="w-12 h-px bg-[#8B7355]" />
             <span className="text-xs tracking-[0.3em] text-[#8B7355] uppercase">Est. 1985</span>
             <div className="w-12 h-px bg-[#8B7355]" />
@@ -94,9 +94,9 @@ export default function AspenSignature() {
       </section>
 
       {chapters.map((ch, i) => (
-        <section key={ch.number} className="py-24 px-8">
+        <section key={ch.number} className="py-10 px-8">
           <div className="max-w-6xl mx-auto">
-            <div className={`grid lg:grid-cols-2 gap-16 items-center`}>
+            <div className={`grid lg:grid-cols-2 gap-12 items-center`}>
               <div className={i % 2 === 1 ? "lg:order-2" : ""}>
                 <img src={ch.image} alt={ch.title} className="w-full h-[450px] object-cover" />
               </div>
@@ -113,11 +113,11 @@ export default function AspenSignature() {
         </section>
       ))}
 
-      <div className="h-16 bg-gradient-to-b from-[#FAF7F2] to-[#E8F0ED]" />
+      <div className="h-8 bg-gradient-to-b from-[#FAF7F2] to-[#E8F0ED]" />
 
-      <section className="py-16 px-8 bg-[#E8F0ED]">
+      <section className="py-10 px-8 bg-[#E8F0ED]">
         <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-12">
+          <div className="text-center mb-8">
             <p className="text-[#8B7355] text-sm tracking-[0.3em] uppercase mb-4">What We Offer</p>
             <h2 className="text-3xl text-[#2C2418]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Amenities & Services</h2>
           </div>
@@ -138,11 +138,11 @@ export default function AspenSignature() {
         </div>
       </section>
 
-      <div className="h-16 bg-gradient-to-b from-[#E8F0ED] to-[#FAF7F2]" />
+      <div className="h-8 bg-gradient-to-b from-[#E8F0ED] to-[#FAF7F2]" />
 
-      <section className="py-16 px-8">
+      <section className="py-10 px-8">
         <div className="max-w-4xl mx-auto">
-          <div className="text-center mb-12">
+          <div className="text-center mb-8">
             <Quote className="w-10 h-10 text-[#E8E0D4] mx-auto mb-6" />
             <h2 className="text-3xl text-[#2C2418] mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Recognized Excellence</h2>
           </div>
@@ -160,10 +160,10 @@ export default function AspenSignature() {
         </div>
       </section>
 
-      <div className="h-16 bg-gradient-to-b from-[#FAF7F2] to-[#E8F0ED]" />
+      <div className="h-8 bg-gradient-to-b from-[#FAF7F2] to-[#E8F0ED]" />
 
-      <section className="py-16 px-8 bg-[#E8F0ED]">
-        <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
+      <section className="py-10 px-8 bg-[#E8F0ED]">
+        <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-10 items-center">
           <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=700&h=500&fit=crop" alt="Accessible" className="w-full h-[350px] object-cover" />
           <div>
             <Accessibility className="w-8 h-8 text-[#8B7355] mb-4" />
@@ -179,9 +179,9 @@ export default function AspenSignature() {
         </div>
       </section>
 
-      <div className="h-16 bg-gradient-to-b from-[#E8F0ED] to-[#FAF7F2]" />
+      <div className="h-8 bg-gradient-to-b from-[#E8F0ED] to-[#FAF7F2]" />
 
-      <section className="py-16 px-8">
+      <section className="py-10 px-8">
         <div className="max-w-3xl mx-auto">
           <h2 className="text-3xl text-center text-[#2C2418] mb-2" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>View Traveler Insights</h2>
           <div className="flex justify-center mb-12">
