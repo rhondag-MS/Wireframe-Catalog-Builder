@@ -1,18 +1,18 @@
 const galleries = [
   {
-    image: "https://images.unsplash.com/photo-1590490360182-c33d955e4c47?w=600&h=400&fit=crop",
+    image: "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=600&h=400&fit=crop&q=80",
     title: "Luxurious Suites",
     subtitle: "Premium Comfort",
     description: "Spacious suites with premium bedding, elegant furnishings, and breathtaking views.",
   },
   {
-    image: "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&h=400&fit=crop",
+    image: "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&h=400&fit=crop&q=80",
     title: "Rooftop Lounge",
     subtitle: "Exclusive Experience",
     description: "Panoramic city views, curated cocktails, and light bites under the stars.",
   },
   {
-    image: "https://images.unsplash.com/photo-1540555700478-4be289fbec6d?w=600&h=400&fit=crop",
+    image: "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600&h=400&fit=crop&q=80",
     title: "Wellness Center",
     subtitle: "Rejuvenate & Restore",
     description: "Full-service spa with massages, facials, and holistic treatments.",

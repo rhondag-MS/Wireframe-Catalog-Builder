@@ -3,7 +3,7 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 
 const slides = [
   {
-    image: "https://images.unsplash.com/photo-1590490360182-c33d955e4c47?w=800&h=500&fit=crop",
+    image: "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800&h=500&fit=crop&q=80",
     title: "Luxurious Suites",
     subtitle: "Premium Comfort",
     description: "Our spacious suites feature premium bedding, elegant furnishings, and breathtaking views. Each room is designed to provide the ultimate retreat after a day of exploration.",
@@ -15,7 +15,7 @@ const slides = [
     description: "Enjoy panoramic city views from our rooftop lounge. Perfect for sunset cocktails or a relaxing evening under the stars with curated drinks and light bites.",
   },
   {
-    image: "https://images.unsplash.com/photo-1540555700478-4be289fbec6d?w=800&h=500&fit=crop",
+    image: "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800&h=500&fit=crop&q=80",
     title: "Wellness Center",
     subtitle: "Rejuvenate & Restore",
     description: "Our full-service wellness center offers massages, facials, and holistic treatments. Let our expert therapists guide you to complete relaxation and renewal.",
