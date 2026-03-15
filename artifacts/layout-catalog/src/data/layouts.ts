@@ -22,14 +22,14 @@ export const layoutPages: LayoutPage[] = [
       {
         id: "aspen",
         name: "Aspen Signature",
-        description: "Boutique & storytelling style with warm editorial feel, numbered chapters, cream tones, and intimate narrative content that tells the property's story.",
+        description: "Boutique & storytelling style with warm editorial feel, numbered chapters, soft neutral tones, and intimate narrative content that tells the property's story.",
         tags: ["Boutique", "Storytelling", "Editorial", "Warm", "Intimate"],
       },
       {
         id: "maple",
         name: "Maple Signature",
-        description: "Classic & formal layout with navy & gold palette, uppercase tracking, serif fonts, ruled dividers, and refined structured navigation.",
-        tags: ["Classic", "Formal", "Luxury", "Serif", "Structured"],
+        description: "Classic & formal layout with dark & warm accent palette, uppercase tracking, ruled dividers, and refined structured navigation.",
+        tags: ["Classic", "Formal", "Luxury", "Structured"],
       },
       {
         id: "mahogany",
@@ -52,7 +52,7 @@ export const layoutPages: LayoutPage[] = [
       {
         id: "walnut",
         name: "Walnut Signature",
-        description: "Modern & minimalist urban style with centered serif logo, dramatic city skyline hero, clean black & white header, and sophisticated grid content.",
+        description: "Modern & minimalist urban style with centered logo, dramatic city skyline hero, clean contrasting header, and sophisticated grid content.",
         tags: ["Modern", "Minimalist", "Urban", "Sophisticated", "City"],
       },
     ],
@@ -104,8 +104,8 @@ export const layoutPages: LayoutPage[] = [
       {
         id: "v2-modern",
         name: "Version B — Modern",
-        description: "Split-screen intro with large serif headings, then a clean milestone section with alternating image/text and oversized year numbers.",
-        tags: ["Modern", "Split Intro", "Milestones", "Serif"],
+        description: "Split-screen intro with large headings, then a clean milestone section with alternating image/text and oversized year numbers.",
+        tags: ["Modern", "Split Intro", "Milestones"],
       },
     ],
   },
