@@ -38,7 +38,7 @@ export default function MahoganySignature() {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
   return (
-    <div className="min-h-screen bg-black text-white">
+    <div className="min-h-screen bg-[#FAF5ED]">
       <header className="fixed top-12 left-0 right-0 z-50 bg-white">
         <div className="max-w-7xl mx-auto px-8 h-16 flex items-center justify-between">
           <div className="flex items-center gap-6">
@@ -68,7 +68,7 @@ export default function MahoganySignature() {
         <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1600&h=900&fit=crop&q=80" alt="Hotel" className="absolute inset-0 w-full h-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
         <div className="relative z-10 max-w-7xl mx-auto px-8 pb-20 w-full">
-          <h1 className="text-6xl md:text-8xl font-bold tracking-tighter leading-[0.9] mb-6">
+          <h1 className="text-6xl md:text-8xl font-bold tracking-tighter leading-[0.9] mb-6 text-white">
             Feel the<br />
             <span className="text-white/40">Extraordinary</span>
           </h1>
@@ -80,24 +80,24 @@ export default function MahoganySignature() {
         </div>
       </section>
 
-      <section className="py-20 px-8">
+      <section className="py-16 px-8 bg-[#FAF5ED]">
         <div className="max-w-5xl mx-auto text-center">
-          <h2 className="text-4xl md:text-6xl font-bold tracking-tight mb-8">
-            About <span className="text-white/30">&</span> Amenities
+          <h2 className="text-4xl md:text-5xl font-bold tracking-tight mb-6 text-[#2D3B2D]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
+            About & Amenities
           </h2>
-          <p className="text-white/50 text-xl max-w-2xl mx-auto leading-relaxed">
+          <p className="text-[#5A6B5A] text-lg max-w-2xl mx-auto leading-relaxed">
             An unparalleled blend of modern luxury and timeless elegance. Every detail crafted for an extraordinary stay.
           </p>
         </div>
       </section>
 
-      <section className="px-4 pb-8">
+      <section className="px-4 pb-8 bg-[#2D3B2D] py-12">
         <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-3 gap-2 auto-rows-[250px]">
+          <div className="grid grid-cols-3 gap-3 auto-rows-[250px]">
             {gallery.map((item) => (
               <div
                 key={item.title}
-                className={`relative overflow-hidden group cursor-pointer ${item.span}`}
+                className={`relative overflow-hidden group cursor-pointer border border-[#C4A86C]/30 ${item.span}`}
               >
                 <img src={item.image} alt={item.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
                 <div className="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-500" />
@@ -110,33 +110,33 @@ export default function MahoganySignature() {
         </div>
       </section>
 
-      <section className="py-16 px-8">
+      <section className="py-16 px-8 bg-[#FAF5ED]">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-3xl font-bold mb-16 text-center">Amenities</h2>
+          <h2 className="text-3xl font-bold mb-12 text-center text-[#2D3B2D]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Amenities</h2>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8">
             {features.map((f) => (
               <div key={f.title} className="text-center group">
-                <div className="w-16 h-16 mx-auto mb-4 border border-white/10 rounded-full flex items-center justify-center group-hover:border-white/40 group-hover:bg-white/5 transition-all">
-                  <f.icon className="w-7 h-7 text-white/40 group-hover:text-white transition" />
+                <div className="w-16 h-16 mx-auto mb-4 border border-[#2D3B2D]/20 rounded-full flex items-center justify-center group-hover:border-[#2D3B2D]/50 group-hover:bg-[#2D3B2D]/5 transition-all">
+                  <f.icon className="w-7 h-7 text-[#2D3B2D]/50 group-hover:text-[#2D3B2D] transition" />
                 </div>
-                <h3 className="text-sm font-medium mb-1">{f.title}</h3>
-                <p className="text-xs text-white/40">{f.description}</p>
+                <h3 className="text-sm font-medium mb-1 text-[#2D3B2D]">{f.title}</h3>
+                <p className="text-xs text-[#5A6B5A]">{f.description}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="relative py-40 px-8">
+      <section className="relative py-32 px-8">
         <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=1600&h=600&fit=crop&q=80" alt="Hotel night" className="absolute inset-0 w-full h-full object-cover" />
-        <div className="absolute inset-0 bg-black/60" />
+        <div className="absolute inset-0 bg-[#2D3B2D]/80" />
         <div className="relative z-10 max-w-4xl mx-auto text-center">
-          <h2 className="text-3xl md:text-5xl font-bold mb-12">Recognized Excellence</h2>
+          <h2 className="text-3xl md:text-5xl font-bold mb-12 text-white" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Recognized Excellence</h2>
           <div className="flex flex-wrap justify-center gap-x-12 gap-y-6">
             {awards.map((a) => (
               <div key={a.name} className="flex items-center gap-3">
-                <Award className="w-5 h-5 text-amber-400" />
-                <span className="text-sm">{a.name}</span>
+                <Award className="w-5 h-5 text-[#C4A86C]" />
+                <span className="text-sm text-white">{a.name}</span>
                 <span className="text-xs text-white/40">{a.year}</span>
               </div>
             ))}
@@ -144,32 +144,35 @@ export default function MahoganySignature() {
         </div>
       </section>
 
-      <section className="py-32 px-8">
-        <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-20 items-center">
-          <div>
-            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=700&h=500&fit=crop" alt="Accessible" className="w-full h-[400px] object-cover" />
+      <section className="py-16 px-8 bg-[#2D3B2D]">
+        <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
+          <div className="border border-[#C4A86C]/30 p-2">
+            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=700&h=500&fit=crop" alt="Accessible" className="w-full h-[380px] object-cover" />
           </div>
           <div>
-            <Accessibility className="w-10 h-10 text-white/20 mb-6" />
-            <h2 className="text-3xl font-bold mb-6">Accessible for All</h2>
-            <p className="text-white/50 leading-relaxed">
+            <Accessibility className="w-10 h-10 text-white/30 mb-4" />
+            <h2 className="text-3xl font-bold mb-4 text-white" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Accessible for All</h2>
+            <p className="text-white/60 leading-relaxed mb-6">
               Fully ADA-compliant with accessible rooms, common areas, and trained staff.
               Every guest deserves an extraordinary experience.
             </p>
+            <a href="#" className="inline-block border border-white/60 text-white px-6 py-3 text-[12px] tracking-[0.15em] uppercase hover:bg-white/10 transition">
+              View Accessibility Features
+            </a>
           </div>
         </div>
       </section>
 
-      <section className="py-32 px-8 bg-white/5">
+      <section className="py-16 px-8 bg-[#FAF5ED]">
         <div className="max-w-3xl mx-auto">
-          <h2 className="text-3xl font-bold mb-12 text-center">Questions</h2>
+          <h2 className="text-3xl font-bold mb-10 text-center text-[#2D3B2D]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Questions</h2>
           {faqs.map((faq, i) => (
-            <div key={i} className="border-b border-white/10">
-              <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full flex items-center justify-between py-6 text-left">
-                <span className="text-lg">{faq.question}</span>
-                <ChevronDown className={`w-5 h-5 text-white/40 transition-transform ${openFaq === i ? "rotate-180" : ""}`} />
+            <div key={i} className="border-b border-[#2D3B2D]/15">
+              <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full flex items-center justify-between py-5 text-left">
+                <span className="text-lg text-[#2D3B2D]">{faq.question}</span>
+                <ChevronDown className={`w-5 h-5 text-[#5A6B5A] transition-transform ${openFaq === i ? "rotate-180" : ""}`} />
               </button>
-              {openFaq === i && <p className="pb-6 text-white/50 text-sm leading-relaxed">{faq.answer}</p>}
+              {openFaq === i && <p className="pb-5 text-[#5A6B5A] text-sm leading-relaxed">{faq.answer}</p>}
             </div>
           ))}
         </div>
