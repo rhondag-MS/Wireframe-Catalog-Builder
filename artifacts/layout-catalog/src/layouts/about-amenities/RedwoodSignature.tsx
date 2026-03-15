@@ -30,7 +30,7 @@ const faqs = [
   { question: "What are check-in and check-out times?", answer: "Check-in at 3:00 PM, check-out at 11:00 AM. Early/late options available upon request." },
 ];
 
-export default function ModernMinimalist() {
+export default function RedwoodSignature() {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
   return (

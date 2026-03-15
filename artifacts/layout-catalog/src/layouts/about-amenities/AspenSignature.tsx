@@ -43,7 +43,7 @@ const faqs = [
   { question: "What are check-in and check-out times?", answer: "Check-in 3:00 PM, check-out 11:00 AM. Flexible options available." },
 ];
 
-export default function BoutiqueStorytelling() {
+export default function AspenSignature() {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
   return (

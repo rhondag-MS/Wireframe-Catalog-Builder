@@ -99,18 +99,19 @@ Website Layout Catalog — a React + Vite frontend-only app for browsing and com
 - Preview pages at `/preview/:pageId/:versionId` render full layout recreations
 - Layout data defined in `src/data/layouts.ts`
 - Layout components organized under `src/layouts/` with shared wrappers in `src/layouts/shared/`
-- About & Amenities has 5 unique design versions in `src/layouts/about-amenities/`:
-  - `ClassicFormal.tsx` — Ritz-Carlton inspired, navy+gold, serif, structured
-  - `ModernMinimalist.tsx` — Vesper inspired, whitespace, full-height hero
-  - `ImmersiveVisual.tsx` — Casa Angelina inspired, dark, full-bleed images
-  - `BoutiqueStorytelling.tsx` — editorial, chapters, cream tones, Playfair Display
-  - `MagazineGrid.tsx` — The Garland inspired, color-coded cards, filter tabs, grid
+- About & Amenities has 6 design versions named after Milestone Signature themes in `src/layouts/about-amenities/`:
+  - `AspenSignature.tsx` — Boutique & storytelling, warm editorial, numbered chapters, cream tones
+  - `MapleSignature.tsx` — Classic & formal, navy+gold, serif, structured resort luxury
+  - `MahoganySignature.tsx` — Immersive & visual-driven, dark, full-bleed images, bold impact
+  - `RedwoodSignature.tsx` — Modern & minimalist, whitespace, full-height hero, clean UI
+  - `RosewoodSignature.tsx` — Magazine / grid style, color-coded cards, filter tabs, dense layout
+  - `WalnutSignature.tsx` — Modern & minimalist urban, city skyline hero, centered serif logo
 - Legacy About & Amenities layouts in `src/layouts/v1-original/` and `src/layouts/v2-modern/` (no longer used in catalog)
 - Additional subpages each have `V1.tsx` and `V2.tsx` in their own folder:
   - `contact-location/`, `our-story/`, `faqs/`, `pet-friendly/`
   - `accessibility-page/`, `email-offers/`, `business-travel/`, `spa/`, `golf/`
 - Shared V1Layout and V2Layout wrappers handle header/footer reuse for subpages
-- Every page also has an "Original Wireframe" version that links to the source wireframe site
+- Subpages (not About & Amenities) have an "Original Wireframe" version that links to the source wireframe site
 - Uses lucide-react for icons, Tailwind CSS for styling
 - Preview toolbar allows switching between versions and linking back to original wireframe
 - No backend dependencies

@@ -2,11 +2,12 @@ import { useParams, Link } from "wouter";
 import { ArrowLeft, ExternalLink, Globe, ArrowRight } from "lucide-react";
 import { layoutPages } from "@/data/layouts";
 
-import ClassicFormal from "@/layouts/about-amenities/ClassicFormal";
-import ModernMinimalist from "@/layouts/about-amenities/ModernMinimalist";
-import ImmersiveVisual from "@/layouts/about-amenities/ImmersiveVisual";
-import BoutiqueStorytelling from "@/layouts/about-amenities/BoutiqueStorytelling";
-import MagazineGrid from "@/layouts/about-amenities/MagazineGrid";
+import AspenSignature from "@/layouts/about-amenities/AspenSignature";
+import MapleSignature from "@/layouts/about-amenities/MapleSignature";
+import MahoganySignature from "@/layouts/about-amenities/MahoganySignature";
+import RedwoodSignature from "@/layouts/about-amenities/RedwoodSignature";
+import RosewoodSignature from "@/layouts/about-amenities/RosewoodSignature";
+import WalnutSignature from "@/layouts/about-amenities/WalnutSignature";
 import ContactLocationV1 from "@/layouts/contact-location/V1";
 import ContactLocationV2 from "@/layouts/contact-location/V2";
 import OurStoryV1 from "@/layouts/our-story/V1";
@@ -27,7 +28,7 @@ import GolfV1 from "@/layouts/golf/V1";
 import GolfV2 from "@/layouts/golf/V2";
 
 const layoutComponents: Record<string, Record<string, React.ComponentType>> = {
-  "about-amenities": { "classic-formal": ClassicFormal, "modern-minimalist": ModernMinimalist, "immersive-visual": ImmersiveVisual, "boutique-storytelling": BoutiqueStorytelling, "magazine-grid": MagazineGrid },
+  "about-amenities": { "aspen": AspenSignature, "maple": MapleSignature, "mahogany": MahoganySignature, "redwood": RedwoodSignature, "rosewood": RosewoodSignature, "walnut": WalnutSignature },
   "contact-location": { "v1-original": ContactLocationV1, "v2-modern": ContactLocationV2 },
   "our-story": { "v1-original": OurStoryV1, "v2-modern": OurStoryV2 },
   "faqs": { "v1-original": FaqsV1, "v2-modern": FaqsV2 },

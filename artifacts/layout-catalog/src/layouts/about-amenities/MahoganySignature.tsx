@@ -33,7 +33,7 @@ const faqs = [
   { question: "What are check-in/check-out times?", answer: "Check-in 3:00 PM, check-out 11:00 AM." },
 ];
 
-export default function ImmersiveVisual() {
+export default function MahoganySignature() {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
   return (

@@ -39,7 +39,7 @@ const faqs = [
   { question: "What are the check-in and check-out times?", answer: "Check-in begins at 3:00 PM and check-out is at 11:00 AM. Early check-in and late check-out may be available upon request." },
 ];
 
-export default function ClassicFormal() {
+export default function MapleSignature() {
   const [current, setCurrent] = useState(0);
   const [openFaq, setOpenFaq] = useState<number | null>(0);
   const slide = slides[current];
