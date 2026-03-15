@@ -3,6 +3,7 @@ export interface LayoutVersion {
   name: string;
   description: string;
   tags: string[];
+  isIframe?: boolean;
 }
 
 export interface LayoutPage {
@@ -18,6 +19,13 @@ export const layoutPages: LayoutPage[] = [
     pageName: "About & Amenities",
     sourceUrl: "https://maple-2024.web4cms.milestoneinternet.info/about-amenities",
     versions: [
+      {
+        id: "original",
+        name: "Original Wireframe",
+        description: "The original wireframe page from the Maple Hotel template site, embedded directly for reference.",
+        tags: ["Wireframe", "Reference", "Original"],
+        isIframe: true,
+      },
       {
         id: "v1-original",
         name: "Version A — Classic Hotel",
@@ -38,6 +46,13 @@ export const layoutPages: LayoutPage[] = [
     sourceUrl: "https://maple-2024.web4cms.milestoneinternet.info/contact-location",
     versions: [
       {
+        id: "original",
+        name: "Original Wireframe",
+        description: "The original wireframe page embedded directly for side-by-side comparison with recreated layouts.",
+        tags: ["Wireframe", "Reference", "Original"],
+        isIframe: true,
+      },
+      {
         id: "v1-original",
         name: "Version A — Classic",
         description: "Two-column layout with map placeholder and contact form side by side. Department contacts in accordion below. Hero banner with overlay title.",
@@ -56,6 +71,13 @@ export const layoutPages: LayoutPage[] = [
     pageName: "Our Story",
     sourceUrl: "https://maple-2024.web4cms.milestoneinternet.info/our-story",
     versions: [
+      {
+        id: "original",
+        name: "Original Wireframe",
+        description: "The original wireframe page embedded directly for side-by-side comparison with recreated layouts.",
+        tags: ["Wireframe", "Reference", "Original"],
+        isIframe: true,
+      },
       {
         id: "v1-original",
         name: "Version A — Classic",
@@ -76,6 +98,13 @@ export const layoutPages: LayoutPage[] = [
     sourceUrl: "https://maple-2024.web4cms.milestoneinternet.info/faqs",
     versions: [
       {
+        id: "original",
+        name: "Original Wireframe",
+        description: "The original wireframe page embedded directly for side-by-side comparison with recreated layouts.",
+        tags: ["Wireframe", "Reference", "Original"],
+        isIframe: true,
+      },
+      {
         id: "v1-original",
         name: "Version A — Classic",
         description: "Sidebar navigation with category filters, search bar, and accordion FAQ list. Category labels on each question. Hero banner header.",
@@ -94,6 +123,13 @@ export const layoutPages: LayoutPage[] = [
     pageName: "Pet Friendly",
     sourceUrl: "https://maple-2024.web4cms.milestoneinternet.info/pet-friendly",
     versions: [
+      {
+        id: "original",
+        name: "Original Wireframe",
+        description: "The original wireframe page embedded directly for side-by-side comparison with recreated layouts.",
+        tags: ["Wireframe", "Reference", "Original"],
+        isIframe: true,
+      },
       {
         id: "v1-original",
         name: "Version A — Classic",
@@ -114,6 +150,13 @@ export const layoutPages: LayoutPage[] = [
     sourceUrl: "https://maple-2024.web4cms.milestoneinternet.info/accessibility",
     versions: [
       {
+        id: "original",
+        name: "Original Wireframe",
+        description: "The original wireframe page embedded directly for side-by-side comparison with recreated layouts.",
+        tags: ["Wireframe", "Reference", "Original"],
+        isIframe: true,
+      },
+      {
         id: "v1-original",
         name: "Version A — Classic",
         description: "Hero banner with icon, intro text, accordion-based feature categories, and a contact CTA section.",
@@ -132,6 +175,13 @@ export const layoutPages: LayoutPage[] = [
     pageName: "Email Offers",
     sourceUrl: "https://maple-2024.web4cms.milestoneinternet.info/email-offers",
     versions: [
+      {
+        id: "original",
+        name: "Original Wireframe",
+        description: "The original wireframe page embedded directly for side-by-side comparison with recreated layouts.",
+        tags: ["Wireframe", "Reference", "Original"],
+        isIframe: true,
+      },
       {
         id: "v1-original",
         name: "Version A — Classic",
@@ -152,6 +202,13 @@ export const layoutPages: LayoutPage[] = [
     sourceUrl: "https://maple-2024.web4cms.milestoneinternet.info/business-travel",
     versions: [
       {
+        id: "original",
+        name: "Original Wireframe",
+        description: "The original wireframe page embedded directly for side-by-side comparison with recreated layouts.",
+        tags: ["Wireframe", "Reference", "Original"],
+        isIframe: true,
+      },
+      {
         id: "v1-original",
         name: "Version A — Classic",
         description: "Hero banner, intro text, icon-list business amenities, zigzag executive room section, and FAQ accordion.",
@@ -171,6 +228,13 @@ export const layoutPages: LayoutPage[] = [
     sourceUrl: "https://maple-2024.web4cms.milestoneinternet.info/spa",
     versions: [
       {
+        id: "original",
+        name: "Original Wireframe",
+        description: "The original wireframe page embedded directly for side-by-side comparison with recreated layouts.",
+        tags: ["Wireframe", "Reference", "Original"],
+        isIframe: true,
+      },
+      {
         id: "v1-original",
         name: "Version A — Classic",
         description: "Full hero image, intro text, 2x2 services grid with prices, 3-column package cards with booking, and FAQ accordion.",
@@ -189,6 +253,13 @@ export const layoutPages: LayoutPage[] = [
     pageName: "Golf",
     sourceUrl: "https://maple-2024.web4cms.milestoneinternet.info/golf/golf",
     versions: [
+      {
+        id: "original",
+        name: "Original Wireframe",
+        description: "The original wireframe page embedded directly for side-by-side comparison with recreated layouts.",
+        tags: ["Wireframe", "Reference", "Original"],
+        isIframe: true,
+      },
       {
         id: "v1-original",
         name: "Version A — Classic",
