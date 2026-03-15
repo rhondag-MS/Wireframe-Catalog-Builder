@@ -91,6 +91,19 @@ Generated Zod schemas from the OpenAPI spec (e.g. `HealthCheckResponse`). Used b
 
 Generated React Query hooks and fetch client from the OpenAPI spec (e.g. `useHealthCheck`, `healthCheck`).
 
+### `artifacts/layout-catalog` (`@workspace/layout-catalog`)
+
+Website Layout Catalog — a React + Vite frontend-only app for browsing and comparing website layout designs. Built from analyzing the Maple Hotel wireframe site.
+
+- Catalog page at `/` shows all pages and their layout versions as browsable cards
+- Preview pages at `/preview/:pageId/:versionId` render full layout recreations
+- Layout data defined in `src/data/layouts.ts`
+- Layout components organized under `src/layouts/v1-original/` (Classic Hotel) and `src/layouts/v2-modern/` (Modern Boutique)
+- Each layout version has: Header, HeroSection, FeaturesGrid/Cards, ContentSlider/GalleryScroll, AwardsSection, AccessibilitySection, ServicesGrid/Masonry, FAQSection, Footer
+- Uses lucide-react for icons, Tailwind CSS for styling
+- Preview toolbar allows switching between versions and linking back to original wireframe
+- No backend dependencies
+
 ### `scripts` (`@workspace/scripts`)
 
 Utility scripts package. Each script is a `.ts` file in `src/` with a corresponding npm script in `package.json`. Run scripts via `pnpm --filter @workspace/scripts run <script>`. Scripts can import any workspace package (e.g., `@workspace/db`) by adding it as a dependency in `scripts/package.json`.
