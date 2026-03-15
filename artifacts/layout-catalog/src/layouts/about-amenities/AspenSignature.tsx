@@ -56,14 +56,16 @@ export default function AspenSignature() {
               Esc<span className="text-lg">A</span>pe
             </span>
           </div>
-          <nav className="hidden md:flex items-center gap-7 text-[12px] text-white/80">
-            {["Our Hotel", "Rooms", "Specials", "Meetings", "Weddings", "Explore Nearby", "Gallery"].map((item) => (
-              <a key={item} href="#" className="hover:text-white transition">{item}</a>
-            ))}
-          </nav>
-          <div className="flex items-center gap-1.5 text-white/80">
-            <Phone className="w-3.5 h-3.5" />
-            <span className="text-[13px]">888-666-1234</span>
+          <div className="hidden md:flex items-center gap-7">
+            <nav className="flex items-center gap-7 text-[12px] text-white/80">
+              {["Our Hotel", "Rooms", "Specials", "Meetings", "Weddings", "Explore Nearby", "Gallery"].map((item) => (
+                <a key={item} href="#" className="hover:text-white transition">{item}</a>
+              ))}
+            </nav>
+            <div className="flex items-center gap-1.5 text-white/80">
+              <Phone className="w-3.5 h-3.5" />
+              <span className="text-[13px]">888-666-1234</span>
+            </div>
           </div>
         </div>
       </header>
