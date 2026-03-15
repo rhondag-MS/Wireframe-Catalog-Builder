@@ -81,9 +81,12 @@ export default function AspenSignature() {
             <span className="text-xs tracking-[0.3em] text-[#8B7355] uppercase">Est. 1985</span>
             <div className="w-12 h-px bg-[#8B7355]" />
           </div>
-          <p className="text-[#8B7355] text-lg max-w-xl mx-auto leading-relaxed italic" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
+          <p className="text-[#8B7355] text-lg max-w-xl mx-auto leading-relaxed italic mb-8" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
             "Every stay writes a new chapter. Every guest becomes part of our story."
           </p>
+          <a href="#" className="inline-block border border-[#E8A0A0] text-[#E8A0A0] px-8 py-3 text-[12px] tracking-[0.2em] uppercase hover:bg-[#E8A0A0] hover:text-white transition">
+            Explore Our Rooms
+          </a>
         </div>
       </section>
 
@@ -135,6 +138,11 @@ export default function AspenSignature() {
               </div>
             ))}
           </div>
+          <div className="text-center mt-10">
+            <a href="#" className="inline-block border border-[#E8A0A0] text-[#E8A0A0] px-8 py-3 text-[12px] tracking-[0.2em] uppercase hover:bg-[#E8A0A0] hover:text-white transition">
+              View All Amenities
+            </a>
+          </div>
         </div>
       </section>
 
@@ -172,8 +180,8 @@ export default function AspenSignature() {
               Accessibility isn't an afterthought — it's woven into our story. ADA-compliant rooms,
               trained staff, and thoughtful design ensure every guest feels welcomed and valued.
             </p>
-            <a href="#" className="inline-flex items-center gap-2 text-[#8B7355] text-sm tracking-wider uppercase mt-6 hover:text-[#2C2418] transition">
-              Learn More <ArrowRight className="w-4 h-4" />
+            <a href="#" className="inline-block border border-[#E8A0A0] text-[#E8A0A0] px-8 py-3 text-[12px] tracking-[0.2em] uppercase mt-6 hover:bg-[#E8A0A0] hover:text-white transition">
+              View Accessibility Features
             </a>
           </div>
         </div>
