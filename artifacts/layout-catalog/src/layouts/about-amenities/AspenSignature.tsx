@@ -84,7 +84,7 @@ export default function AspenSignature() {
           <p className="text-[#8B7355] text-lg max-w-xl mx-auto leading-relaxed italic mb-8" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
             "Every stay writes a new chapter. Every guest becomes part of our story."
           </p>
-          <a href="#" className="inline-block border border-[#A85555] text-[#A85555] px-8 py-3 text-[12px] tracking-[0.2em] uppercase hover:bg-[#A85555] hover:text-white transition">
+          <a href="#" className="inline-block bg-[#E8A0A0] text-[#2C2418] border border-[#E8A0A0] px-8 py-3 text-[12px] tracking-[0.2em] uppercase hover:bg-[#d9898a] transition">
             Explore Our Rooms
           </a>
         </div>
@@ -139,7 +139,7 @@ export default function AspenSignature() {
             ))}
           </div>
           <div className="text-center mt-10">
-            <a href="#" className="inline-block border border-[#A85555] text-[#A85555] px-8 py-3 text-[12px] tracking-[0.2em] uppercase hover:bg-[#A85555] hover:text-white transition">
+            <a href="#" className="inline-block bg-[#E8A0A0] text-[#2C2418] border border-[#E8A0A0] px-8 py-3 text-[12px] tracking-[0.2em] uppercase hover:bg-[#d9898a] transition">
               View All Amenities
             </a>
           </div>
