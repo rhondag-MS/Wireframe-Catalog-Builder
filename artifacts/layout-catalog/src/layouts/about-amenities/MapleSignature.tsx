@@ -46,23 +46,26 @@ export default function MapleSignature() {
 
   return (
     <div className="min-h-screen bg-white">
-      <header className="absolute top-0 left-0 right-0 z-50">
-        <div className="max-w-7xl mx-auto px-8 h-20 flex items-center justify-between">
-          <div className="text-white">
-            <span className="text-xl tracking-[0.2em]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>MADEUP</span>
-            <span className="block text-[9px] tracking-[0.35em] text-white/60 -mt-1" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>hotel</span>
-          </div>
-          <nav className="hidden md:flex items-center gap-6 text-[11px] text-white/80 tracking-wider uppercase">
-            {["Rooms", "Specials", "Gallery", "Dining", "Meetings", "Weddings", "Things to Do"].map((item) => (
-              <a key={item} href="#" className="hover:text-white transition">{item}</a>
-            ))}
-          </nav>
-          <div className="flex items-center gap-4">
-            <span className="flex items-center gap-1.5 text-white/70 text-[11px]"><Phone className="w-3 h-3" /> 123.456.7890</span>
-            <button className="bg-[#C64A2C] text-white px-5 py-2 text-[11px] font-medium tracking-wider uppercase hover:bg-[#A83E24] transition">
+      <header className="bg-white sticky top-12 z-50 border-b border-gray-200">
+        <div className="max-w-7xl mx-auto px-8">
+          <div className="flex items-center justify-between h-16">
+            <div className="flex items-center gap-1.5 text-[#1a1a2e] text-[12px]">
+              <Phone className="w-3.5 h-3.5" />
+              <span>123-456-7890</span>
+            </div>
+            <div className="text-center text-[#1a1a2e]">
+              <span className="text-2xl tracking-[0.15em] italic" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>ESCAPE</span>
+              <span className="block text-[9px] tracking-[0.35em] uppercase -mt-1" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Hotel</span>
+            </div>
+            <button className="border border-[#1a1a2e] text-[#1a1a2e] px-5 py-2 text-[12px] tracking-wider hover:bg-[#1a1a2e] hover:text-white transition">
               Book Now
             </button>
           </div>
+          <nav className="flex items-center justify-center gap-8 pb-3 text-[11px] text-[#1a1a2e] tracking-[0.15em] uppercase">
+            {["About Us", "Rooms", "Dining", "Meetings & Events", "Offers", "Explore", "Gallery"].map((item) => (
+              <a key={item} href="#" className="hover:text-[#8B7355] transition">{item}</a>
+            ))}
+          </nav>
         </div>
       </header>
 
@@ -76,11 +79,11 @@ export default function MapleSignature() {
 
       <section className="py-16 px-4">
         <div className="max-w-3xl mx-auto text-center">
-          <p className="text-sm uppercase tracking-[0.25em] text-[#8B7355] mb-4">Welcome to Madeup Hotel</p>
+          <p className="text-sm uppercase tracking-[0.25em] text-[#8B7355] mb-4">Welcome to Escape Hotel</p>
           <h2 className="text-3xl md:text-4xl font-serif font-bold text-[#1a1a2e] mb-6">Experience Luxury & Comfort</h2>
           <div className="w-16 h-px bg-[#8B7355] mx-auto mb-6" />
           <p className="text-gray-600 leading-relaxed text-lg">
-            Nestled in the heart of the city, Madeup Hotel offers an unparalleled blend of modern luxury and timeless elegance.
+            Nestled in the heart of the city, Escape Hotel offers an unparalleled blend of modern luxury and timeless elegance.
             From our meticulously designed rooms to our world-class amenities, every detail is crafted to ensure your stay is nothing short of extraordinary.
           </p>
         </div>
@@ -125,14 +128,19 @@ export default function MapleSignature() {
               <h3 className="text-2xl md:text-3xl font-serif font-bold text-[#1a1a2e] mb-4">{slide.title}</h3>
               <div className="w-12 h-px bg-[#8B7355] mb-4" />
               <p className="text-gray-600 leading-relaxed mb-6">{slide.description}</p>
-              <div className="flex items-center gap-3">
-                <button onClick={() => setCurrent((c) => (c === 0 ? slides.length - 1 : c - 1))} className="w-10 h-10 border-2 border-[#1a1a2e] flex items-center justify-center hover:bg-[#1a1a2e] hover:text-white transition">
-                  <ChevronLeft className="w-5 h-5" />
-                </button>
-                <span className="text-sm text-gray-500 font-serif">{current + 1} / {slides.length}</span>
-                <button onClick={() => setCurrent((c) => (c === slides.length - 1 ? 0 : c + 1))} className="w-10 h-10 border-2 border-[#1a1a2e] flex items-center justify-center hover:bg-[#1a1a2e] hover:text-white transition">
-                  <ChevronRight className="w-5 h-5" />
-                </button>
+              <div className="flex items-center gap-4">
+                <div className="flex items-center gap-3">
+                  <button onClick={() => setCurrent((c) => (c === 0 ? slides.length - 1 : c - 1))} className="w-10 h-10 border-2 border-[#1a1a2e] flex items-center justify-center hover:bg-[#1a1a2e] hover:text-white transition">
+                    <ChevronLeft className="w-5 h-5" />
+                  </button>
+                  <span className="text-sm text-gray-500 font-serif">{current + 1} / {slides.length}</span>
+                  <button onClick={() => setCurrent((c) => (c === slides.length - 1 ? 0 : c + 1))} className="w-10 h-10 border-2 border-[#1a1a2e] flex items-center justify-center hover:bg-[#1a1a2e] hover:text-white transition">
+                    <ChevronRight className="w-5 h-5" />
+                  </button>
+                </div>
+                <a href="#" className="border border-[#1a1a2e] text-[#1a1a2e] px-6 py-2.5 text-[12px] tracking-[0.15em] uppercase hover:bg-[#1a1a2e] hover:text-white transition">
+                  View All Rooms
+                </a>
               </div>
             </div>
           </div>
@@ -214,30 +222,71 @@ export default function MapleSignature() {
         </div>
       </section>
 
-      <footer className="bg-[#1a1a2e] text-white py-12 px-4">
-        <div className="max-w-6xl mx-auto grid md:grid-cols-4 gap-8">
-          <div>
-            <div className="mb-2">
-              <span className="text-lg tracking-[0.2em]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>MADEUP</span>
-              <span className="block text-[9px] tracking-[0.35em] text-gray-500 -mt-1" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>hotel</span>
-            </div>
-            <p className="text-sm text-gray-400">123 Main Street<br />San Jose, CA 95113</p>
-          </div>
-          <div>
-            <h4 className="text-xs font-semibold uppercase tracking-wider mb-4">Contact Us</h4>
-            <p className="text-sm text-gray-400">Phone: 123.456.7890<br />info@madeuphotel.com</p>
-          </div>
-          <div>
-            <h4 className="text-xs font-semibold uppercase tracking-wider mb-4">Quick Links</h4>
-            <div className="space-y-2">{["Rooms", "Specials", "Gallery", "Dining"].map((l) => <a key={l} href="#" className="block text-sm text-gray-400 hover:text-white transition">{l}</a>)}</div>
-          </div>
-          <div>
-            <h4 className="text-xs font-semibold uppercase tracking-wider mb-4">Explore</h4>
-            <div className="space-y-2">{["Meetings", "Weddings", "Things to Do"].map((s) => <a key={s} href="#" className="block text-sm text-gray-400 hover:text-white transition">{s}</a>)}</div>
-          </div>
+      <footer className="relative text-white">
+        <div className="absolute inset-0 z-0">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1440&h=500&fit=crop&q=80" alt="Mountains" className="w-full h-full object-cover" />
+          <div className="absolute inset-0 bg-[#2C4A6E]/85" />
         </div>
-        <div className="max-w-6xl mx-auto mt-8 pt-8 border-t border-gray-700 text-center text-xs text-gray-500">
-          &copy; 2025 Madeup Hotel. All rights reserved.
+        <div className="relative z-10 pt-14 pb-0">
+          <div className="max-w-6xl mx-auto px-8">
+            <div className="grid md:grid-cols-4 gap-10 mb-10">
+              <div>
+                <p className="text-lg font-bold mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Logo</p>
+                <h3 className="text-xl font-bold tracking-wide uppercase mb-6">Sign Up For Exclusive News</h3>
+                <div className="flex gap-2 mb-3">
+                  <input type="email" placeholder="Enter your email" className="flex-1 bg-white/20 border border-white/30 text-white text-sm py-2.5 px-3 placeholder:text-white/60 outline-none focus:border-white/50" />
+                  <button className="bg-white/20 border border-white/30 text-white px-4 py-2.5 text-[12px] tracking-wider hover:bg-white/30 transition">
+                    Subscribe
+                  </button>
+                </div>
+                <p className="text-[10px] text-white/50 leading-relaxed">
+                  By subscribing you agree to with our <a href="#" className="underline">Privacy Policy</a> and provide consent to receive updates from our company.
+                </p>
+              </div>
+              <div>
+                <h4 className="text-sm font-semibold mb-4">Contact Us</h4>
+                <div className="space-y-3 text-sm text-white/70">
+                  <p>322 Street name, City, State 91505</p>
+                  <p>123.456.7890</p>
+                  <p>example@email.com</p>
+                </div>
+              </div>
+              <div>
+                <h4 className="text-sm font-semibold mb-4">Links</h4>
+                <div className="space-y-2">
+                  {["Contact Us", "Careers", "Blog", "FAQs", "Accessibility"].map((l) => (
+                    <a key={l} href="#" className="block text-sm text-white/70 hover:text-white transition">{l}</a>
+                  ))}
+                </div>
+              </div>
+              <div>
+                <h4 className="text-sm font-semibold mb-4">Follow Us</h4>
+                <div className="space-y-3">
+                  {[
+                    { name: "Facebook", icon: "f" },
+                    { name: "Instagram", icon: "ig" },
+                    { name: "Twitter", icon: "X" },
+                    { name: "Youtube", icon: "yt" },
+                  ].map((s) => (
+                    <a key={s.name} href="#" className="flex items-center gap-3 text-sm text-white/70 hover:text-white transition">
+                      <span className="w-6 h-6 border border-white/30 rounded-full flex items-center justify-center text-[10px]">{s.icon}</span>
+                      {s.name}
+                    </a>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="border-t border-white/20">
+            <div className="max-w-6xl mx-auto px-8 py-4 flex flex-wrap items-center justify-between text-[11px] text-white/50">
+              <span>&copy; 2025 Escape Hotel. All Rights Reserved</span>
+              <div className="flex gap-6">
+                {["Privacy Policy", "Terms of Service", "Sitemap"].map((l) => (
+                  <a key={l} href="#" className="underline hover:text-white transition">{l}</a>
+                ))}
+              </div>
+            </div>
+          </div>
         </div>
       </footer>
     </div>
