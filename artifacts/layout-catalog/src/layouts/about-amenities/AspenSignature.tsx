@@ -138,11 +138,6 @@ export default function AspenSignature() {
               </div>
             ))}
           </div>
-          <div className="text-center mt-10">
-            <a href="#" className="inline-block bg-[#E8A0A0] text-[#2C2418] border border-[#E8A0A0] px-8 py-3 text-[12px] tracking-[0.2em] uppercase hover:bg-[#d9898a] transition">
-              View All Amenities
-            </a>
-          </div>
         </div>
       </section>
 
