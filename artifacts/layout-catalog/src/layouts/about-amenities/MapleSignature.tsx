@@ -147,7 +147,7 @@ export default function MapleSignature() {
         </div>
       </section>
 
-      <section className="py-16 px-4 bg-[#1a1a2e] text-white">
+      <section className="py-16 px-4 bg-[#2C4A6E] text-white">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl font-serif font-bold text-center mb-3">Awards and Accolades</h2>
           <div className="w-16 h-px bg-[#8B7355] mx-auto mb-12" />
