@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, Fragment } from "react";
 import { Phone, Flag, Target, Ruler, Star } from "lucide-react";
 import GolfTabs from "../golf-shared/GolfTabs";
 import CourseMap from "./shared/CourseMap";
@@ -88,16 +88,16 @@ export default function AspenGolfCourse() {
             <p className="text-[9px] uppercase tracking-[0.35em]" style={{ color: "#FFCDB2" }}>Course at a Glance</p>
             <div className="h-px flex-1 max-w-[60px]" style={{ background: "linear-gradient(270deg, transparent, #FFCDB240)" }} />
           </div>
-          <div className="flex items-center justify-between max-w-4xl mx-auto">
+          <div className="grid grid-cols-[1fr_auto_1fr_auto_1fr_auto_1fr] items-center max-w-4xl mx-auto">
             {courseStats.map((stat, i) => (
-              <div key={stat.label} className="flex items-center flex-1 justify-center">
+              <Fragment key={stat.label}>
                 {i > 0 && (
-                  <div className="w-px h-16 mr-auto relative">
-                    <div className="absolute inset-0" style={{ background: "linear-gradient(180deg, transparent, #FFCDB225, transparent)" }} />
-                    <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-1.5 h-1.5 rounded-full" style={{ backgroundColor: "#FFCDB230" }} />
+                  <div className="w-px h-16 justify-self-center relative">
+                    <div className="absolute inset-0" style={{ background: "linear-gradient(180deg, transparent 10%, #FFCDB2 50%, transparent 90%)", opacity: 0.5 }} />
+                    <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-2 h-2 rounded-full" style={{ backgroundColor: "#FFCDB2", opacity: 0.6, boxShadow: "0 0 8px #FFCDB280, 0 0 16px #FFCDB240" }} />
                   </div>
                 )}
-                <div className="text-center relative group">
+                <div className="text-center relative justify-self-center">
                   <div className="w-11 h-11 mx-auto mb-2.5 rounded-full flex items-center justify-center relative" style={{ background: "linear-gradient(135deg, #FFCDB218, #E5989B10)", border: "1px solid #FFCDB225", boxShadow: "0 4px 20px rgba(255,205,178,0.08), inset 0 1px 0 #FFCDB215" }}>
                     <div className="absolute inset-0 rounded-full" style={{ background: "radial-gradient(circle at 30% 30%, #FFCDB210, transparent 60%)" }} />
                     <stat.icon className="w-4.5 h-4.5 relative" style={{ color: "#FFCDB2" }} />
@@ -105,7 +105,7 @@ export default function AspenGolfCourse() {
                   <p className="text-2xl font-bold mb-1 tracking-tight" style={{ color: "#FBF9F6", fontFamily: "'Playfair Display', Georgia, serif", textShadow: "0 2px 8px rgba(0,0,0,0.15)" }}>{stat.value}</p>
                   <p className="text-[9px] uppercase tracking-[0.25em]" style={{ color: "#FFCDB2", letterSpacing: "0.25em" }}>{stat.label}</p>
                 </div>
-              </div>
+              </Fragment>
             ))}
           </div>
         </div>
