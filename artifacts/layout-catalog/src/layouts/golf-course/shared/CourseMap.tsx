@@ -50,7 +50,6 @@ export default function CourseMap({
                 width: "clamp(26px, 4vw, 38px)",
                 height: "clamp(26px, 4vw, 38px)",
                 backgroundColor: "transparent",
-                ringColor: markerColor,
                 ["--tw-ring-color" as string]: markerColor,
               }}
               aria-label={`Hole ${hole.number} – Par ${hole.par}, ${hole.yards} yards`}
