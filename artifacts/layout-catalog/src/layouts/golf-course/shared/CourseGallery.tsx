@@ -87,7 +87,7 @@ export default function CourseGallery({
         >
           {courseImages.map((img, i) => (
             <div key={i} className="w-full flex-shrink-0 relative">
-              <div className="relative w-full" style={{ paddingBottom: "50%" }}>
+              <div className="relative w-full" style={{ paddingBottom: "33%" }}>
                 <img
                   src={img.src}
                   alt={img.caption}
