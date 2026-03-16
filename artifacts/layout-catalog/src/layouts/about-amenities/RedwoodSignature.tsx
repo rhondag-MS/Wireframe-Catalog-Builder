@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Wifi, Car, Dumbbell, UtensilsCrossed, Waves, Accessibility, Award, ChevronDown, ArrowRight, Plus, Minus } from "lucide-react";
+import { Wifi, Car, Dumbbell, UtensilsCrossed, Waves, Accessibility, Award, ChevronDown, ArrowRight, Plus, Minus, Facebook, Instagram, Youtube } from "lucide-react";
 
 const features = [
   { icon: Wifi, title: "Complimentary WiFi", description: "High-speed internet access throughout the hotel." },
@@ -35,21 +35,26 @@ export default function RedwoodSignature() {
 
   return (
     <div className="min-h-screen bg-white" style={{ fontFamily: "'Inter', system-ui, sans-serif" }}>
-      <header className="fixed top-12 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-100">
-        <div className="max-w-7xl mx-auto px-8 h-16 flex items-center justify-between">
-          <div>
-            <span className="text-lg tracking-[0.2em] text-[#1B2A4A]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>MADEUP</span>
-            <span className="block text-[8px] tracking-[0.35em] text-gray-400 -mt-1 uppercase">Hotel</span>
+      <header className="fixed top-12 left-0 right-0 z-50 bg-[#3D4A3A] text-white">
+        <div className="max-w-7xl mx-auto px-8 h-14 flex items-center justify-between">
+          <div className="flex-shrink-0">
+            <span className="text-xl tracking-[0.15em]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>MADEUP</span>
+            <span className="block text-[8px] tracking-[0.35em] text-white/70 -mt-1 uppercase">Hotel</span>
           </div>
-          <nav className="hidden md:flex items-center gap-5 text-[11px] text-gray-500 tracking-wider uppercase">
-            {["Rooms", "Dining", "Events", "Offers", "Things to Do", "Gallery", "Contact"].map((item) => (
-              <a key={item} href="#" className="hover:text-gray-900 transition">{item}</a>
+          <nav className="hidden lg:flex items-center gap-5 text-[11px] tracking-wider uppercase">
+            {["About Us", "Rooms", "Dining", "Meetings & Events", "Offers"].map((item) => (
+              <a key={item} href="#" className="hover:text-white/70 transition">{item}</a>
+            ))}
+            <a href="#" className="hover:text-white/70 transition flex items-center gap-1">
+              Explore <ChevronDown className="w-3 h-3" />
+            </a>
+            {["Gallery", "FAQs"].map((item) => (
+              <a key={item} href="#" className="hover:text-white/70 transition">{item}</a>
             ))}
           </nav>
-          <div className="flex items-center gap-4 text-[11px] text-gray-500">
-            <span>59°F</span>
-            <span>123-456-7890</span>
-          </div>
+          <button className="bg-[#C2703E] hover:bg-[#A85E33] text-white px-5 py-2.5 text-[11px] font-bold tracking-wider uppercase transition flex-shrink-0">
+            Book Your Stay
+          </button>
         </div>
       </header>
 
@@ -181,17 +186,43 @@ export default function RedwoodSignature() {
         </div>
       </section>
 
-      <footer className="py-16 px-8 border-t border-gray-100">
-        <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
-          <div>
-            <span className="text-sm tracking-[0.2em] text-gray-400" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>MADEUP</span>
-            <span className="block text-[8px] tracking-[0.35em] text-gray-300 -mt-1 uppercase">Hotel</span>
+      <footer className="bg-[#F5F0E8] text-[#3D4A3A] px-8">
+        <div className="max-w-3xl mx-auto text-center pt-16 pb-6">
+          <div className="mb-6">
+            <span className="text-3xl tracking-[0.15em] block" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>MADEUP</span>
+            <span className="block text-xs tracking-[0.35em] text-[#3D4A3A]/60 mt-1 uppercase">Hotel</span>
           </div>
-          <p className="text-xs text-gray-400">&copy; 2025 Madeup Hotel. All rights reserved.</p>
-          <div className="flex items-center gap-6 text-xs text-gray-400">
-            <a href="#" className="hover:text-gray-900 transition">Privacy</a>
-            <a href="#" className="hover:text-gray-900 transition">Terms</a>
-            <a href="#" className="hover:text-gray-900 transition">Sitemap</a>
+          <p className="text-sm text-[#3D4A3A]/70 mb-2">322 Street name, City, State 91505</p>
+          <p className="text-sm text-[#3D4A3A]/70">
+            Reservations: <a href="tel:1234567890" className="text-[#C2703E] hover:underline">123.456.7890</a>
+            {" | "}
+            Email: <a href="mailto:example@email.com" className="text-[#C2703E] hover:underline">example@email.com</a>
+          </p>
+
+          <hr className="border-[#3D4A3A]/20 my-8" />
+
+          <div className="flex justify-center gap-8 text-[12px] tracking-wider uppercase mb-8">
+            {["Contact Us", "Careers", "Blog", "FAQs"].map((link) => (
+              <a key={link} href="#" className="hover:text-[#C2703E] transition">{link}</a>
+            ))}
+          </div>
+
+          <div className="flex justify-center gap-5 mb-8">
+            <a href="#" className="text-[#3D4A3A]/60 hover:text-[#3D4A3A] transition"><Facebook className="w-5 h-5" /></a>
+            <a href="#" className="text-[#3D4A3A]/60 hover:text-[#3D4A3A] transition"><Instagram className="w-5 h-5" /></a>
+            <a href="#" className="text-[#3D4A3A]/60 hover:text-[#3D4A3A] transition">
+              <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12.006 4.295c-2.67 0-5.338.784-7.645 2.353H0l1.963 2.135a4.954 4.954 0 00-.962 2.922c0 2.738 2.213 4.96 4.942 4.96 1.398 0 2.66-.587 3.559-1.523L12 18.202l2.498-2.86a4.942 4.942 0 003.56 1.523c2.728 0 4.942-2.222 4.942-4.96a4.955 4.955 0 00-.963-2.922L24 6.848h-4.36a13.573 13.573 0 00-7.634-2.553zM5.943 15.241a3.63 3.63 0 01-3.618-3.627 3.63 3.63 0 013.618-3.627 3.63 3.63 0 013.618 3.627 3.63 3.63 0 01-3.618 3.627zm12.114 0a3.63 3.63 0 01-3.618-3.627 3.63 3.63 0 013.618-3.627 3.63 3.63 0 013.618 3.627 3.63 3.63 0 01-3.618 3.627zM5.943 9.292a2.322 2.322 0 100 4.644 2.322 2.322 0 000-4.644zm12.114 0a2.322 2.322 0 100 4.644 2.322 2.322 0 000-4.644z" />
+              </svg>
+            </a>
+            <a href="#" className="text-[#3D4A3A]/60 hover:text-[#3D4A3A] transition"><Youtube className="w-5 h-5" /></a>
+          </div>
+
+          <div className="flex flex-wrap justify-center items-center gap-4 text-xs text-[#3D4A3A]/50 pb-6">
+            <a href="#" className="hover:text-[#3D4A3A] transition">Privacy Policy</a>
+            <a href="#" className="hover:text-[#3D4A3A] transition">Sitemap</a>
+            <a href="#" className="hover:text-[#3D4A3A] transition">Accessibility</a>
+            <span>&copy; 2025 Madeup Hotel. All Rights Reserved</span>
           </div>
         </div>
       </footer>
