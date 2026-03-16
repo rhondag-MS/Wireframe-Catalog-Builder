@@ -134,8 +134,8 @@ export default function RosewoodSignature() {
           <div className="grid md:grid-cols-3 gap-6">
             {teamMembers.map((member) => (
               <div key={member.name} className="group bg-white border border-gray-100 overflow-hidden hover:shadow-lg transition-all">
-                <div className="relative h-56 overflow-hidden">
-                  <img src={member.image} alt={member.name} className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+                <div className="relative h-72 overflow-hidden">
+                  <img src={member.image} alt={member.name} className="w-full h-full object-cover object-[center_20%] group-hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="p-5">
                   <div className="flex items-center justify-between mb-1">
