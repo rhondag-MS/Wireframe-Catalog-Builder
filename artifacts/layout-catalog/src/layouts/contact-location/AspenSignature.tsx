@@ -19,11 +19,11 @@ export default function AspenSignature() {
   const [formData, setFormData] = useState({ name: "", email: "", phone: "", subject: "", message: "" });
 
   return (
-    <div className="min-h-screen bg-[#FAF7F2]">
+    <div className="min-h-screen bg-[#FBF9F6]">
       <header className="bg-white sticky top-12 z-50 border-b border-gray-100">
         <div className="max-w-7xl mx-auto px-8 h-16 flex items-center justify-between">
           <div className="text-[#2C2418]">
-            <span className="block text-[9px] tracking-[0.2em] text-[#C64A2C] uppercase" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Hotel</span>
+            <span className="block text-[9px] tracking-[0.2em] text-[#E5989B] uppercase" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Hotel</span>
             <span className="text-2xl tracking-wide uppercase" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
               Esc<span className="text-lg">A</span>pe
             </span>
@@ -69,7 +69,7 @@ export default function AspenSignature() {
         <div className="max-w-6xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 items-start">
             <div>
-              <span className="text-6xl font-bold text-[#E8E0D4]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>01</span>
+              <span className="text-6xl font-bold text-[#FFCDB2]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>01</span>
               <h2 className="text-3xl text-[#2C2418] mt-2 mb-6" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Find Us</h2>
               <div className="space-y-6">
                 <div className="flex items-start gap-4">
@@ -102,7 +102,7 @@ export default function AspenSignature() {
                 </div>
               </div>
             </div>
-            <div className="bg-[#E8E0D4]/30 h-[400px] flex items-center justify-center border border-[#E8E0D4]">
+            <div className="bg-[#FFCDB2]/30 h-[400px] flex items-center justify-center border border-[#FFCDB2]">
               <div className="text-center">
                 <MapPin className="w-12 h-12 text-[#8B7355] mx-auto mb-4" />
                 <p className="text-[#8B7355] text-sm tracking-wider uppercase">Interactive Map</p>
@@ -113,17 +113,17 @@ export default function AspenSignature() {
         </div>
       </section>
 
-      <div className="h-8 bg-gradient-to-b from-[#FAF7F2] to-[#E8F0ED]" />
+      <div className="h-8 bg-gradient-to-b from-[#FBF9F6] to-[#E0EDEA]" />
 
-      <section className="py-10 px-8 bg-[#E8F0ED]">
+      <section className="py-10 px-8 bg-[#E0EDEA]">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-8">
-            <span className="text-6xl font-bold text-[#C5D5C5]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>02</span>
+            <span className="text-6xl font-bold text-[#E0EDEA]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>02</span>
             <h2 className="text-3xl text-[#2C2418] mt-2" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Department Directory</h2>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {departments.map((dept) => (
-              <div key={dept.name} className="bg-white/60 p-6 border border-[#E8E0D4]/50">
+              <div key={dept.name} className="bg-white/60 p-6 border border-[#FFCDB2]/50">
                 <dept.icon className="w-5 h-5 text-[#8B7355] mb-3" />
                 <h3 className="text-lg text-[#2C2418] mb-1" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{dept.name}</h3>
                 <p className="text-sm text-[#8B7355] mb-2">{dept.description}</p>
@@ -135,13 +135,13 @@ export default function AspenSignature() {
         </div>
       </section>
 
-      <div className="h-8 bg-gradient-to-b from-[#E8F0ED] to-[#FAF7F2]" />
+      <div className="h-8 bg-gradient-to-b from-[#E0EDEA] to-[#FBF9F6]" />
 
       <section className="py-10 px-8">
         <div className="max-w-6xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 items-start">
             <div>
-              <span className="text-6xl font-bold text-[#E8E0D4]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>03</span>
+              <span className="text-6xl font-bold text-[#FFCDB2]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>03</span>
               <h2 className="text-3xl text-[#2C2418] mt-2 mb-6" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Send a Message</h2>
               <p className="text-[#8B7355] mb-8 leading-relaxed">
                 Whether you're planning your stay or have a special request, we're here to help. Fill out the form below and our team will respond within 24 hours.
@@ -153,14 +153,14 @@ export default function AspenSignature() {
                     placeholder="Your Name"
                     value={formData.name}
                     onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                    className="bg-transparent border-b border-[#E8E0D4] text-[#2C2418] text-sm py-3 px-1 placeholder:text-[#8B7355]/50 outline-none focus:border-[#8B7355] transition"
+                    className="bg-transparent border-b border-[#FFCDB2] text-[#2C2418] text-sm py-3 px-1 placeholder:text-[#8B7355]/50 outline-none focus:border-[#8B7355] transition"
                   />
                   <input
                     type="email"
                     placeholder="Email Address"
                     value={formData.email}
                     onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                    className="bg-transparent border-b border-[#E8E0D4] text-[#2C2418] text-sm py-3 px-1 placeholder:text-[#8B7355]/50 outline-none focus:border-[#8B7355] transition"
+                    className="bg-transparent border-b border-[#FFCDB2] text-[#2C2418] text-sm py-3 px-1 placeholder:text-[#8B7355]/50 outline-none focus:border-[#8B7355] transition"
                   />
                 </div>
                 <div className="grid grid-cols-2 gap-4">
@@ -169,12 +169,12 @@ export default function AspenSignature() {
                     placeholder="Phone Number"
                     value={formData.phone}
                     onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                    className="bg-transparent border-b border-[#E8E0D4] text-[#2C2418] text-sm py-3 px-1 placeholder:text-[#8B7355]/50 outline-none focus:border-[#8B7355] transition"
+                    className="bg-transparent border-b border-[#FFCDB2] text-[#2C2418] text-sm py-3 px-1 placeholder:text-[#8B7355]/50 outline-none focus:border-[#8B7355] transition"
                   />
                   <select
                     value={formData.subject}
                     onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
-                    className="bg-transparent border-b border-[#E8E0D4] text-[#2C2418] text-sm py-3 px-1 outline-none focus:border-[#8B7355] transition"
+                    className="bg-transparent border-b border-[#FFCDB2] text-[#2C2418] text-sm py-3 px-1 outline-none focus:border-[#8B7355] transition"
                   >
                     <option value="">Select Subject</option>
                     <option value="reservations">Reservations</option>
@@ -189,21 +189,21 @@ export default function AspenSignature() {
                   rows={4}
                   value={formData.message}
                   onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                  className="w-full bg-transparent border-b border-[#E8E0D4] text-[#2C2418] text-sm py-3 px-1 placeholder:text-[#8B7355]/50 outline-none focus:border-[#8B7355] transition resize-none"
+                  className="w-full bg-transparent border-b border-[#FFCDB2] text-[#2C2418] text-sm py-3 px-1 placeholder:text-[#8B7355]/50 outline-none focus:border-[#8B7355] transition resize-none"
                 />
-                <button className="inline-flex items-center gap-2 bg-[#E8A0A0] text-[#2C2418] px-8 py-3 text-[12px] tracking-[0.2em] uppercase hover:bg-[#d9898a] transition">
+                <button className="inline-flex items-center gap-2 bg-[#E5989B] text-[#2C2418] px-8 py-3 text-[12px] tracking-[0.2em] uppercase hover:bg-[#FFB4A2] transition">
                   <Send className="w-3.5 h-3.5" /> Send Message
                 </button>
               </form>
             </div>
             <div>
               <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=700&h=500&fit=crop&q=80" alt="Hotel lobby" className="w-full h-[350px] object-cover mb-8" />
-              <div className="bg-[#E8F0ED] p-8">
+              <div className="bg-[#E0EDEA] p-8">
                 <h3 className="text-xl text-[#2C2418] mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Getting Here</h3>
                 {directions.map((d) => (
                   <div key={d.from} className="mb-4 last:mb-0">
                     <p className="text-sm font-medium text-[#2C2418] mb-1">{d.from}</p>
-                    <p className="text-xs text-[#5A6B5A] leading-relaxed">{d.detail}</p>
+                    <p className="text-xs text-[#8B7355] leading-relaxed">{d.detail}</p>
                   </div>
                 ))}
               </div>
@@ -212,7 +212,7 @@ export default function AspenSignature() {
         </div>
       </section>
 
-      <footer className="bg-[#E8A0A0] pt-14 pb-0">
+      <footer className="bg-[#E5989B] pt-14 pb-0">
         <div className="max-w-5xl mx-auto px-8">
           <div className="grid md:grid-cols-2 gap-12 mb-12">
             <div>

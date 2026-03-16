@@ -39,11 +39,11 @@ const packages = [
 
 export default function AspenSignature() {
   return (
-    <div className="min-h-screen bg-[#FAF7F2]">
+    <div className="min-h-screen bg-[#FBF9F6]">
       <header className="bg-white sticky top-12 z-50 border-b border-gray-100">
         <div className="max-w-7xl mx-auto px-8 h-16 flex items-center justify-between">
           <div className="text-[#2C2418]">
-            <span className="block text-[9px] tracking-[0.2em] text-[#C64A2C] uppercase" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Hotel</span>
+            <span className="block text-[9px] tracking-[0.2em] text-[#E5989B] uppercase" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Hotel</span>
             <span className="text-2xl tracking-wide uppercase" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
               Esc<span className="text-lg">A</span>pe
             </span>
@@ -85,7 +85,7 @@ export default function AspenSignature() {
         </div>
       </section>
 
-      <section className="py-4 px-8 bg-[#F5F0E8]">
+      <section className="py-4 px-8 bg-[#FBF9F6]">
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center justify-between">
             {courseDetails.map((d, i) => (
@@ -115,7 +115,7 @@ export default function AspenSignature() {
                 <img src={ch.image} alt={ch.title} className="w-full h-[450px] object-cover" />
               </div>
               <div className={i % 2 === 1 ? "lg:order-1" : ""}>
-                <span className="text-6xl font-bold text-[#E8E0D4]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{ch.number}</span>
+                <span className="text-6xl font-bold text-[#FFCDB2]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{ch.number}</span>
                 <h2 className="text-3xl text-[#2C2418] mt-2 mb-6" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{ch.title}</h2>
                 <p className="text-[#8B7355] leading-relaxed text-lg mb-6">{ch.body}</p>
                 <a href="#" className="inline-flex items-center gap-2 text-[#8B7355] text-sm tracking-wider uppercase hover:text-[#2C2418] transition">
@@ -127,9 +127,9 @@ export default function AspenSignature() {
         </section>
       ))}
 
-      <div className="h-8 bg-gradient-to-b from-[#FAF7F2] to-[#E8F0ED]" />
+      <div className="h-8 bg-gradient-to-b from-[#FBF9F6] to-[#E0EDEA]" />
 
-      <section className="py-10 px-8 bg-[#E8F0ED]">
+      <section className="py-10 px-8 bg-[#E0EDEA]">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-8">
             <p className="text-[#8B7355] text-sm tracking-[0.3em] uppercase mb-4">Play Your Way</p>
@@ -140,7 +140,7 @@ export default function AspenSignature() {
               <div key={pkg.name} className="bg-white p-8">
                 <h3 className="text-lg font-bold text-[#2C2418] mb-2" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{pkg.name}</h3>
                 <p className="text-2xl text-[#8B7355] mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{pkg.price}<span className="text-sm"> / person</span></p>
-                <p className="text-sm text-[#5A6B5A] leading-relaxed mb-6">{pkg.description}</p>
+                <p className="text-sm text-[#8B7355] leading-relaxed mb-6">{pkg.description}</p>
                 <a href="#" className="text-sm text-[#8B7355] tracking-wider uppercase hover:text-[#2C2418] transition inline-flex items-center gap-2">
                   Book Now <ArrowRight className="w-3.5 h-3.5" />
                 </a>
@@ -150,31 +150,31 @@ export default function AspenSignature() {
         </div>
       </section>
 
-      <div className="h-8 bg-gradient-to-b from-[#E8F0ED] to-[#FAF7F2]" />
+      <div className="h-8 bg-gradient-to-b from-[#E0EDEA] to-[#FBF9F6]" />
 
       <section className="py-10 px-8">
         <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-10 items-center">
           <img src="https://images.unsplash.com/photo-1593111774240-d529f12cf4bb?w=700&h=500&fit=crop&q=80" alt="Pro shop" className="w-full h-[350px] object-cover" />
           <div>
-            <span className="text-6xl font-bold text-[#E8E0D4]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>04</span>
+            <span className="text-6xl font-bold text-[#FFCDB2]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>04</span>
             <h2 className="text-3xl text-[#2C2418] mt-2 mb-6" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>The Pro Shop</h2>
             <p className="text-[#8B7355] leading-relaxed mb-6">
               Our fully stocked pro shop carries the latest equipment, apparel, and accessories
               from top brands. Our knowledgeable staff can help with club fitting, regripping,
               and personalized recommendations to elevate your game.
             </p>
-            <a href="#" className="inline-block bg-[#E8A0A0] text-[#2C2418] border border-[#E8A0A0] px-8 py-3 text-[12px] tracking-[0.2em] uppercase hover:bg-[#d9898a] transition">
+            <a href="#" className="inline-block bg-[#E5989B] text-[#2C2418] border border-[#E5989B] px-8 py-3 text-[12px] tracking-[0.2em] uppercase hover:bg-[#FFB4A2] transition">
               Book a Tee Time
             </a>
           </div>
         </div>
       </section>
 
-      <div className="h-8 bg-gradient-to-b from-[#FAF7F2] to-[#E8F0ED]" />
+      <div className="h-8 bg-gradient-to-b from-[#FBF9F6] to-[#E0EDEA]" />
 
-      <section className="py-10 px-8 bg-[#E8F0ED]">
+      <section className="py-10 px-8 bg-[#E0EDEA]">
         <div className="max-w-4xl mx-auto text-center">
-          <Quote className="w-10 h-10 text-[#C5D5C5] mx-auto mb-4" />
+          <Quote className="w-10 h-10 text-[#E0EDEA] mx-auto mb-4" />
           <p className="text-xl italic text-[#2C2418] mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
             "The course at Hotel Escape is a hidden gem. Challenging yet fair, beautifully maintained,
             and the views from the back nine are simply breathtaking."
@@ -183,9 +183,9 @@ export default function AspenSignature() {
         </div>
       </section>
 
-      <div className="h-8 bg-gradient-to-b from-[#E8F0ED] to-[#FAF7F2]" />
+      <div className="h-8 bg-gradient-to-b from-[#E0EDEA] to-[#FBF9F6]" />
 
-      <footer className="bg-[#E8A0A0] pt-14 pb-0">
+      <footer className="bg-[#E5989B] pt-14 pb-0">
         <div className="max-w-5xl mx-auto px-8">
           <div className="grid md:grid-cols-2 gap-12 mb-12">
             <div>

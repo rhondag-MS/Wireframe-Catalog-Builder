@@ -41,11 +41,11 @@ const values = [
 
 export default function AspenSignature() {
   return (
-    <div className="min-h-screen bg-[#FAF7F2]">
+    <div className="min-h-screen bg-[#FBF9F6]">
       <header className="bg-white sticky top-12 z-50 border-b border-gray-100">
         <div className="max-w-7xl mx-auto px-8 h-16 flex items-center justify-between">
           <div className="text-[#2C2418]">
-            <span className="block text-[9px] tracking-[0.2em] text-[#C64A2C] uppercase" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Hotel</span>
+            <span className="block text-[9px] tracking-[0.2em] text-[#E5989B] uppercase" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Hotel</span>
             <span className="text-2xl tracking-wide uppercase" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
               Esc<span className="text-lg">A</span>pe
             </span>
@@ -95,7 +95,7 @@ export default function AspenSignature() {
                 <img src={ch.image} alt={ch.title} className="w-full h-[450px] object-cover" />
               </div>
               <div className={i % 2 === 1 ? "lg:order-1" : ""}>
-                <span className="text-6xl font-bold text-[#E8E0D4]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{ch.number}</span>
+                <span className="text-6xl font-bold text-[#FFCDB2]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{ch.number}</span>
                 <h2 className="text-3xl text-[#2C2418] mt-2 mb-6" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{ch.title}</h2>
                 <p className="text-[#8B7355] leading-relaxed text-lg mb-6">{ch.body}</p>
                 <a href="#" className="inline-flex items-center gap-2 text-[#8B7355] text-sm tracking-wider uppercase hover:text-[#2C2418] transition">
@@ -107,9 +107,9 @@ export default function AspenSignature() {
         </section>
       ))}
 
-      <div className="h-8 bg-gradient-to-b from-[#FAF7F2] to-[#E8F0ED]" />
+      <div className="h-8 bg-gradient-to-b from-[#FBF9F6] to-[#E0EDEA]" />
 
-      <section className="py-10 px-8 bg-[#E8F0ED]">
+      <section className="py-10 px-8 bg-[#E0EDEA]">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-8">
             <p className="text-[#8B7355] text-sm tracking-[0.3em] uppercase mb-4">What Drives Us</p>
@@ -119,25 +119,25 @@ export default function AspenSignature() {
             {values.map((v) => (
               <div key={v.title}>
                 <h3 className="text-lg font-bold text-[#2C2418] mb-4 tracking-wider uppercase" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{v.title}</h3>
-                <p className="text-sm text-[#5A6B5A] leading-relaxed">{v.description}</p>
+                <p className="text-sm text-[#8B7355] leading-relaxed">{v.description}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <div className="h-8 bg-gradient-to-b from-[#E8F0ED] to-[#FAF7F2]" />
+      <div className="h-8 bg-gradient-to-b from-[#E0EDEA] to-[#FBF9F6]" />
 
       <section className="py-10 px-8">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-8">
-            <Quote className="w-10 h-10 text-[#E8E0D4] mx-auto mb-6" />
+            <Quote className="w-10 h-10 text-[#FFCDB2] mx-auto mb-6" />
             <h2 className="text-3xl text-[#2C2418] mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Our Journey</h2>
           </div>
           <div className="space-y-0">
             {milestones.map((m) => (
-              <div key={m.year} className="flex items-start gap-8 py-5 border-b border-[#E8E0D4]">
-                <span className="text-2xl font-bold text-[#E8E0D4] w-20 flex-shrink-0" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{m.year}</span>
+              <div key={m.year} className="flex items-start gap-8 py-5 border-b border-[#FFCDB2]">
+                <span className="text-2xl font-bold text-[#FFCDB2] w-20 flex-shrink-0" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{m.year}</span>
                 <p className="text-[#8B7355] text-lg pt-1">{m.event}</p>
               </div>
             ))}
@@ -145,9 +145,9 @@ export default function AspenSignature() {
         </div>
       </section>
 
-      <div className="h-8 bg-gradient-to-b from-[#FAF7F2] to-[#E8F0ED]" />
+      <div className="h-8 bg-gradient-to-b from-[#FBF9F6] to-[#E0EDEA]" />
 
-      <section className="py-10 px-8 bg-[#E8F0ED]">
+      <section className="py-10 px-8 bg-[#E0EDEA]">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-8">
             <p className="text-[#8B7355] text-sm tracking-[0.3em] uppercase mb-4">The People Behind the Experience</p>
@@ -160,41 +160,41 @@ export default function AspenSignature() {
               { name: "David Okafor", role: "Executive Chef", bio: "Culinary artist with Michelin-starred background. David crafts unforgettable farm-to-table dining experiences." },
             ].map((member) => (
               <div key={member.name} className="text-center">
-                <div className="w-24 h-24 bg-[#E8E0D4] rounded-full mx-auto mb-4 flex items-center justify-center">
+                <div className="w-24 h-24 bg-[#FFCDB2] rounded-full mx-auto mb-4 flex items-center justify-center">
                   <span className="text-2xl text-[#8B7355]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{member.name[0]}</span>
                 </div>
                 <h3 className="text-lg font-bold text-[#2C2418] mb-1" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{member.name}</h3>
                 <p className="text-xs text-[#8B7355] tracking-[0.2em] uppercase mb-3">{member.role}</p>
-                <p className="text-sm text-[#5A6B5A] leading-relaxed">{member.bio}</p>
+                <p className="text-sm text-[#8B7355] leading-relaxed">{member.bio}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <div className="h-8 bg-gradient-to-b from-[#E8F0ED] to-[#E8F0ED]" />
+      <div className="h-8 bg-gradient-to-b from-[#E0EDEA] to-[#E0EDEA]" />
 
-      <section className="py-10 px-8 bg-[#E8F0ED]">
+      <section className="py-10 px-8 bg-[#E0EDEA]">
         <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-10 items-center">
           <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=700&h=500&fit=crop" alt="Hotel team" className="w-full h-[350px] object-cover" />
           <div>
-            <span className="text-6xl font-bold text-[#C5D5C5]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>04</span>
+            <span className="text-6xl font-bold text-[#E0EDEA]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>04</span>
             <h2 className="text-3xl text-[#2C2418] mt-2 mb-6" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Looking Forward</h2>
-            <p className="text-[#5A6B5A] leading-relaxed mb-6">
+            <p className="text-[#8B7355] leading-relaxed mb-6">
               As we look to the future, our commitment remains unchanged: to be the place where
               travelers find warmth, connection, and unforgettable memories. New chapters await,
               and we invite you to be part of the story.
             </p>
-            <a href="#" className="inline-block bg-[#E8A0A0] text-[#2C2418] border border-[#E8A0A0] px-8 py-3 text-[12px] tracking-[0.2em] uppercase hover:bg-[#d9898a] transition">
+            <a href="#" className="inline-block bg-[#E5989B] text-[#2C2418] border border-[#E5989B] px-8 py-3 text-[12px] tracking-[0.2em] uppercase hover:bg-[#FFB4A2] transition">
               Book Your Stay
             </a>
           </div>
         </div>
       </section>
 
-      <div className="h-8 bg-gradient-to-b from-[#E8F0ED] to-[#FAF7F2]" />
+      <div className="h-8 bg-gradient-to-b from-[#E0EDEA] to-[#FBF9F6]" />
 
-      <footer className="bg-[#E8A0A0] pt-14 pb-0">
+      <footer className="bg-[#E5989B] pt-14 pb-0">
         <div className="max-w-5xl mx-auto px-8">
           <div className="grid md:grid-cols-2 gap-12 mb-12">
             <div>

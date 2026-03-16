@@ -47,11 +47,11 @@ export default function AspenSignature() {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
   return (
-    <div className="min-h-screen bg-[#FAF7F2]">
+    <div className="min-h-screen bg-[#FBF9F6]">
       <header className="bg-white sticky top-12 z-50 border-b border-gray-100">
         <div className="max-w-7xl mx-auto px-8 h-16 flex items-center justify-between">
           <div className="text-[#2C2418]">
-            <span className="block text-[9px] tracking-[0.2em] text-[#C64A2C] uppercase" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Hotel</span>
+            <span className="block text-[9px] tracking-[0.2em] text-[#E5989B] uppercase" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Hotel</span>
             <span className="text-2xl tracking-wide uppercase" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
               Esc<span className="text-lg">A</span>pe
             </span>
@@ -84,7 +84,7 @@ export default function AspenSignature() {
           <p className="text-[#8B7355] text-lg max-w-xl mx-auto leading-relaxed italic mb-8" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
             "Every stay writes a new chapter. Every guest becomes part of our story."
           </p>
-          <a href="#" className="inline-block bg-[#E8A0A0] text-[#2C2418] border border-[#E8A0A0] px-8 py-3 text-[12px] tracking-[0.2em] uppercase hover:bg-[#d9898a] transition">
+          <a href="#" className="inline-block bg-[#E5989B] text-[#2C2418] border border-[#E5989B] px-8 py-3 text-[12px] tracking-[0.2em] uppercase hover:bg-[#FFB4A2] transition">
             Explore Our Rooms
           </a>
         </div>
@@ -104,7 +104,7 @@ export default function AspenSignature() {
                 <img src={ch.image} alt={ch.title} className="w-full h-[450px] object-cover" />
               </div>
               <div className={i % 2 === 1 ? "lg:order-1" : ""}>
-                <span className="text-6xl font-bold text-[#E8E0D4]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{ch.number}</span>
+                <span className="text-6xl font-bold text-[#FFCDB2]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{ch.number}</span>
                 <h2 className="text-3xl text-[#2C2418] mt-2 mb-6" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{ch.title}</h2>
                 <p className="text-[#8B7355] leading-relaxed text-lg mb-6">{ch.body}</p>
                 <a href="#" className="inline-flex items-center gap-2 text-[#8B7355] text-sm tracking-wider uppercase hover:text-[#2C2418] transition">
@@ -116,9 +116,9 @@ export default function AspenSignature() {
         </section>
       ))}
 
-      <div className="h-8 bg-gradient-to-b from-[#FAF7F2] to-[#E8F0ED]" />
+      <div className="h-8 bg-gradient-to-b from-[#FBF9F6] to-[#E0EDEA]" />
 
-      <section className="py-10 px-8 bg-[#E8F0ED]">
+      <section className="py-10 px-8 bg-[#E0EDEA]">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-8">
             <p className="text-[#8B7355] text-sm tracking-[0.3em] uppercase mb-4">What We Offer</p>
@@ -130,7 +130,7 @@ export default function AspenSignature() {
                 <h3 className="text-lg font-bold text-[#2C2418] mb-4 tracking-wider uppercase" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{group.category}</h3>
                 <ul className="space-y-2">
                   {group.items.map((item) => (
-                    <li key={item} className="text-sm text-[#5A6B5A] flex items-center gap-2">
+                    <li key={item} className="text-sm text-[#8B7355] flex items-center gap-2">
                       <span className="w-1 h-1 bg-[#8B7355] rounded-full" />{item}
                     </li>
                   ))}
@@ -141,17 +141,17 @@ export default function AspenSignature() {
         </div>
       </section>
 
-      <div className="h-8 bg-gradient-to-b from-[#E8F0ED] to-[#FAF7F2]" />
+      <div className="h-8 bg-gradient-to-b from-[#E0EDEA] to-[#FBF9F6]" />
 
       <section className="py-10 px-8">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-8">
-            <Quote className="w-10 h-10 text-[#E8E0D4] mx-auto mb-6" />
+            <Quote className="w-10 h-10 text-[#FFCDB2] mx-auto mb-6" />
             <h2 className="text-3xl text-[#2C2418] mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Recognized Excellence</h2>
           </div>
           <div className="grid sm:grid-cols-2 gap-4">
             {awards.map((a) => (
-              <div key={a.name} className="flex items-center gap-4 p-4 border border-[#E8E0D4]">
+              <div key={a.name} className="flex items-center gap-4 p-4 border border-[#FFCDB2]">
                 <Award className="w-6 h-6 text-[#8B7355]" />
                 <div>
                   <p className="text-sm font-medium text-[#2C2418]">{a.name}</p>
@@ -163,26 +163,26 @@ export default function AspenSignature() {
         </div>
       </section>
 
-      <div className="h-8 bg-gradient-to-b from-[#FAF7F2] to-[#E8F0ED]" />
+      <div className="h-8 bg-gradient-to-b from-[#FBF9F6] to-[#E0EDEA]" />
 
-      <section className="py-10 px-8 bg-[#E8F0ED]">
+      <section className="py-10 px-8 bg-[#E0EDEA]">
         <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-10 items-center">
           <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=700&h=500&fit=crop" alt="Accessible" className="w-full h-[350px] object-cover" />
           <div>
             <Accessibility className="w-8 h-8 text-[#8B7355] mb-4" />
             <h2 className="text-3xl text-[#2C2418] mb-6" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Every Guest Matters</h2>
-            <p className="text-[#5A6B5A] leading-relaxed">
+            <p className="text-[#8B7355] leading-relaxed">
               Accessibility isn't an afterthought — it's woven into our story. ADA-compliant rooms,
               trained staff, and thoughtful design ensure every guest feels welcomed and valued.
             </p>
-            <a href="#" className="inline-block border border-[#A85555] text-[#A85555] px-8 py-3 text-[12px] tracking-[0.2em] uppercase mt-6 hover:bg-[#A85555] hover:text-white transition">
+            <a href="#" className="inline-block border border-[#E5989B] text-[#E5989B] px-8 py-3 text-[12px] tracking-[0.2em] uppercase mt-6 hover:bg-[#E5989B] hover:text-white transition">
               View Accessibility Features
             </a>
           </div>
         </div>
       </section>
 
-      <div className="h-8 bg-gradient-to-b from-[#E8F0ED] to-[#FAF7F2]" />
+      <div className="h-8 bg-gradient-to-b from-[#E0EDEA] to-[#FBF9F6]" />
 
       <section className="py-10 px-8">
         <div className="max-w-3xl mx-auto">
@@ -191,14 +191,14 @@ export default function AspenSignature() {
             <ChevronDown className="w-5 h-5 text-[#8B7355]" />
           </div>
           {faqs.map((faq, i) => (
-            <div key={i} className="border-b border-[#E8E0D4]">
+            <div key={i} className="border-b border-[#FFCDB2]">
               <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full flex items-center justify-between py-5 text-left">
                 <span className="text-[#2C2418] text-lg" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{faq.question}</span>
                 <ChevronDown className={`w-5 h-5 text-[#8B7355] transition-transform ${openFaq === i ? "rotate-180" : ""}`} />
               </button>
               {openFaq === i && (
                 <div className="pb-6">
-                  <p className="text-[#5A6B5A] text-sm leading-relaxed mb-4">{faq.answer}</p>
+                  <p className="text-[#8B7355] text-sm leading-relaxed mb-4">{faq.answer}</p>
                   <a href="#" className="inline-flex items-center gap-2 text-[#8B7355] text-sm tracking-wider uppercase hover:text-[#2C2418] transition">
                     Learn More <ArrowRight className="w-4 h-4" />
                   </a>
@@ -209,7 +209,7 @@ export default function AspenSignature() {
         </div>
       </section>
 
-      <footer className="bg-[#E8A0A0] pt-14 pb-0">
+      <footer className="bg-[#E5989B] pt-14 pb-0">
         <div className="max-w-5xl mx-auto px-8">
           <div className="grid md:grid-cols-2 gap-12 mb-12">
             <div>
