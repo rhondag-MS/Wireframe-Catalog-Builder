@@ -7,14 +7,14 @@ import {
 } from "lucide-react";
 
 const colors = {
-  cream: "#F0E9E1",
-  sage: "#84A5BD",
-  darkOlive: "#136456",
-  brown: "#143B60",
-  black: "#0C2340",
+  cream: "#E8E5D4",
+  sage: "#A1A08E",
+  darkOlive: "#4F5243",
+  brown: "#6B5040",
+  black: "#0A0A0A",
   white: "#FFFFFF",
-  creamLight: "#F7F3EF",
-  brownLight: "#84BDB3",
+  creamLight: "#F2F0E6",
+  brownLight: "#8B7355",
 };
 
 const heroSlides = [
