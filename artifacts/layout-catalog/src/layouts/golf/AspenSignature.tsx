@@ -84,15 +84,15 @@ export default function AspenSignature() {
         </div>
       </section>
 
-      <section className="py-10 px-8 bg-[#F5F0E8]">
+      <section className="py-4 px-8 bg-[#F5F0E8]">
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center justify-between">
             {courseDetails.map((d, i) => (
               <div key={d.label} className="flex items-center gap-8">
-                {i > 0 && <div className="w-px h-12 bg-[#2C2418]/15" />}
+                {i > 0 && <div className="w-px h-10 bg-[#2C2418]/15" />}
                 <div className="text-center">
-                  <p className="text-3xl text-[#2C2418]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{d.value}</p>
-                  <p className="text-[10px] text-[#8B7355] tracking-[0.25em] uppercase mt-1">{d.label}</p>
+                  <p className="text-2xl text-[#2C2418]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{d.value}</p>
+                  <p className="text-[10px] text-[#8B7355] tracking-[0.25em] uppercase mt-0.5">{d.label}</p>
                 </div>
               </div>
             ))}
