@@ -14,9 +14,16 @@ import MahoganyContactLocation from "@/layouts/contact-location/MahoganySignatur
 import RedwoodContactLocation from "@/layouts/contact-location/RedwoodSignature";
 import RosewoodContactLocation from "@/layouts/contact-location/RosewoodSignature";
 import WalnutContactLocation from "@/layouts/contact-location/WalnutSignature";
+import AspenOurStory from "@/layouts/our-story/AspenSignature";
+import MapleOurStory from "@/layouts/our-story/MapleSignature";
+import MahoganyOurStory from "@/layouts/our-story/MahoganySignature";
+import RedwoodOurStory from "@/layouts/our-story/RedwoodSignature";
+import RosewoodOurStory from "@/layouts/our-story/RosewoodSignature";
+import WalnutOurStory from "@/layouts/our-story/WalnutSignature";
 const layoutComponents: Record<string, Record<string, React.ComponentType>> = {
   "about-amenities": { "aspen": AspenSignature, "maple": MapleSignature, "mahogany": MahoganySignature, "redwood": RedwoodSignature, "rosewood": RosewoodSignature, "walnut": WalnutSignature },
   "contact-location": { "aspen": AspenContactLocation, "maple": MapleContactLocation, "mahogany": MahoganyContactLocation, "redwood": RedwoodContactLocation, "rosewood": RosewoodContactLocation, "walnut": WalnutContactLocation },
+  "our-story": { "aspen": AspenOurStory, "maple": MapleOurStory, "mahogany": MahoganyOurStory, "redwood": RedwoodOurStory, "rosewood": RosewoodOurStory, "walnut": WalnutOurStory },
 };
 
 function OriginalWireframePage({ page }: { page: (typeof layoutPages)[number] }) {
