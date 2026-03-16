@@ -63,13 +63,6 @@ export const layoutPages: LayoutPage[] = [
     sourceUrl: "https://maple-2024.web4cms.milestoneinternet.info/contact-location",
     versions: [
       {
-        id: "original",
-        name: "Original Wireframe",
-        description: "The original wireframe page embedded directly for side-by-side comparison with recreated layouts.",
-        tags: ["Wireframe", "Reference", "Original"],
-        isIframe: true,
-      },
-      {
         id: "aspen",
         name: "Aspen Signature",
         description: "Boutique & storytelling style with warm editorial feel, numbered chapters, soft neutral tones, and intimate narrative content.",
