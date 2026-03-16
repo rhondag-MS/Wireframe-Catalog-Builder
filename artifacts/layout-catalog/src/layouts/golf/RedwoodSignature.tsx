@@ -1,4 +1,5 @@
 import { ArrowRight, ChevronDown, Facebook, Instagram, Youtube } from "lucide-react";
+import GolfTabs from "../golf-shared/GolfTabs";
 
 const courseStats = [
   { label: "Holes", value: "18" },
@@ -95,11 +96,7 @@ export default function RedwoodSignature() {
 
       <nav className="border-b border-gray-200 bg-white">
         <div className="max-w-5xl mx-auto px-8 flex items-center justify-center gap-10">
-          {["Overview", "Golf Course", "Golf Memberships", "Golf Packages", "Tournaments", "Book a Tee Time"].map((tab, i) => (
-            <a key={tab} href="#" className={`py-4 text-[11px] tracking-[0.2em] uppercase transition whitespace-nowrap ${i === 0 ? "text-gray-900 border-b-2 border-[#C2703E]" : "text-gray-400 hover:text-gray-900"}`}>
-              {tab}
-            </a>
-          ))}
+          <GolfTabs activeIndex={0} versionId="redwood" activeColor="rgb(17,24,39)" inactiveColor="rgb(156,163,175)" underlineColor="#C2703E" />
         </div>
       </nav>
 

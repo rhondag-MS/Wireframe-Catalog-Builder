@@ -1,4 +1,5 @@
 import { Phone, ArrowUpRight, Facebook, Twitter, Instagram } from "lucide-react";
+import GolfTabs from "../golf-shared/GolfTabs";
 
 const courseStats = [
   { label: "Holes", value: "18", color: "bg-green-50 border-green-100" },
@@ -100,11 +101,7 @@ export default function RosewoodSignature() {
 
       <nav className="border-b border-gray-200 bg-white">
         <div className="max-w-5xl mx-auto px-6 flex items-center gap-10">
-          {["Overview", "Golf Course", "Golf Memberships", "Golf Packages", "Tournaments", "Book a Tee Time"].map((tab, i) => (
-            <a key={tab} href="#" className={`py-4 text-[12px] tracking-[0.15em] uppercase transition whitespace-nowrap ${i === 0 ? "text-[#1B2A4A] border-b-2 border-[#8B6914]" : "text-gray-400 hover:text-[#1B2A4A]"}`}>
-              {tab}
-            </a>
-          ))}
+          <GolfTabs activeIndex={0} versionId="rosewood" activeColor="#1B2A4A" inactiveColor="rgb(156,163,175)" underlineColor="#8B6914" />
         </div>
       </nav>
 

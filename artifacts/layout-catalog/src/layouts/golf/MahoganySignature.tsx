@@ -1,4 +1,5 @@
 import { ArrowDown, Menu, Phone, ArrowRight } from "lucide-react";
+import GolfTabs from "../golf-shared/GolfTabs";
 
 const courseDetails = [
   { label: "Holes", value: "18" },
@@ -93,11 +94,7 @@ export default function MahoganySignature() {
 
       <nav className="border-b border-[#C4A86C]/20 bg-[#FAF5ED]">
         <div className="max-w-5xl mx-auto px-8 flex items-center justify-center gap-10">
-          {["Overview", "Golf Course", "Golf Memberships", "Golf Packages", "Tournaments", "Book a Tee Time"].map((tab, i) => (
-            <a key={tab} href="#" className={`py-4 text-[12px] tracking-[0.15em] uppercase transition whitespace-nowrap ${i === 0 ? "text-[#2D3B2D] border-b-2 border-[#C4A86C]" : "text-[#5A6B5A] hover:text-[#2D3B2D]"}`}>
-              {tab}
-            </a>
-          ))}
+          <GolfTabs activeIndex={0} versionId="mahogany" activeColor="#2D3B2D" inactiveColor="#5A6B5A" underlineColor="#C4A86C" />
         </div>
       </nav>
 

@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Phone } from "lucide-react";
+import GolfTabs from "../golf-shared/GolfTabs";
 import CourseMap from "./shared/CourseMap";
 import HoleModal from "./shared/HoleModal";
 import type { HoleData } from "./shared/holeData";
@@ -33,11 +34,7 @@ export default function AspenGolfCourse() {
 
       <nav className="border-b border-gray-200 bg-white sticky top-[108px] z-40">
         <div className="max-w-5xl mx-auto px-8 flex items-center gap-10">
-          {["Overview", "Golf Course", "Golf Memberships", "Golf Packages", "Tournaments", "Book a Tee Time"].map((tab, i) => (
-            <a key={tab} href="#" className={`py-4 text-[12px] tracking-[0.15em] uppercase transition whitespace-nowrap ${i === 1 ? "text-[#2C2418] border-b-2 border-[#2C2418]" : "text-[#8B7355] hover:text-[#2C2418]"}`}>
-              {tab}
-            </a>
-          ))}
+          <GolfTabs activeIndex={1} versionId="aspen" activeColor="#2C2418" inactiveColor="#8B7355" />
         </div>
       </nav>
 
