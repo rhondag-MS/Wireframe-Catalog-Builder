@@ -61,11 +61,11 @@ export default function AspenGolfCourse() {
         <div className="absolute top-12 right-12 w-32 h-32 rounded-full opacity-[0.04]" style={{ background: "radial-gradient(circle, #9BA19C 0%, transparent 70%)" }} />
 
         <div className="max-w-3xl mx-auto text-center relative">
-          <GolfBallDivider />
-          <p className="text-[#4F7942] text-sm tracking-[0.3em] uppercase mb-6 mt-3">Course Tour</p>
-          <h1 className="text-4xl md:text-5xl text-[#1B3022] mb-6 italic" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
+          <p className="text-[#4F7942] text-sm tracking-[0.3em] uppercase mb-4">Course Tour</p>
+          <h1 className="text-4xl md:text-5xl text-[#1B3022] mb-4 italic" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
             Course Tour
           </h1>
+          <GolfBallDivider />
           <p className="text-lg leading-relaxed mb-8 max-w-xl mx-auto" style={{ color: "#9BA19C" }}>
             Explore all 18 holes before you tee off with our immersive course tour — complete with stunning
             views, expert insights, and a preview of every twist and turn.
@@ -81,8 +81,8 @@ export default function AspenGolfCourse() {
         <div className="absolute top-0 left-0 right-0 h-px" style={{ background: "linear-gradient(90deg, transparent, #4F794230, #9BA19C20, #4F794230, transparent)" }} />
         <div className="absolute bottom-0 left-0 right-0 h-px" style={{ background: "linear-gradient(90deg, transparent, #4F794230, #9BA19C20, #4F794230, transparent)" }} />
         <div className="max-w-6xl mx-auto relative">
+          <p className="text-[11px] uppercase tracking-[0.35em] mb-2 text-center" style={{ color: "#E5F1EE" }}>Course at a Glance</p>
           <GolfBallDivider />
-          <p className="text-[11px] uppercase tracking-[0.35em] mb-5 mt-2" style={{ color: "#E5F1EE" }}>Course at a Glance</p>
           <div className="grid grid-cols-[1fr_auto_1fr_auto_1fr_auto_1fr] items-center max-w-4xl mx-auto">
             {courseStats.map((stat, i) => (
               <Fragment key={stat.label}>
@@ -142,11 +142,11 @@ export default function AspenGolfCourse() {
         <div className="absolute top-0 left-0 right-0 h-px" style={{ background: "linear-gradient(90deg, transparent, #4F794220, transparent)" }} />
 
         <div className="max-w-4xl mx-auto relative">
-          <GolfBallDivider />
-          <p className="text-[10px] tracking-[0.3em] uppercase mb-3 mt-2" style={{ color: "#4F7942" }}>Scenic Views</p>
-          <h2 className="text-2xl italic text-[#1B3022] text-center mb-8" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
+          <p className="text-[10px] tracking-[0.3em] uppercase mb-2 text-center" style={{ color: "#4F7942" }}>Scenic Views</p>
+          <h2 className="text-2xl italic text-[#1B3022] text-center mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
             Course Gallery
           </h2>
+          <GolfBallDivider />
           <div className="relative p-3 rounded-sm" style={{ backgroundColor: "#1B3022", boxShadow: "0 12px 48px rgba(27,48,34,0.20)" }}>
             <CourseGallery
               accentColor="#FAF9F6"
@@ -163,11 +163,11 @@ export default function AspenGolfCourse() {
       <section className="relative py-14 px-8 overflow-hidden" style={{ backgroundColor: "#E5F1EE", backgroundImage: dotPattern }}>
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-10">
-            <GolfBallDivider />
-            <p className="text-[10px] tracking-[0.3em] uppercase mb-3 mt-2" style={{ color: "#4F7942" }}>What to Expect</p>
-            <h2 className="text-2xl italic text-[#1B3022]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
+            <p className="text-[10px] tracking-[0.3em] uppercase mb-2" style={{ color: "#4F7942" }}>What to Expect</p>
+            <h2 className="text-2xl italic text-[#1B3022] mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
               Course Highlights
             </h2>
+            <GolfBallDivider />
           </div>
           <div className="grid md:grid-cols-3 gap-6">
             {[
