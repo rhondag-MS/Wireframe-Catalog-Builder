@@ -91,7 +91,8 @@ export default function WalnutSignature() {
       <section className="bg-[#F5F2ED] pt-12 pb-8 px-8">
         <div className="max-w-6xl mx-auto">
           <div className="border-t border-[#3B4A2C]/20 mb-10" />
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid md:grid-cols-2 gap-16 relative">
+            <div className="hidden md:block absolute left-1/2 top-0 bottom-0 w-px bg-[#3B4A2C]/20" />
             {highlights.slice(0, 2).map((item) => (
               <div key={item.title}>
                 <div className="mb-4">
