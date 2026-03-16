@@ -109,19 +109,27 @@ export default function CourseGallery({
 
         <button
           onClick={() => { prev(); resetAutoplay(); }}
-          className="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full flex items-center justify-center shadow-lg transition-all hover:scale-105 focus:outline-none"
-          style={{ backgroundColor: arrowBg, color: arrowColor }}
+          className="absolute left-3 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full flex items-center justify-center transition-all hover:scale-110 focus:outline-none"
+          style={{
+            background: `radial-gradient(circle at 35% 35%, #FFFFFF 0%, #F0F0F0 40%, #D8D8D8 80%, #C0C0C0 100%)`,
+            boxShadow: "0 4px 12px rgba(0,0,0,0.3), inset 0 -2px 4px rgba(0,0,0,0.1), inset 0 2px 4px rgba(255,255,255,0.8)",
+            backgroundImage: `radial-gradient(circle at 35% 35%, #FFFFFF 0%, #F0F0F0 40%, #D8D8D8 80%, #C0C0C0 100%), radial-gradient(circle at 30% 25%, transparent 1px, rgba(0,0,0,0.03) 1px, transparent 3px), radial-gradient(circle at 60% 40%, transparent 1px, rgba(0,0,0,0.03) 1px, transparent 3px), radial-gradient(circle at 45% 65%, transparent 1px, rgba(0,0,0,0.03) 1px, transparent 3px), radial-gradient(circle at 70% 20%, transparent 1px, rgba(0,0,0,0.03) 1px, transparent 3px), radial-gradient(circle at 25% 55%, transparent 1px, rgba(0,0,0,0.03) 1px, transparent 3px), radial-gradient(circle at 55% 80%, transparent 1px, rgba(0,0,0,0.03) 1px, transparent 3px)`,
+          }}
           aria-label="Previous image"
         >
-          <ChevronLeft className="w-5 h-5" />
+          <ChevronLeft className="w-5 h-5" style={{ color: "#555", filter: "drop-shadow(0 1px 1px rgba(255,255,255,0.5))" }} />
         </button>
         <button
           onClick={() => { next(); resetAutoplay(); }}
-          className="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full flex items-center justify-center shadow-lg transition-all hover:scale-105 focus:outline-none"
-          style={{ backgroundColor: arrowBg, color: arrowColor }}
+          className="absolute right-3 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full flex items-center justify-center transition-all hover:scale-110 focus:outline-none"
+          style={{
+            background: `radial-gradient(circle at 35% 35%, #FFFFFF 0%, #F0F0F0 40%, #D8D8D8 80%, #C0C0C0 100%)`,
+            boxShadow: "0 4px 12px rgba(0,0,0,0.3), inset 0 -2px 4px rgba(0,0,0,0.1), inset 0 2px 4px rgba(255,255,255,0.8)",
+            backgroundImage: `radial-gradient(circle at 35% 35%, #FFFFFF 0%, #F0F0F0 40%, #D8D8D8 80%, #C0C0C0 100%), radial-gradient(circle at 30% 25%, transparent 1px, rgba(0,0,0,0.03) 1px, transparent 3px), radial-gradient(circle at 60% 40%, transparent 1px, rgba(0,0,0,0.03) 1px, transparent 3px), radial-gradient(circle at 45% 65%, transparent 1px, rgba(0,0,0,0.03) 1px, transparent 3px), radial-gradient(circle at 70% 20%, transparent 1px, rgba(0,0,0,0.03) 1px, transparent 3px), radial-gradient(circle at 25% 55%, transparent 1px, rgba(0,0,0,0.03) 1px, transparent 3px), radial-gradient(circle at 55% 80%, transparent 1px, rgba(0,0,0,0.03) 1px, transparent 3px)`,
+          }}
           aria-label="Next image"
         >
-          <ChevronRight className="w-5 h-5" />
+          <ChevronRight className="w-5 h-5" style={{ color: "#555", filter: "drop-shadow(0 1px 1px rgba(255,255,255,0.5))" }} />
         </button>
       </div>
 
