@@ -78,18 +78,44 @@ export default function AspenGolfCourse() {
         </div>
       </section>
 
-      <section className="relative py-8 px-8" style={{ backgroundColor: "#2C2418", backgroundImage: diagonalLines }}>
-        <div className="max-w-4xl mx-auto">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-            {courseStats.map((stat) => (
-              <div key={stat.label} className="text-center py-4 relative">
-                <div className="w-10 h-10 mx-auto mb-3 rounded-full flex items-center justify-center" style={{ backgroundColor: "#FFCDB220", border: "1px solid #FFCDB230" }}>
-                  <stat.icon className="w-5 h-5" style={{ color: "#FFCDB2" }} />
+      <section className="relative py-14 px-8 overflow-hidden" style={{ backgroundColor: "#2C2418", backgroundImage: diagonalLines }}>
+        <div className="absolute inset-0 pointer-events-none" style={{ background: "radial-gradient(ellipse at 20% 50%, #FFCDB208 0%, transparent 50%), radial-gradient(ellipse at 80% 50%, #E5989B06 0%, transparent 50%)" }} />
+        <div className="absolute top-0 left-0 right-0 h-px" style={{ background: "linear-gradient(90deg, transparent, #FFCDB230, #E5989B20, #FFCDB230, transparent)" }} />
+        <div className="absolute bottom-0 left-0 right-0 h-px" style={{ background: "linear-gradient(90deg, transparent, #FFCDB230, #E5989B20, #FFCDB230, transparent)" }} />
+        <div className="max-w-5xl mx-auto relative">
+          <div className="flex items-center justify-center gap-3 mb-8">
+            <div className="h-px flex-1 max-w-[60px]" style={{ background: "linear-gradient(90deg, transparent, #FFCDB240)" }} />
+            <p className="text-[9px] uppercase tracking-[0.35em]" style={{ color: "#FFCDB2" }}>Course at a Glance</p>
+            <div className="h-px flex-1 max-w-[60px]" style={{ background: "linear-gradient(270deg, transparent, #FFCDB240)" }} />
+          </div>
+          <div className="flex items-center justify-center">
+            {courseStats.map((stat, i) => (
+              <div key={stat.label} className="flex items-center">
+                {i > 0 && (
+                  <div className="w-px h-20 mx-8 md:mx-12 relative">
+                    <div className="absolute inset-0" style={{ background: "linear-gradient(180deg, transparent, #FFCDB225, transparent)" }} />
+                    <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-1.5 h-1.5 rounded-full" style={{ backgroundColor: "#FFCDB230" }} />
+                  </div>
+                )}
+                <div className="text-center relative group">
+                  <div className="w-14 h-14 mx-auto mb-4 rounded-full flex items-center justify-center relative" style={{ background: "linear-gradient(135deg, #FFCDB218, #E5989B10)", border: "1px solid #FFCDB225", boxShadow: "0 4px 20px rgba(255,205,178,0.08), inset 0 1px 0 #FFCDB215" }}>
+                    <div className="absolute inset-0 rounded-full" style={{ background: "radial-gradient(circle at 30% 30%, #FFCDB210, transparent 60%)" }} />
+                    <stat.icon className="w-5 h-5 relative" style={{ color: "#FFCDB2" }} />
+                  </div>
+                  <p className="text-3xl font-bold mb-1.5 tracking-tight" style={{ color: "#FBF9F6", fontFamily: "'Playfair Display', Georgia, serif", textShadow: "0 2px 8px rgba(0,0,0,0.15)" }}>{stat.value}</p>
+                  <p className="text-[9px] uppercase tracking-[0.25em]" style={{ color: "#FFCDB2", letterSpacing: "0.25em" }}>{stat.label}</p>
                 </div>
-                <p className="text-2xl font-bold mb-1" style={{ color: "#FBF9F6", fontFamily: "'Playfair Display', Georgia, serif" }}>{stat.value}</p>
-                <p className="text-[10px] uppercase tracking-[0.2em]" style={{ color: "#FFCDB2" }}>{stat.label}</p>
               </div>
             ))}
+          </div>
+          <div className="flex items-center justify-center gap-3 mt-8">
+            <div className="h-px flex-1 max-w-[60px]" style={{ background: "linear-gradient(90deg, transparent, #FFCDB220)" }} />
+            <div className="flex gap-1.5">
+              {[...Array(3)].map((_, i) => (
+                <div key={i} className="w-1 h-1 rounded-full" style={{ backgroundColor: i === 1 ? "#FFCDB240" : "#FFCDB220" }} />
+              ))}
+            </div>
+            <div className="h-px flex-1 max-w-[60px]" style={{ background: "linear-gradient(270deg, transparent, #FFCDB220)" }} />
           </div>
         </div>
       </section>
