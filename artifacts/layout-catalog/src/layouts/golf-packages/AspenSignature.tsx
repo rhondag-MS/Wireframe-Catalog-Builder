@@ -153,7 +153,7 @@ export default function AspenGolfPackages() {
             {golfPackages.map((pkg) => (
               <div
                 key={pkg.title}
-                className="p-8 relative"
+                className="p-8 relative text-center"
                 style={{ backgroundColor: "#1B3022" }}
               >
                 <p

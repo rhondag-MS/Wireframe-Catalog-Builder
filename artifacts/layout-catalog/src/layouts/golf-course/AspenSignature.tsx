@@ -6,6 +6,7 @@ import CourseMap from "./shared/CourseMap";
 import CourseGallery from "./shared/CourseGallery";
 import HoleModal from "./shared/HoleModal";
 import type { HoleData } from "./shared/holeData";
+import nineteenthHoleImg from "@assets/19th_Hole_Image_1773683386216.png";
 
 const topographyPattern = `url("data:image/svg+xml,%3Csvg width='200' height='200' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 80c30-10 60 5 100-5s70-20 100-10' fill='none' stroke='%234F794208' stroke-width='1'/%3E%3Cpath d='M0 110c40 10 60-10 100 0s60 15 100 5' fill='none' stroke='%234F794206' stroke-width='1'/%3E%3Cpath d='M0 140c20-5 80 15 100 5s80-20 100-5' fill='none' stroke='%234F794205' stroke-width='1'/%3E%3Cpath d='M0 50c50 10 50-15 100-5s50 20 100 10' fill='none' stroke='%234F794204' stroke-width='1'/%3E%3Cpath d='M0 170c30 5 70-10 100-5s70 15 100 10' fill='none' stroke='%234F794204' stroke-width='1'/%3E%3C/svg%3E")`;
 
@@ -173,7 +174,7 @@ export default function AspenGolfCourse() {
             {[
               { title: "Signature Holes", desc: "Our signature 7th and 15th holes offer breathtaking ocean views and challenging play that will test golfers of all skill levels.", img: "https://images.unsplash.com/photo-1535131749006-b7f58c99034b?w=500&h=300&fit=crop" },
               { title: "Practice Facilities", desc: "Warm up at our driving range, putting green, and short game area — all maintained to championship standards.", img: "https://images.unsplash.com/photo-1587174486073-ae5e5cff23aa?w=500&h=300&fit=crop" },
-              { title: "The 19th Hole", desc: "After your round, relax at our clubhouse bar featuring craft cocktails, local wines, and stunning fairway views.", img: "https://images.unsplash.com/photo-1560089000-7433a4ebbd64?w=500&h=300&fit=crop" },
+              { title: "The 19th Hole", desc: "After your round, relax at our clubhouse bar featuring craft cocktails, local wines, and stunning fairway views.", img: nineteenthHoleImg },
             ].map((item) => (
               <div key={item.title} className="group overflow-hidden rounded-sm" style={{ backgroundColor: "#FAF9F6", boxShadow: "0 4px 20px rgba(27,48,34,0.06)", border: "1px solid #9BA19C20" }}>
                 <div className="h-44 overflow-hidden relative">

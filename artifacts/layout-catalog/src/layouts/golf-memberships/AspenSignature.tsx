@@ -153,7 +153,7 @@ export default function AspenGolfMemberships() {
             {membershipTiers.map((tier) => (
               <div
                 key={tier.title}
-                className="p-8 relative"
+                className="p-8 relative text-center"
                 style={{ backgroundColor: "#1B3022" }}
               >
                 <p

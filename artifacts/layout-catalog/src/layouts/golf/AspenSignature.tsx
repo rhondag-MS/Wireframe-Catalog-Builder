@@ -138,7 +138,7 @@ export default function AspenSignature() {
             {packages.map((pkg) => (
               <div
                 key={pkg.name}
-                className="p-8 relative"
+                className="p-8 relative text-center"
                 style={{ backgroundColor: "#1B3022" }}
               >
                 <p
