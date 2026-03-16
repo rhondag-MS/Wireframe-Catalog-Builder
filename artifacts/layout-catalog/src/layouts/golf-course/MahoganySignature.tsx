@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Menu, Phone } from "lucide-react";
 import GolfTabs from "../golf-shared/GolfTabs";
 import CourseMap from "./shared/CourseMap";
+import CourseGallery from "./shared/CourseGallery";
 import HoleModal from "./shared/HoleModal";
 import type { HoleData } from "./shared/holeData";
 
@@ -59,13 +60,27 @@ export default function MahoganyGolfCourse() {
         </div>
       </section>
 
-      <section className="px-8 pb-20">
+      <section className="px-8 pb-12">
         <div className="max-w-4xl mx-auto">
           <CourseMap
             onHoleClick={setSelectedHole}
             markerColor="#2D3B2D"
             nameColor="#2D3B2D"
             subtitleColor="#C4A86C"
+          />
+        </div>
+      </section>
+
+      <section className="px-8 pb-20">
+        <div className="max-w-4xl mx-auto">
+          <h2 className="text-2xl italic text-[#2D3B2D] text-center mb-8" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
+            Course Gallery
+          </h2>
+          <CourseGallery
+            accentColor="#2D3B2D"
+            captionColor="#5A6B5A"
+            dotActiveColor="#2D3B2D"
+            dotInactiveColor="#C4A86C80"
           />
         </div>
       </section>

@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Phone } from "lucide-react";
 import GolfTabs from "../golf-shared/GolfTabs";
 import CourseMap from "./shared/CourseMap";
+import CourseGallery from "./shared/CourseGallery";
 import HoleModal from "./shared/HoleModal";
 import type { HoleData } from "./shared/holeData";
 
@@ -54,13 +55,27 @@ export default function AspenGolfCourse() {
         </div>
       </section>
 
-      <section className="px-8 pb-20">
+      <section className="px-8 pb-12">
         <div className="max-w-4xl mx-auto">
           <CourseMap
             onHoleClick={setSelectedHole}
             markerColor="#2C2418"
             nameColor="#2C2418"
             subtitleColor="#8B7355"
+          />
+        </div>
+      </section>
+
+      <section className="px-8 pb-20">
+        <div className="max-w-4xl mx-auto">
+          <h2 className="text-2xl italic text-[#2C2418] text-center mb-8" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
+            Course Gallery
+          </h2>
+          <CourseGallery
+            accentColor="#2C2418"
+            captionColor="#8B7355"
+            dotActiveColor="#2C2418"
+            dotInactiveColor="#d4c8b8"
           />
         </div>
       </section>
