@@ -88,58 +88,65 @@ export default function WalnutSignature() {
         </div>
       </section>
 
-      <section className="max-w-7xl mx-auto px-8">
-        <div className="grid md:grid-cols-2 border-b border-gray-100">
-          {highlights.slice(0, 2).map((item, i) => (
-            <div key={item.title} className={`grid grid-cols-2 ${i === 0 ? "border-r border-gray-100" : ""}`}>
-              <div className="aspect-square overflow-hidden">
-                <img src={item.image} alt={item.title} className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
-              </div>
-              <div className="p-8 flex flex-col justify-center">
-                <h3 className="text-lg font-bold text-gray-900 uppercase tracking-wider mb-3">{item.title}</h3>
-                <p className="text-sm text-gray-500 leading-relaxed">{item.description}</p>
-                <a href="#" className="text-xs text-gray-900 uppercase tracking-wider mt-4 inline-flex items-center gap-1 hover:gap-2 transition-all">
-                  Learn More <ArrowRight className="w-3 h-3" />
-                </a>
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      <section className="py-20 px-8">
-        <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-3xl md:text-4xl text-gray-900 mb-6 tracking-wide" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
-            About & Amenities
-          </h2>
-          <div className="w-12 h-0.5 bg-black mx-auto mb-8" />
-          <p className="text-gray-500 leading-relaxed text-lg max-w-2xl mx-auto">
-            Nestled in the heart of the city, Madeup Hotel offers an unparalleled blend of modern luxury and timeless elegance.
-            Every detail is crafted to ensure your stay is nothing short of extraordinary.
-          </p>
-        </div>
-      </section>
-
-      <section className="pb-20 px-8">
-        <div className="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-3 gap-x-12 gap-y-10">
-          {features.map((f) => (
-            <div key={f.title} className="text-center">
-              <f.icon className="w-6 h-6 text-gray-400 mx-auto mb-3" />
-              <h3 className="text-sm font-bold text-gray-900 uppercase tracking-wider mb-2">{f.title}</h3>
-              <p className="text-xs text-gray-500 leading-relaxed">{f.description}</p>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      <section className="bg-gray-50 py-20 px-8">
+      <section className="bg-[#F5F2ED] py-12 px-8">
         <div className="max-w-6xl mx-auto">
+          <div className="border-t border-[#3B4A2C]/20 mb-10" />
+          <div className="grid md:grid-cols-2 gap-8">
+            {highlights.slice(0, 2).map((item) => (
+              <div key={item.title} className="border border-[#3B4A2C]/15 bg-[#F5F2ED]">
+                <div className="p-6">
+                  <div className="flex items-center justify-between mb-3">
+                    <h3 className="text-xl text-[#3B4A2C] tracking-wide" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{item.title}</h3>
+                    <ArrowRight className="w-4 h-4 text-[#3B4A2C]/60" />
+                  </div>
+                  <p className="text-sm text-gray-500 leading-relaxed">{item.description}</p>
+                </div>
+                <div className="overflow-hidden">
+                  <img src={item.image} alt={item.title} className="w-full h-64 object-cover hover:scale-105 transition-transform duration-700" />
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-[#F5F2ED] py-12 px-8">
+        <div className="max-w-6xl mx-auto border border-[#3B4A2C]/15 p-10">
+          <div className="max-w-4xl mx-auto text-center">
+            <h2 className="text-3xl md:text-4xl text-gray-900 mb-6 tracking-wide" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
+              About & Amenities
+            </h2>
+            <div className="w-12 h-0.5 bg-black mx-auto mb-8" />
+            <p className="text-gray-500 leading-relaxed text-lg max-w-2xl mx-auto">
+              Nestled in the heart of the city, Madeup Hotel offers an unparalleled blend of modern luxury and timeless elegance.
+              Every detail is crafted to ensure your stay is nothing short of extraordinary.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-[#F5F2ED] py-12 px-8">
+        <div className="max-w-6xl mx-auto border border-[#3B4A2C]/15 p-10">
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-x-12 gap-y-10">
+            {features.map((f) => (
+              <div key={f.title} className="text-center">
+                <f.icon className="w-6 h-6 text-gray-400 mx-auto mb-3" />
+                <h3 className="text-sm font-bold text-gray-900 uppercase tracking-wider mb-2">{f.title}</h3>
+                <p className="text-xs text-gray-500 leading-relaxed">{f.description}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-[#F5F2ED] py-12 px-8">
+        <div className="max-w-6xl mx-auto border border-[#3B4A2C]/15 p-10">
           <h2 className="text-2xl text-gray-900 text-center mb-12 tracking-wide" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
             More Amenities
           </h2>
           <div className="grid grid-cols-2 md:grid-cols-5 gap-4">
             {moreAmenities.map((a) => (
-              <div key={a} className="bg-white px-4 py-3 text-center text-sm text-gray-600 border border-gray-100">
+              <div key={a} className="bg-white px-4 py-3 text-center text-sm text-gray-600 border border-[#3B4A2C]/10">
                 {a}
               </div>
             ))}
@@ -147,25 +154,27 @@ export default function WalnutSignature() {
         </div>
       </section>
 
-      <section className="relative">
-        <div className="grid lg:grid-cols-[3fr_2fr]">
-          <div className="overflow-hidden">
-            <img src={highlights[2].image} alt={highlights[2].title} className="w-full h-[500px] object-cover" />
-          </div>
-          <div className="bg-white p-12 lg:p-16 flex items-center">
-            <div>
-              <h3 className="text-2xl text-gray-900 mb-4 tracking-wide" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{highlights[2].title}</h3>
-              <div className="w-8 h-0.5 bg-black mb-6" />
-              <p className="text-gray-500 leading-relaxed mb-6">{highlights[2].description}</p>
-              <a href="#" className="text-xs text-gray-900 uppercase tracking-wider inline-flex items-center gap-1 hover:gap-2 transition-all font-medium">
-                Explore <ArrowRight className="w-3 h-3" />
-              </a>
+      <section className="bg-[#F5F2ED] py-12 px-8">
+        <div className="max-w-6xl mx-auto border border-[#3B4A2C]/15 overflow-hidden">
+          <div className="grid lg:grid-cols-[3fr_2fr]">
+            <div className="overflow-hidden">
+              <img src={highlights[2].image} alt={highlights[2].title} className="w-full h-[500px] object-cover" />
+            </div>
+            <div className="bg-[#F5F2ED] p-12 lg:p-16 flex items-center">
+              <div>
+                <h3 className="text-2xl text-gray-900 mb-4 tracking-wide" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{highlights[2].title}</h3>
+                <div className="w-8 h-0.5 bg-black mb-6" />
+                <p className="text-gray-500 leading-relaxed mb-6">{highlights[2].description}</p>
+                <a href="#" className="text-xs text-gray-900 uppercase tracking-wider inline-flex items-center gap-1 hover:gap-2 transition-all font-medium">
+                  Explore <ArrowRight className="w-3 h-3" />
+                </a>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="py-20 px-8 bg-gray-900 text-white">
+      <section className="py-14 px-8 bg-[#3B4A2C] text-white">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-2xl text-center mb-12 tracking-wide" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
             Awards & Recognition
@@ -175,30 +184,35 @@ export default function WalnutSignature() {
               <div key={a.name} className="text-center w-44">
                 <Award className="w-6 h-6 text-amber-400 mx-auto mb-3" />
                 <p className="text-sm font-medium">{a.name}</p>
-                <p className="text-xs text-gray-400 mt-1">{a.year}</p>
+                <p className="text-xs text-white/60 mt-1">{a.year}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="py-20 px-8">
-        <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
-          <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&h=500&fit=crop" alt="Accessible room" className="w-full h-[350px] object-cover" />
-          <div>
-            <Accessibility className="w-7 h-7 text-gray-300 mb-4" />
-            <h2 className="text-2xl text-gray-900 mb-4 tracking-wide" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Accessibility</h2>
-            <div className="w-8 h-0.5 bg-black mb-6" />
-            <p className="text-gray-500 leading-relaxed">
-              We are committed to providing an inclusive experience. Our property features ADA-compliant rooms,
-              accessible common areas, and staff trained to assist guests with mobility, visual, and hearing needs.
-            </p>
+      <section className="bg-[#F5F2ED] py-12 px-8">
+        <div className="max-w-6xl mx-auto border border-[#3B4A2C]/15 overflow-hidden">
+          <div className="grid lg:grid-cols-2">
+            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&h=500&fit=crop" alt="Accessible room" className="w-full h-full object-cover" />
+            <div className="p-12 lg:p-16 flex flex-col justify-center bg-[#F5F2ED]">
+              <Accessibility className="w-7 h-7 text-[#3B4A2C]/40 mb-4" />
+              <h2 className="text-2xl text-gray-900 mb-4 tracking-wide" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Accessibility</h2>
+              <div className="w-8 h-0.5 bg-black mb-6" />
+              <p className="text-gray-500 leading-relaxed mb-6">
+                We are committed to providing an inclusive experience. Our property features ADA-compliant rooms,
+                accessible common areas, and staff trained to assist guests with mobility, visual, and hearing needs.
+              </p>
+              <a href="#" className="inline-flex items-center gap-2 text-sm text-[#3B4A2C] font-semibold uppercase tracking-wider hover:gap-3 transition-all">
+                View All ADA Rooms <ArrowRight className="w-4 h-4" />
+              </a>
+            </div>
           </div>
         </div>
       </section>
 
-      <section className="py-20 px-8 bg-gray-50">
-        <div className="max-w-3xl mx-auto">
+      <section className="py-12 px-8 bg-[#F5F2ED]">
+        <div className="max-w-3xl mx-auto border border-[#3B4A2C]/15 p-10 bg-[#F5F2ED]">
           <h2 className="text-2xl text-gray-900 text-center mb-10 tracking-wide" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
             Frequently Asked Questions
           </h2>
