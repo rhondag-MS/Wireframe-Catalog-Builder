@@ -284,6 +284,19 @@ export const layoutPages: LayoutPage[] = [
     ],
   },
   {
+    id: "golf-memberships",
+    pageName: "Golf Memberships",
+    sourceUrl: "https://maple-2024.web4cms.milestoneinternet.info/golf/membership",
+    versions: [
+      {
+        id: "aspen",
+        name: "Aspen Signature",
+        description: "Boutique & storytelling style with zigzag membership tiers, decorative leaf elements, pricing cards, and nature-inspired green palette.",
+        tags: ["Boutique", "Storytelling", "Editorial", "Green", "Golf"],
+      },
+    ],
+  },
+  {
     id: "golf-course",
     pageName: "Golf Course",
     sourceUrl: "https://maple-2024.web4cms.milestoneinternet.info/golf/golf-course",
