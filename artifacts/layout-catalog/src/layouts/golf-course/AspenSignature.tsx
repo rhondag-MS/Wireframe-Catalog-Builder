@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Phone, TreePine, Flag, Award, Sun } from "lucide-react";
+import { Phone, Flag, Target, Ruler, Star } from "lucide-react";
 import GolfTabs from "../golf-shared/GolfTabs";
 import CourseMap from "./shared/CourseMap";
 import CourseGallery from "./shared/CourseGallery";
@@ -16,9 +16,9 @@ const dotPattern = `url("data:image/svg+xml,%3Csvg width='20' height='20' xmlns=
 
 const courseStats = [
   { label: "Holes", value: "18", icon: Flag },
-  { label: "Par", value: "72", icon: TreePine },
-  { label: "Yards", value: "7,200", icon: Award },
-  { label: "Rating", value: "74.5", icon: Sun },
+  { label: "Par", value: "72", icon: Target },
+  { label: "Yards", value: "7,200", icon: Ruler },
+  { label: "Rating", value: "74.5", icon: Star },
 ];
 
 export default function AspenGolfCourse() {
