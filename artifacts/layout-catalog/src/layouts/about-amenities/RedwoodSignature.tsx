@@ -1,13 +1,11 @@
 import { useState } from "react";
-import { Wifi, Car, Dumbbell, UtensilsCrossed, Waves, Accessibility, Award, ChevronDown, ArrowRight, Plus, Minus, Facebook, Instagram, Youtube } from "lucide-react";
+import { Wifi, Globe, Dumbbell, Waves, Accessibility, Award, ChevronDown, ArrowRight, Plus, Minus, Facebook, Instagram, Youtube } from "lucide-react";
 
 const features = [
-  { icon: Wifi, title: "Complimentary WiFi", description: "High-speed internet access throughout the hotel." },
-  { icon: Car, title: "Valet Parking", description: "Convenient valet parking for all guests." },
-  { icon: Dumbbell, title: "Fitness Center", description: "State-of-the-art center open 24/7." },
-  { icon: UtensilsCrossed, title: "Fine Dining", description: "Award-winning local and international cuisine." },
-  { icon: Waves, title: "Pool & Spa", description: "Heated pool and full-service spa." },
-  { icon: Accessibility, title: "Accessible Rooms", description: "ADA-compliant rooms and facilities." },
+  { icon: Wifi, title: "Complimentary\nWifi" },
+  { icon: Globe, title: "Eco-Friendly\nHotel" },
+  { icon: Dumbbell, title: "Fitness\nCenter" },
+  { icon: Waves, title: "Outdoor\nPools" },
 ];
 
 const experiences = [
@@ -96,20 +94,15 @@ export default function RedwoodSignature() {
         </div>
       </section>
 
-      <section className="relative py-20 px-8 overflow-hidden" style={{ backgroundColor: '#f5f0e8' }}>
-        <div className="absolute inset-0 opacity-[0.07] pointer-events-none" style={{ backgroundImage: 'url("https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1200&h=800&fit=crop&q=60")', backgroundSize: 'cover', backgroundPosition: 'center', filter: 'grayscale(0.3) sepia(0.4)' }} />
-        <div className="absolute inset-0 opacity-[0.08] pointer-events-none" style={{
-          backgroundImage: `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400' viewBox='0 0 400 400'%3E%3Cpath d='M200 50 C200 50 220 120 200 200 C180 280 200 350 200 350' stroke='%234a5e3a' fill='none' stroke-width='2' opacity='0.5'/%3E%3Cpath d='M200 100 C200 100 160 130 130 120' stroke='%234a5e3a' fill='none' stroke-width='1.5' opacity='0.4'/%3E%3Cpath d='M200 140 C200 140 240 160 260 150' stroke='%234a5e3a' fill='none' stroke-width='1.5' opacity='0.4'/%3E%3Cpath d='M200 180 C200 180 155 200 140 195' stroke='%234a5e3a' fill='none' stroke-width='1.5' opacity='0.4'/%3E%3Cpath d='M200 220 C200 220 250 235 265 225' stroke='%234a5e3a' fill='none' stroke-width='1.5' opacity='0.4'/%3E%3Cellipse cx='130' cy='115' rx='25' ry='15' fill='%234a5e3a' opacity='0.06' transform='rotate(-20 130 115)'/%3E%3Cellipse cx='265' cy='145' rx='30' ry='18' fill='%234a5e3a' opacity='0.06' transform='rotate(15 265 145)'/%3E%3Cellipse cx='135' cy='190' rx='28' ry='16' fill='%234a5e3a' opacity='0.06' transform='rotate(-15 135 190)'/%3E%3Cellipse cx='270' cy='220' rx='25' ry='14' fill='%234a5e3a' opacity='0.06' transform='rotate(20 270 220)'/%3E%3C/svg%3E")`,
-          backgroundSize: '400px 400px'
-        }} />
-        <div className="relative max-w-7xl mx-auto">
-          <p className="text-xs tracking-[0.3em] text-[#3D4A3A]/50 uppercase mb-10">Features & Amenities</p>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-14">
+      <section className="py-20 px-8" style={{ backgroundColor: '#f5f0e8' }}>
+        <div className="max-w-5xl mx-auto">
+          <div className="w-12 h-px bg-[#3D4A3A]/30 mx-auto mb-10" />
+          <h2 className="text-2xl md:text-3xl tracking-[0.15em] uppercase text-center text-[#3D4A3A] mb-16" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Highlights</h2>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12">
             {features.map((f) => (
-              <div key={f.title} className="group">
-                <f.icon className="w-6 h-6 text-[#3D4A3A]/30 mb-6 group-hover:text-[#3D4A3A] transition-colors" />
-                <h3 className="text-sm font-medium text-gray-900 mb-2 tracking-wide">{f.title}</h3>
-                <p className="text-sm text-gray-500 leading-relaxed">{f.description}</p>
+              <div key={f.title} className="flex flex-col items-center text-center group">
+                <f.icon className="w-12 h-12 text-[#C2703E] mb-5 stroke-[1.2]" />
+                <p className="text-sm text-[#3D4A3A]/70 leading-relaxed whitespace-pre-line">{f.title}</p>
               </div>
             ))}
           </div>
@@ -153,15 +146,15 @@ export default function RedwoodSignature() {
         </div>
       </section>
 
-      <section className="py-16 px-8 bg-gray-50">
-        <div className="max-w-4xl mx-auto grid md:grid-cols-[1fr_2fr] gap-16 items-start">
+      <section className="py-10 px-8 bg-[#e8e0d0]">
+        <div className="max-w-4xl mx-auto grid md:grid-cols-[1fr_2fr] gap-12 items-start">
           <div>
-            <Accessibility className="w-6 h-6 text-gray-300 mb-4" />
-            <p className="text-xs tracking-[0.3em] text-gray-400 uppercase">Accessibility</p>
+            <Accessibility className="w-6 h-6 text-[#3D4A3A]/40 mb-4" />
+            <p className="text-xs tracking-[0.3em] text-[#3D4A3A]/60 uppercase">Accessibility</p>
           </div>
           <div>
-            <h2 className="text-3xl font-light text-gray-900 mb-6">Inclusive hospitality for every guest.</h2>
-            <p className="text-gray-500 leading-relaxed">
+            <h2 className="text-3xl font-light text-[#3D4A3A] mb-4">Inclusive hospitality for every guest.</h2>
+            <p className="text-[#3D4A3A]/60 leading-relaxed">
               We are committed to an inclusive experience. Our property features ADA-compliant rooms,
               accessible common areas, and trained staff to assist all guests.
             </p>
