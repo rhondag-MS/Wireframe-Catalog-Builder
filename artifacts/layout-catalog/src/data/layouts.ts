@@ -270,4 +270,47 @@ export const layoutPages: LayoutPage[] = [
       },
     ],
   },
+  {
+    id: "golf-course",
+    pageName: "Golf Course",
+    sourceUrl: "https://maple-2024.web4cms.milestoneinternet.info/golf/golf-course",
+    versions: [
+      {
+        id: "aspen",
+        name: "Aspen Signature",
+        description: "Boutique & storytelling style with warm editorial feel, numbered hole cards, ranked course section, and salmon CTA.",
+        tags: ["Boutique", "Storytelling", "Editorial", "Warm", "Intimate"],
+      },
+      {
+        id: "maple",
+        name: "Maple Signature",
+        description: "Classic & formal layout with centered intro, zigzag ranked course section, and hole-by-hole cards with serif numbering.",
+        tags: ["Classic", "Formal", "Luxury", "Structured"],
+      },
+      {
+        id: "mahogany",
+        name: "Mahogany Signature",
+        description: "Immersive & visual-driven design with full-screen hero, dark hole cards with gold accents, and parallax ranked section.",
+        tags: ["Immersive", "Visual", "Dark", "Full-Bleed", "Bold"],
+      },
+      {
+        id: "redwood",
+        name: "Redwood Signature",
+        description: "Modern & minimalist layout with extreme whitespace, full-bleed ranked section, and clean hole cards with burnt orange par labels.",
+        tags: ["Modern", "Minimalist", "Whitespace", "Clean", "Resort"],
+      },
+      {
+        id: "rosewood",
+        name: "Rosewood Signature",
+        description: "Magazine / grid style with centered intro, card-based hole explorer, and gold-accented recognition section.",
+        tags: ["Magazine", "Grid", "Cards", "Dense", "Modern"],
+      },
+      {
+        id: "walnut",
+        name: "Walnut Signature",
+        description: "Modern & minimalist urban style with horizontal separators, dark green hole cards, terracotta accents, and ranked course section.",
+        tags: ["Modern", "Minimalist", "Urban", "Sophisticated", "City"],
+      },
+    ],
+  },
 ];
