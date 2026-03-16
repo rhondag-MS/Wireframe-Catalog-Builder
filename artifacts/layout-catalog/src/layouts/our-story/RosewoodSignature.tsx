@@ -1,10 +1,11 @@
 import { Phone, ArrowUpRight, Facebook, Twitter, Instagram } from "lucide-react";
 
 const heroImages = [
-  "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&h=600&fit=crop&q=80",
+  "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&h=800&fit=crop&q=80",
   "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=600&h=400&fit=crop&q=80",
   "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=600&h=400&fit=crop",
-  "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&h=600&fit=crop&q=80",
+  "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&h=400&fit=crop&q=80",
+  "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=600&h=400&fit=crop&q=80",
 ];
 
 const milestones = [
@@ -59,7 +60,7 @@ export default function RosewoodSignature() {
 
       <section className="px-6 py-6">
         <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-4 gap-3 h-[50vh]">
+          <div className="grid grid-cols-3 grid-rows-2 gap-3 h-[55vh]">
             <div className="col-span-2 row-span-2 relative overflow-hidden group">
               <img src={heroImages[0]} alt="Hotel" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
@@ -68,11 +69,12 @@ export default function RosewoodSignature() {
                 <h1 className="text-3xl font-bold text-white">Our Story</h1>
               </div>
             </div>
-            {heroImages.slice(1).map((img, i) => (
-              <div key={i} className="relative overflow-hidden group">
-                <img src={img} alt="Hotel feature" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-              </div>
-            ))}
+            <div className="relative overflow-hidden group">
+              <img src={heroImages[1]} alt="Hotel feature" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            </div>
+            <div className="relative overflow-hidden group">
+              <img src={heroImages[2]} alt="Hotel feature" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            </div>
           </div>
         </div>
       </section>
