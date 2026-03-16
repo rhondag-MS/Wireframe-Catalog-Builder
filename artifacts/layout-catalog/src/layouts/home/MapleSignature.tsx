@@ -226,7 +226,7 @@ export default function MapleSignature() {
         </div>
       </section>
 
-      <section className="py-20 px-4" style={{ backgroundColor: colors.creamLight }}>
+      <section className="py-12 px-4" style={{ backgroundColor: colors.creamLight }}>
         <div className="max-w-3xl mx-auto text-center">
           <p className="text-xs uppercase tracking-[0.3em] mb-4" style={{ color: colors.brown }}>Meet your next adventure</p>
           <h2 className="text-3xl md:text-4xl mb-6" style={{ color: colors.black, fontFamily: "'Playfair Display', Georgia, serif" }}>
@@ -257,7 +257,7 @@ export default function MapleSignature() {
         </div>
       </section>
 
-      <section className="relative py-24 px-4 overflow-hidden">
+      <section className="relative py-14 px-4 overflow-hidden">
         <div className="absolute inset-0">
           <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1600&h=800&fit=crop&q=80" alt="Featured offer" className="w-full h-full object-cover" />
           <div className="absolute inset-0" style={{ background: `linear-gradient(135deg, ${colors.black}DD, ${colors.darkOlive}BB)` }} />
@@ -301,7 +301,7 @@ export default function MapleSignature() {
         </div>
       </section>
 
-      <section className="py-20 px-4" style={{ backgroundColor: colors.white }}>
+      <section className="py-12 px-4" style={{ backgroundColor: colors.white }}>
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs uppercase tracking-[0.3em] mb-3" style={{ color: colors.brown }}>Feel pampered</p>
@@ -340,7 +340,7 @@ export default function MapleSignature() {
         </div>
       </section>
 
-      <section className="py-20 px-4" style={{ backgroundColor: colors.black }}>
+      <section className="py-12 px-4" style={{ backgroundColor: colors.black }}>
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-14">
             <p className="text-xs uppercase tracking-[0.3em] mb-3" style={{ color: colors.sage }}>Make memories with</p>
@@ -384,7 +384,7 @@ export default function MapleSignature() {
         </div>
       </section>
 
-      <section className="py-20 px-4" style={{ backgroundColor: colors.creamLight }}>
+      <section className="py-12 px-4" style={{ backgroundColor: colors.creamLight }}>
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs uppercase tracking-[0.3em] mb-3" style={{ color: colors.brown }}>Satisfy your appetite</p>
@@ -416,7 +416,7 @@ export default function MapleSignature() {
         </div>
       </section>
 
-      <section className="py-16 px-4" style={{ backgroundColor: colors.white }}>
+      <section className="py-10 px-4" style={{ backgroundColor: colors.white }}>
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-10">
             <p className="text-xs uppercase tracking-[0.3em] mb-3" style={{ color: colors.brown }}>Take a peek inside</p>
@@ -437,7 +437,7 @@ export default function MapleSignature() {
         </div>
       </section>
 
-      <section className="py-20 px-4" style={{ backgroundColor: colors.darkOlive }}>
+      <section className="py-12 px-4" style={{ backgroundColor: colors.darkOlive }}>
         <div className="max-w-6xl mx-auto">
           <div className="flex flex-col md:flex-row gap-12">
             <div className="flex-1">
@@ -472,7 +472,7 @@ export default function MapleSignature() {
         </div>
       </section>
 
-      <section className="py-20 px-4" style={{ backgroundColor: colors.creamLight }}>
+      <section className="py-12 px-4" style={{ backgroundColor: colors.creamLight }}>
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs uppercase tracking-[0.3em] mb-3" style={{ color: colors.brown }}>Upcoming</p>
@@ -514,7 +514,7 @@ export default function MapleSignature() {
         </div>
       </section>
 
-      <section className="py-20 px-4" style={{ backgroundColor: colors.white }}>
+      <section className="py-12 px-4" style={{ backgroundColor: colors.white }}>
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs uppercase tracking-[0.3em] mb-3" style={{ color: colors.brown }}>You've got questions</p>
@@ -548,7 +548,7 @@ export default function MapleSignature() {
         </div>
       </section>
 
-      <section className="py-20 px-4" style={{ backgroundColor: colors.creamLight }}>
+      <section className="py-12 px-4" style={{ backgroundColor: colors.creamLight }}>
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs uppercase tracking-[0.3em] mb-3" style={{ color: colors.brown }}>What our guests say</p>
@@ -586,7 +586,7 @@ export default function MapleSignature() {
         </div>
       </section>
 
-      <section className="py-20 px-4" style={{ backgroundColor: colors.white }}>
+      <section className="py-12 px-4" style={{ backgroundColor: colors.white }}>
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs uppercase tracking-[0.3em] mb-3" style={{ color: colors.brown }}>From the journal</p>
@@ -614,7 +614,7 @@ export default function MapleSignature() {
         </div>
       </section>
 
-      <section className="py-16 px-4" style={{ backgroundColor: colors.darkOlive }}>
+      <section className="py-10 px-4" style={{ backgroundColor: colors.darkOlive }}>
         <div className="max-w-xl mx-auto text-center">
           <h2 className="text-2xl mb-3" style={{ color: colors.cream, fontFamily: "'Playfair Display', Georgia, serif" }}>
             Stay Connected
@@ -637,7 +637,7 @@ export default function MapleSignature() {
       </section>
 
       <footer style={{ backgroundColor: colors.black }}>
-        <div className="max-w-6xl mx-auto px-8 py-14">
+        <div className="max-w-6xl mx-auto px-8 py-10">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-10">
             <div>
               <span className="text-xl tracking-[0.2em]" style={{ color: colors.cream, fontFamily: "'Playfair Display', Georgia, serif" }}>ESCAPE</span>

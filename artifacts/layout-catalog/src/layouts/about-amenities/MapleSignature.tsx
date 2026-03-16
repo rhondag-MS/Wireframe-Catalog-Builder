@@ -77,7 +77,7 @@ export default function MapleSignature() {
         </div>
       </section>
 
-      <section className="py-16 px-4">
+      <section className="py-10 px-4">
         <div className="max-w-3xl mx-auto text-center">
           <p className="text-sm uppercase tracking-[0.25em] mb-4" style={{ color: "#136456" }}>Welcome to Escape Hotel</p>
           <h2 className="text-3xl md:text-4xl font-serif font-bold mb-6" style={{ color: "#143B60" }}>Experience Luxury & Comfort</h2>
@@ -89,7 +89,7 @@ export default function MapleSignature() {
         </div>
       </section>
 
-      <section className="py-16 px-4" style={{ backgroundColor: "#F7F3EF" }}>
+      <section className="py-10 px-4" style={{ backgroundColor: "#F7F3EF" }}>
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl font-serif font-bold text-center mb-3" style={{ color: "#143B60" }}>Features and Amenities</h2>
           <div className="w-16 h-px mx-auto mb-12" style={{ backgroundColor: "#136456" }} />
@@ -117,7 +117,7 @@ export default function MapleSignature() {
         </div>
       </section>
 
-      <section className="py-16 px-4">
+      <section className="py-10 px-4">
         <div className="max-w-6xl mx-auto">
           <div className="grid md:grid-cols-2 gap-10 items-center">
             <div className="relative overflow-hidden aspect-[4/3]">
@@ -165,7 +165,7 @@ export default function MapleSignature() {
         </div>
       </section>
 
-      <section className="py-16 px-4">
+      <section className="py-10 px-4">
         <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
           <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&h=500&fit=crop" alt="Accessible room" className="w-full h-full object-cover" />
           <div>
@@ -185,7 +185,7 @@ export default function MapleSignature() {
         </div>
       </section>
 
-      <section className="py-16 px-4" style={{ backgroundColor: "#F7F3EF" }}>
+      <section className="py-10 px-4" style={{ backgroundColor: "#F7F3EF" }}>
         <div className="max-w-6xl mx-auto">
           <div className="grid md:grid-cols-3 gap-8">
             {services.map((service) => (
@@ -204,7 +204,7 @@ export default function MapleSignature() {
         </div>
       </section>
 
-      <section className="py-16 px-4">
+      <section className="py-10 px-4">
         <div className="max-w-3xl mx-auto">
           <h2 className="text-3xl font-serif font-bold text-center mb-3" style={{ color: "#143B60" }}>FAQs</h2>
           <div className="w-16 h-px mx-auto mb-10" style={{ backgroundColor: "#136456" }} />
