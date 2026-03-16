@@ -15,6 +15,19 @@ export interface LayoutPage {
 
 export const layoutPages: LayoutPage[] = [
   {
+    id: "home",
+    pageName: "Home",
+    sourceUrl: "https://maple-2024.web4cms.milestoneinternet.info/",
+    versions: [
+      {
+        id: "maple",
+        name: "Maple Signature",
+        description: "Classic & formal home page with earth-tone palette (cream, sage, olive, brown, black), full hero slideshow, inline booking bar, adventure cards, featured offer, rooms & suites, events, dining, Instagram gallery, FAQs, testimonials, blogs, and newsletter — matching the reference wireframe structure.",
+        tags: ["Classic", "Formal", "Earth-Tone", "Full-Page", "Structured"],
+      },
+    ],
+  },
+  {
     id: "about-amenities",
     pageName: "About & Amenities",
     sourceUrl: "https://maple-2024.web4cms.milestoneinternet.info/about-amenities",

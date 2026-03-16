@@ -32,7 +32,9 @@ import MahoganyGolfCourse from "@/layouts/golf-course/MahoganySignature";
 import RedwoodGolfCourse from "@/layouts/golf-course/RedwoodSignature";
 import RosewoodGolfCourse from "@/layouts/golf-course/RosewoodSignature";
 import WalnutGolfCourse from "@/layouts/golf-course/WalnutSignature";
+import MapleHome from "@/layouts/home/MapleSignature";
 const layoutComponents: Record<string, Record<string, React.ComponentType>> = {
+  "home": { "maple": MapleHome },
   "about-amenities": { "aspen": AspenSignature, "maple": MapleSignature, "mahogany": MahoganySignature, "redwood": RedwoodSignature, "rosewood": RosewoodSignature, "walnut": WalnutSignature },
   "contact-location": { "aspen": AspenContactLocation, "maple": MapleContactLocation, "mahogany": MahoganyContactLocation, "redwood": RedwoodContactLocation, "rosewood": RosewoodContactLocation, "walnut": WalnutContactLocation },
   "our-story": { "aspen": AspenOurStory, "maple": MapleOurStory, "mahogany": MahoganyOurStory, "redwood": RedwoodOurStory, "rosewood": RosewoodOurStory, "walnut": WalnutOurStory },
