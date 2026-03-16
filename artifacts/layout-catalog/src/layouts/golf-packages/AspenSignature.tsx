@@ -1,38 +1,18 @@
 import { Phone, ArrowRight, Check } from "lucide-react";
 import GolfTabs from "../golf-shared/GolfTabs";
 
-const TreeDecoration = ({ className = "", flip = false }: { className?: string; flip?: boolean }) => (
-  <svg
-    viewBox="0 0 100 110"
-    fill="none"
-    xmlns="http://www.w3.org/2000/svg"
-    className={className}
-    style={{ transform: flip ? "scaleX(-1)" : undefined }}
-  >
-    <path d="M48 108 C48 108 47 95 47 88 C46 82 44 78 44 78" stroke="#4F7942" strokeWidth="1.2" opacity="0.15" strokeLinecap="round" />
-    <path d="M52 108 C52 108 53 95 53 88 C54 82 56 78 56 78" stroke="#4F7942" strokeWidth="1.2" opacity="0.15" strokeLinecap="round" />
-    <path d="M46 78 C46 78 42 72 38 68 C34 64 28 62 24 58 C18 52 16 46 18 42 C20 38 24 36 28 38 C30 39 32 42 34 45" stroke="#4F7942" strokeWidth="1.3" opacity="0.15" strokeLinecap="round" />
-    <path d="M54 78 C54 78 58 72 62 68 C66 64 72 62 76 58 C82 52 84 46 82 42 C80 38 76 36 72 38 C70 39 68 42 66 45" stroke="#4F7942" strokeWidth="1.3" opacity="0.15" strokeLinecap="round" />
-    <path d="M50 80 C50 80 50 70 50 62 C50 55 48 48 50 42 C52 36 50 28 50 22" stroke="#4F7942" strokeWidth="1.5" opacity="0.15" strokeLinecap="round" />
-    <path d="M50 22 C42 18 32 16 26 20 C20 24 18 30 22 36 C14 32 8 36 6 42 C4 48 8 54 16 56 C12 58 10 64 14 68 C18 72 26 72 32 68" fill="#4F7942" opacity="0.1" />
-    <path d="M50 22 C58 18 68 16 74 20 C80 24 82 30 78 36 C86 32 92 36 94 42 C96 48 92 54 84 56 C88 58 90 64 86 68 C82 72 74 72 68 68" fill="#4F7942" opacity="0.1" />
-    <path d="M32 68 C36 72 42 74 50 72 C58 74 64 72 68 68 C72 64 70 56 66 52 C62 48 56 46 50 48 C44 46 38 48 34 52 C30 56 28 64 32 68Z" fill="#4F7942" opacity="0.1" />
-    <path d="M50 14 C44 12 38 14 34 18 C30 22 30 28 34 32 C28 28 22 30 20 36 C18 42 22 48 30 48 C26 52 26 58 30 62 C34 66 40 66 44 64 C46 68 50 70 54 68 C58 70 62 68 64 64 C68 66 74 64 76 60 C80 56 78 50 74 48 C82 46 86 40 84 34 C82 28 76 26 72 28 C74 22 72 16 66 14 C60 12 54 14 50 18" stroke="#4F7942" strokeWidth="1" opacity="0.18" strokeLinecap="round" strokeLinejoin="round" fill="none" />
-    <path d="M38 30 C40 34 44 36 48 34" stroke="#4F7942" strokeWidth="0.8" opacity="0.12" strokeLinecap="round" />
-    <path d="M56 28 C58 32 62 34 66 32" stroke="#4F7942" strokeWidth="0.8" opacity="0.12" strokeLinecap="round" />
-    <path d="M42 46 C44 50 48 52 52 50" stroke="#4F7942" strokeWidth="0.8" opacity="0.12" strokeLinecap="round" />
-  </svg>
-);
-
-const TreeDivider = () => (
+const GolfBallDivider = () => (
   <div className="flex items-center justify-center gap-4 my-2">
     <div className="h-px flex-1 max-w-[100px]" style={{ background: "linear-gradient(90deg, transparent, #4F794240)" }} />
-    <svg viewBox="0 0 40 36" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-8 h-5">
-      <path d="M19 35 C19 35 19 28 19 25 C18 22 17 20 17 20" stroke="#4F7942" strokeWidth="1" opacity="0.25" strokeLinecap="round" />
-      <path d="M21 35 C21 35 21 28 21 25 C22 22 23 20 23 20" stroke="#4F7942" strokeWidth="1" opacity="0.25" strokeLinecap="round" />
-      <path d="M20 20 C20 20 20 16 20 12" stroke="#4F7942" strokeWidth="1.2" opacity="0.25" strokeLinecap="round" />
-      <path d="M20 6 C16 4 12 6 10 9 C8 12 10 16 14 17 C11 18 10 22 12 24 C14 26 18 26 20 24 C22 26 26 26 28 24 C30 22 29 18 26 17 C30 16 32 12 30 9 C28 6 24 4 20 6Z" fill="#4F7942" opacity="0.2" />
-      <path d="M20 4 C16 2 12 4 10 8 C8 12 10 16 14 17 C10 18 8 22 10 25 C12 28 18 28 20 26 C22 28 28 28 30 25 C32 22 30 18 26 17 C30 16 32 12 30 8 C28 4 24 2 20 4Z" stroke="#4F7942" strokeWidth="0.8" opacity="0.25" strokeLinecap="round" fill="none" />
+    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-5 h-5">
+      <circle cx="12" cy="12" r="10" stroke="#4F7942" strokeWidth="1" opacity="0.3" />
+      <circle cx="9" cy="9" r="1.2" fill="#4F7942" opacity="0.2" />
+      <circle cx="14" cy="8" r="1.2" fill="#4F7942" opacity="0.2" />
+      <circle cx="11" cy="13" r="1.2" fill="#4F7942" opacity="0.2" />
+      <circle cx="16" cy="12" r="1.2" fill="#4F7942" opacity="0.2" />
+      <circle cx="7" cy="13" r="1.2" fill="#4F7942" opacity="0.2" />
+      <circle cx="13" cy="17" r="1.2" fill="#4F7942" opacity="0.2" />
+      <circle cx="8" cy="17" r="1.2" fill="#4F7942" opacity="0.2" />
     </svg>
     <div className="h-px flex-1 max-w-[100px]" style={{ background: "linear-gradient(270deg, transparent, #4F794240)" }} />
   </div>
@@ -102,7 +82,6 @@ export default function AspenGolfPackages() {
         <div className="absolute inset-0" style={{ background: "linear-gradient(to bottom, #1B302240 0%, #1B302280 100%)" }} />
         <div className="absolute inset-0 flex items-center justify-center">
           <div className="text-center">
-            <TreeDecoration className="w-16 h-12 mx-auto mb-4 opacity-60" />
             <p className="text-[#E5F1EE] text-sm tracking-[0.3em] uppercase mb-3">Play Your Way</p>
             <h1 className="text-5xl md:text-6xl text-[#FAF9F6] mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
               Golf Packages
@@ -123,14 +102,12 @@ export default function AspenGolfPackages() {
       </nav>
 
       <section className="py-16 px-8 relative">
-        <TreeDecoration className="absolute top-6 left-6 w-20 h-16" />
-        <TreeDecoration className="absolute top-6 right-6 w-20 h-16" flip />
         <div className="max-w-3xl mx-auto text-center">
           <p className="text-[#4F7942] text-sm tracking-[0.3em] uppercase mb-4">Curated Experiences</p>
           <h2 className="text-3xl md:text-4xl text-[#1B3022] mb-6" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
             The Perfect Round Awaits
           </h2>
-          <TreeDivider />
+          <GolfBallDivider />
           <p className="text-[#9BA19C] text-lg leading-relaxed mt-6 max-w-2xl mx-auto">
             Whether you're looking for a quick twilight escape, an overnight golf retreat, or the ultimate
             multi-day getaway, our curated packages deliver an exceptional experience on and off the course.
@@ -158,7 +135,7 @@ export default function AspenGolfPackages() {
                   <span className="text-2xl text-[#4F7942]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{pkg.price}</span>
                   <span className="text-sm text-[#9BA19C]">/ {pkg.period}</span>
                 </div>
-                <TreeDivider />
+                <GolfBallDivider />
                 <p className="text-[#9BA19C] leading-relaxed text-lg mb-6 mt-4">{pkg.description}</p>
                 <ul className="grid grid-cols-2 gap-x-4 gap-y-2.5 mb-8">
                   {pkg.features.map((f) => (
@@ -182,8 +159,6 @@ export default function AspenGolfPackages() {
       <div className="h-8" style={{ background: "linear-gradient(180deg, #E5F1EE, #FAF9F6)" }} />
 
       <section className="py-16 px-8 relative" style={{ backgroundColor: "#FAF9F6" }}>
-        <TreeDecoration className="absolute bottom-6 left-6 w-16 h-12" />
-        <TreeDecoration className="absolute bottom-6 right-6 w-16 h-12" flip />
         <div className="max-w-4xl mx-auto text-center">
           <p className="text-[#4F7942] text-sm tracking-[0.3em] uppercase mb-4">Compare Packages</p>
           <h2 className="text-3xl text-[#1B3022] mb-8" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
@@ -257,7 +232,6 @@ export default function AspenGolfPackages() {
           <div className="absolute inset-0" style={{ background: "linear-gradient(to right, #1B3022C0 0%, #1B302290 50%, #1B302250 100%)" }} />
         </div>
         <div className="max-w-3xl mx-auto relative">
-          <TreeDecoration className="w-14 h-10 mb-6 opacity-50" />
           <p className="text-[#4F7942] text-sm tracking-[0.3em] uppercase mb-4">Ready to Play?</p>
           <h2 className="text-3xl md:text-4xl text-[#FAF9F6] mb-6" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
             Book Your Golf Package Today
