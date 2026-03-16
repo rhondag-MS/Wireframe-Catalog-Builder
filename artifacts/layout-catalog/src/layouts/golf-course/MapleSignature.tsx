@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Phone } from "lucide-react";
 import GolfTabs from "../golf-shared/GolfTabs";
 import CourseMap from "./shared/CourseMap";
-import CourseGallery from "./shared/CourseGallery";
+
 import HoleModal from "./shared/HoleModal";
 import type { HoleData } from "./shared/holeData";
 
@@ -55,25 +55,13 @@ export default function MapleGolfCourse() {
         </div>
       </section>
 
-      <section className="px-4 pb-12">
+      <section className="px-4 pb-20">
         <div className="max-w-4xl mx-auto">
           <CourseMap
             onHoleClick={setSelectedHole}
             markerColor="#1a1a2e"
             nameColor="#1a1a2e"
             subtitleColor="#8B7355"
-          />
-        </div>
-      </section>
-
-      <section className="px-4 pb-20">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="text-2xl font-serif font-bold italic text-[#1a1a2e] text-center mb-8">Course Gallery</h2>
-          <CourseGallery
-            accentColor="#1a1a2e"
-            captionColor="#666"
-            dotActiveColor="#1a1a2e"
-            dotInactiveColor="#ccc"
           />
         </div>
       </section>
