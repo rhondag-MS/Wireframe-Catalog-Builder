@@ -13,7 +13,7 @@ const amenityCards = [
   { icon: Car, title: "Valet Parking", description: "Full-service valet with electric charging stations.", color: "bg-emerald-50 text-emerald-600", image: "https://images.unsplash.com/photo-1556740758-90de374c12ad?w=400&h=300&fit=crop", category: "Stay" },
   { icon: Dumbbell, title: "Fitness Center", description: "State-of-the-art equipment, open 24/7.", color: "bg-orange-50 text-orange-600", image: "https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=400&h=300&fit=crop&q=80", category: "Wellness" },
   { icon: UtensilsCrossed, title: "Fine Dining", description: "Cedar Restaurant — local and international cuisine.", color: "bg-rose-50 text-rose-600", image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&h=300&fit=crop&q=80", category: "Dining" },
-  { icon: Waves, title: "Pool & Spa", description: "Heated outdoor pool, full-service spa treatments.", color: "bg-cyan-50 text-cyan-600", image: "https://images.unsplash.com/photo-1540555700478-4be289fbec6d?w=400&h=300&fit=crop&q=80", category: "Wellness" },
+  { icon: Waves, title: "Pool & Spa", description: "Heated outdoor pool, full-service spa treatments.", color: "bg-cyan-50 text-cyan-600", image: "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=400&h=300&fit=crop&q=80", category: "Wellness" },
   { icon: Accessibility, title: "Accessible Rooms", description: "ADA-compliant with roll-in showers and assistive devices.", color: "bg-purple-50 text-purple-600", image: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=400&h=300&fit=crop", category: "Stay" },
 ];
 
@@ -176,8 +176,8 @@ export default function RosewoodSignature() {
           <div className="flex items-center">
             <div>
               <div className="flex items-center gap-2 mb-4">
-                <div className="w-8 h-8 bg-purple-50 flex items-center justify-center">
-                  <Accessibility className="w-4 h-4 text-purple-600" />
+                <div className="w-8 h-8 bg-[#E8EDF5] flex items-center justify-center">
+                  <Accessibility className="w-4 h-4 text-[#343A50]" />
                 </div>
                 <h2 className="text-2xl font-bold text-gray-900">Accessibility</h2>
               </div>
@@ -187,7 +187,7 @@ export default function RosewoodSignature() {
               </p>
               <a
                 href="#"
-                className="inline-block bg-[#6B21A8] text-white px-6 py-3 text-sm font-semibold tracking-wider uppercase hover:bg-[#581C87] transition"
+                className="inline-block bg-[#343A50] text-white px-6 py-3 text-sm font-semibold tracking-wider uppercase hover:bg-[#272C3D] transition"
               >
                 View All ADA Rooms
               </a>
@@ -211,11 +211,12 @@ export default function RosewoodSignature() {
         </div>
       </section>
 
-      <footer className="relative bg-[#2D3038] text-white">
+      <footer className="relative bg-[#343A50] text-white">
         <div
-          className="absolute inset-0 opacity-[0.04]"
+          className="absolute inset-0 opacity-[0.08]"
           style={{
-            backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
+            backgroundImage: `url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='1' fill-rule='evenodd'%3E%3Cpolygon points='10 0 20 10 10 20 0 10'/%3E%3C/g%3E%3C/svg%3E")`,
+            backgroundSize: "16px 16px",
           }}
         />
         <div className="relative z-10">
@@ -264,7 +265,7 @@ export default function RosewoodSignature() {
                     Yes, I would like to receive emails with exclusive specials and offers
                   </label>
                 </div>
-                <button className="border border-white text-white px-6 py-2.5 text-xs font-bold tracking-wider uppercase hover:bg-white hover:text-[#2D3038] transition">
+                <button className="border border-white text-white px-6 py-2.5 text-xs font-bold tracking-wider uppercase hover:bg-white hover:text-[#343A50] transition">
                   Subscribe
                 </button>
               </div>
