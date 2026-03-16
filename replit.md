@@ -110,7 +110,8 @@ Website Layout Catalog — a React + Vite frontend-only app for browsing and com
 - Legacy About & Amenities layouts in `src/layouts/v1-original/` and `src/layouts/v2-modern/` (no longer used in catalog)
 - Contact & Location has 6 signature theme versions in `src/layouts/contact-location/` (AspenSignature, MapleSignature, MahoganySignature, RedwoodSignature, RosewoodSignature, WalnutSignature) — each matches its theme's header, footer, colors, and typography; content includes contact info, department directory, map placeholder, contact form, and directions/hours
 - Our Story has 6 signature theme versions in `src/layouts/our-story/` (AspenSignature, MapleSignature, MahoganySignature, RedwoodSignature, RosewoodSignature, WalnutSignature) — each matches its theme; content includes origin story, values, milestones/timeline, leadership team, and looking forward sections
-- Other subpages (FAQs, Pet Friendly, Accessibility, Email Offers, Business Travel, Spa, Golf) only have the "Original Wireframe" version that embeds the source wireframe site
+- Golf has 6 signature theme versions in `src/layouts/golf/` (AspenSignature, MapleSignature, MahoganySignature, RedwoodSignature, RosewoodSignature, WalnutSignature) — each matches its theme; content includes course overview/stats, feature sections (instruction, pro shop, 19th hole), golf packages, and amenities
+- Other subpages (FAQs, Pet Friendly, Accessibility, Email Offers, Business Travel, Spa) only have the "Original Wireframe" version that embeds the source wireframe site
 - Uses lucide-react for icons, Tailwind CSS for styling
 - Preview toolbar allows switching between versions and linking back to original wireframe
 - No backend dependencies

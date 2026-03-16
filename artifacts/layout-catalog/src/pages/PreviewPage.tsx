@@ -20,10 +20,17 @@ import MahoganyOurStory from "@/layouts/our-story/MahoganySignature";
 import RedwoodOurStory from "@/layouts/our-story/RedwoodSignature";
 import RosewoodOurStory from "@/layouts/our-story/RosewoodSignature";
 import WalnutOurStory from "@/layouts/our-story/WalnutSignature";
+import AspenGolf from "@/layouts/golf/AspenSignature";
+import MapleGolf from "@/layouts/golf/MapleSignature";
+import MahoganyGolf from "@/layouts/golf/MahoganySignature";
+import RedwoodGolf from "@/layouts/golf/RedwoodSignature";
+import RosewoodGolf from "@/layouts/golf/RosewoodSignature";
+import WalnutGolf from "@/layouts/golf/WalnutSignature";
 const layoutComponents: Record<string, Record<string, React.ComponentType>> = {
   "about-amenities": { "aspen": AspenSignature, "maple": MapleSignature, "mahogany": MahoganySignature, "redwood": RedwoodSignature, "rosewood": RosewoodSignature, "walnut": WalnutSignature },
   "contact-location": { "aspen": AspenContactLocation, "maple": MapleContactLocation, "mahogany": MahoganyContactLocation, "redwood": RedwoodContactLocation, "rosewood": RosewoodContactLocation, "walnut": WalnutContactLocation },
   "our-story": { "aspen": AspenOurStory, "maple": MapleOurStory, "mahogany": MahoganyOurStory, "redwood": RedwoodOurStory, "rosewood": RosewoodOurStory, "walnut": WalnutOurStory },
+  "golf": { "aspen": AspenGolf, "maple": MapleGolf, "mahogany": MahoganyGolf, "redwood": RedwoodGolf, "rosewood": RosewoodGolf, "walnut": WalnutGolf },
 };
 
 function OriginalWireframePage({ page }: { page: (typeof layoutPages)[number] }) {
