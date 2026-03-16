@@ -33,9 +33,9 @@ const courseDetails = [
 ];
 
 const packages = [
-  { name: "Twilight Round", price: "$89", description: "Play after 3pm with cart included. Perfect for a relaxed afternoon on the course." },
-  { name: "Stay & Play", price: "$249", description: "One night accommodation plus 18 holes with cart. Breakfast included." },
-  { name: "Golf Getaway", price: "$599", description: "Two nights, two rounds, daily breakfast, and a 60-minute lesson with our head pro." },
+  { tagline: "Afternoon Escape", name: "Twilight Round", price: "$89", period: "per person" },
+  { tagline: "Overnight Experience", name: "Stay & Play", price: "$249", period: "per person" },
+  { tagline: "The Ultimate", name: "Golf Getaway", price: "$599", period: "per person" },
 ];
 
 export default function AspenSignature() {
@@ -134,14 +134,49 @@ export default function AspenSignature() {
             <p className="text-[#4F7942] text-sm tracking-[0.3em] uppercase mb-4">Play Your Way</p>
             <h2 className="text-3xl text-[#1B3022]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Golf Packages</h2>
           </div>
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-3 gap-6">
             {packages.map((pkg) => (
-              <div key={pkg.name} className="p-8" style={{ backgroundColor: "#1B3022" }}>
-                <h3 className="text-lg font-bold text-[#FAF9F6] mb-2" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{pkg.name}</h3>
-                <p className="text-2xl text-[#E5F1EE] mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{pkg.price}<span className="text-sm text-[#9BA19C]"> / person</span></p>
-                <p className="text-sm text-[#9BA19C] leading-relaxed mb-6">{pkg.description}</p>
-                <a href="#" className="text-sm text-[#4F7942] tracking-wider uppercase hover:text-[#E5F1EE] transition inline-flex items-center gap-2">
-                  Book Now <ArrowRight className="w-3.5 h-3.5" />
+              <div
+                key={pkg.name}
+                className="p-8 relative"
+                style={{ backgroundColor: "#1B3022" }}
+              >
+                <p
+                  className="text-xs tracking-[0.2em] uppercase mb-2"
+                  style={{ color: "#4F7942" }}
+                >
+                  {pkg.tagline}
+                </p>
+                <h3
+                  className="text-xl mb-3"
+                  style={{
+                    fontFamily: "'Playfair Display', Georgia, serif",
+                    color: "#FAF9F6",
+                  }}
+                >
+                  {pkg.name}
+                </h3>
+                <p
+                  className="text-3xl mb-1"
+                  style={{
+                    fontFamily: "'Playfair Display', Georgia, serif",
+                    color: "#E5F1EE",
+                  }}
+                >
+                  {pkg.price}
+                </p>
+                <p className="text-xs mb-6" style={{ color: "#9BA19C" }}>
+                  {pkg.period}
+                </p>
+                <a
+                  href="#"
+                  className="inline-block w-full text-center px-6 py-3 text-[12px] tracking-[0.2em] uppercase transition hover:opacity-90"
+                  style={{
+                    backgroundColor: "#4F7942",
+                    color: "#FAF9F6",
+                  }}
+                >
+                  Book Now
                 </a>
               </div>
             ))}
