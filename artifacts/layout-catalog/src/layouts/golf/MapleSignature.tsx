@@ -70,18 +70,31 @@ export default function MapleSignature() {
         </div>
       </section>
 
-      <section className="py-12 px-4 bg-[#f8f6f3]">
+      <section className="py-10 px-4 bg-[#f8f6f3]">
         <div className="max-w-5xl mx-auto">
-          <div className="grid grid-cols-5 gap-6 text-center">
-            {courseStats.map((s) => (
-              <div key={s.label} className="bg-white p-6 border border-gray-100">
-                <p className="text-3xl font-bold text-[#1a1a2e]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{s.value}</p>
-                <p className="text-xs text-gray-500 uppercase tracking-wider mt-2">{s.label}</p>
+          <div className="flex items-center justify-between">
+            {courseStats.map((s, i) => (
+              <div key={s.label} className="flex items-center gap-8">
+                {i > 0 && <div className="w-px h-12 bg-[#1a1a2e]/15" />}
+                <div className="text-center">
+                  <p className="text-3xl text-[#1a1a2e]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{s.value}</p>
+                  <p className="text-[10px] text-gray-500 tracking-[0.25em] uppercase mt-1">{s.label}</p>
+                </div>
               </div>
             ))}
           </div>
         </div>
       </section>
+
+      <nav className="border-b border-gray-200 bg-white">
+        <div className="max-w-5xl mx-auto px-4 flex items-center justify-center gap-10">
+          {["Overview", "Golf Course", "Golf Memberships", "Golf Packages", "Tournaments", "Book a Tee Time"].map((tab, i) => (
+            <a key={tab} href="#" className={`py-4 text-[12px] tracking-[0.15em] uppercase transition whitespace-nowrap ${i === 0 ? "text-[#1a1a2e] border-b-2 border-[#1a1a2e]" : "text-gray-400 hover:text-[#1a1a2e]"}`}>
+              {tab}
+            </a>
+          ))}
+        </div>
+      </nav>
 
       <section className="py-16 px-4">
         <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 items-center">

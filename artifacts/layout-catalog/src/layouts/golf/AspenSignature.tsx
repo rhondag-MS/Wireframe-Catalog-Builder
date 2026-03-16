@@ -84,18 +84,31 @@ export default function AspenSignature() {
         </div>
       </section>
 
-      <section className="py-10 px-8">
-        <div className="max-w-4xl mx-auto">
-          <div className="grid grid-cols-3 md:grid-cols-6 gap-6 text-center">
-            {courseDetails.map((d) => (
-              <div key={d.label}>
-                <p className="text-2xl font-bold text-[#2C2418]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{d.value}</p>
-                <p className="text-xs text-[#8B7355] tracking-[0.2em] uppercase mt-1">{d.label}</p>
+      <section className="py-10 px-8 bg-[#F5F0E8]">
+        <div className="max-w-5xl mx-auto">
+          <div className="flex items-center justify-between">
+            {courseDetails.map((d, i) => (
+              <div key={d.label} className="flex items-center gap-8">
+                {i > 0 && <div className="w-px h-12 bg-[#2C2418]/15" />}
+                <div className="text-center">
+                  <p className="text-3xl text-[#2C2418]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{d.value}</p>
+                  <p className="text-[10px] text-[#8B7355] tracking-[0.25em] uppercase mt-1">{d.label}</p>
+                </div>
               </div>
             ))}
           </div>
         </div>
       </section>
+
+      <nav className="border-b border-gray-200 bg-white sticky top-[108px] z-40">
+        <div className="max-w-5xl mx-auto px-8 flex items-center gap-10">
+          {["Overview", "Golf Course", "Golf Memberships", "Golf Packages", "Tournaments", "Book a Tee Time"].map((tab, i) => (
+            <a key={tab} href="#" className={`py-4 text-[12px] tracking-[0.15em] uppercase transition whitespace-nowrap ${i === 0 ? "text-[#2C2418] border-b-2 border-[#2C2418]" : "text-[#8B7355] hover:text-[#2C2418]"}`}>
+              {tab}
+            </a>
+          ))}
+        </div>
+      </nav>
 
       {chapters.map((ch, i) => (
         <section key={ch.number} className="py-10 px-8">

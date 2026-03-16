@@ -82,21 +82,31 @@ export default function RosewoodSignature() {
         </div>
       </section>
 
-      <section className="px-6 py-8">
-        <div className="max-w-7xl mx-auto">
-          <div className="flex items-center justify-between mb-6">
-            <h2 className="text-2xl font-bold text-gray-900">Course Details</h2>
-          </div>
-          <div className="grid grid-cols-5 gap-4">
-            {courseStats.map((s) => (
-              <div key={s.label} className={`p-5 text-center border ${s.color}`}>
-                <p className="text-2xl font-bold text-gray-900 mb-1">{s.value}</p>
-                <p className="text-xs text-gray-500 uppercase tracking-wider">{s.label}</p>
+      <section className="px-6 py-8 bg-gray-50 border-b border-gray-100">
+        <div className="max-w-5xl mx-auto">
+          <div className="flex items-center justify-between">
+            {courseStats.map((s, i) => (
+              <div key={s.label} className="flex items-center gap-8">
+                {i > 0 && <div className="w-px h-12 bg-gray-200" />}
+                <div className="text-center">
+                  <p className="text-3xl font-bold text-gray-900" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{s.value}</p>
+                  <p className="text-[10px] text-gray-500 tracking-[0.25em] uppercase mt-1">{s.label}</p>
+                </div>
               </div>
             ))}
           </div>
         </div>
       </section>
+
+      <nav className="border-b border-gray-200 bg-white">
+        <div className="max-w-5xl mx-auto px-6 flex items-center gap-10">
+          {["Overview", "Golf Course", "Golf Memberships", "Golf Packages", "Tournaments", "Book a Tee Time"].map((tab, i) => (
+            <a key={tab} href="#" className={`py-4 text-[12px] tracking-[0.15em] uppercase transition whitespace-nowrap ${i === 0 ? "text-[#1B2A4A] border-b-2 border-[#8B6914]" : "text-gray-400 hover:text-[#1B2A4A]"}`}>
+              {tab}
+            </a>
+          ))}
+        </div>
+      </nav>
 
       <section className="px-6 py-12">
         <div className="max-w-7xl mx-auto">

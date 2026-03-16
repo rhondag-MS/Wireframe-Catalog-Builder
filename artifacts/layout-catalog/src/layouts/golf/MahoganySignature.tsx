@@ -77,16 +77,29 @@ export default function MahoganySignature() {
             of sculpted terrain. From elevated tees overlooking valleys to greens guarded by
             crystalline water features, every hole is a masterpiece of strategic design.
           </p>
-          <div className="grid grid-cols-5 gap-6">
-            {courseDetails.map((d) => (
-              <div key={d.label} className="border border-[#C4A86C]/30 p-4">
-                <p className="text-2xl font-bold text-[#2D3B2D]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{d.value}</p>
-                <p className="text-xs text-[#5A6B5A] tracking-wider uppercase mt-1">{d.label}</p>
+          <div className="flex items-center justify-between max-w-4xl mx-auto">
+            {courseDetails.map((d, i) => (
+              <div key={d.label} className="flex items-center gap-8">
+                {i > 0 && <div className="w-px h-12 bg-[#C4A86C]/30" />}
+                <div className="text-center">
+                  <p className="text-3xl text-[#2D3B2D]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{d.value}</p>
+                  <p className="text-[10px] text-[#5A6B5A] tracking-[0.25em] uppercase mt-1">{d.label}</p>
+                </div>
               </div>
             ))}
           </div>
         </div>
       </section>
+
+      <nav className="border-b border-[#C4A86C]/20 bg-[#FAF5ED]">
+        <div className="max-w-5xl mx-auto px-8 flex items-center justify-center gap-10">
+          {["Overview", "Golf Course", "Golf Memberships", "Golf Packages", "Tournaments", "Book a Tee Time"].map((tab, i) => (
+            <a key={tab} href="#" className={`py-4 text-[12px] tracking-[0.15em] uppercase transition whitespace-nowrap ${i === 0 ? "text-[#2D3B2D] border-b-2 border-[#C4A86C]" : "text-[#5A6B5A] hover:text-[#2D3B2D]"}`}>
+              {tab}
+            </a>
+          ))}
+        </div>
+      </nav>
 
       <section className="px-4 pb-8 bg-[#2D3B2D] py-12">
         <div className="max-w-7xl mx-auto">
