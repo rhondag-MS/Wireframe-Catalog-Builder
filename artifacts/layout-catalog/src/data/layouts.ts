@@ -69,6 +69,42 @@ export const layoutPages: LayoutPage[] = [
         tags: ["Wireframe", "Reference", "Original"],
         isIframe: true,
       },
+      {
+        id: "aspen",
+        name: "Aspen Signature",
+        description: "Boutique & storytelling style with warm editorial feel, numbered chapters, soft neutral tones, and intimate narrative content.",
+        tags: ["Boutique", "Storytelling", "Editorial", "Warm", "Intimate"],
+      },
+      {
+        id: "maple",
+        name: "Maple Signature",
+        description: "Classic & formal layout with dark & warm accent palette, uppercase tracking, ruled dividers, and refined structured navigation.",
+        tags: ["Classic", "Formal", "Luxury", "Structured"],
+      },
+      {
+        id: "mahogany",
+        name: "Mahogany Signature",
+        description: "Immersive & visual-driven design with dark theme, full-bleed images, gold accents, and bold visual impact.",
+        tags: ["Immersive", "Visual", "Dark", "Full-Bleed", "Bold"],
+      },
+      {
+        id: "redwood",
+        name: "Redwood Signature",
+        description: "Modern & minimalist layout with extreme whitespace, full-height hero, light typography, and clean UI.",
+        tags: ["Modern", "Minimalist", "Whitespace", "Clean", "Resort"],
+      },
+      {
+        id: "rosewood",
+        name: "Rosewood Signature",
+        description: "Magazine / grid style with color-coded contact cards, filter tabs, department directory, and dense multi-section content.",
+        tags: ["Magazine", "Grid", "Cards", "Dense", "Modern"],
+      },
+      {
+        id: "walnut",
+        name: "Walnut Signature",
+        description: "Modern & minimalist urban style with horizontal separators, dramatic hero, clean contrasting header, and sophisticated grid content.",
+        tags: ["Modern", "Minimalist", "Urban", "Sophisticated", "City"],
+      },
     ],
   },
   {

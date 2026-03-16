@@ -108,8 +108,8 @@ Website Layout Catalog — a React + Vite frontend-only app for browsing and com
   - `WalnutSignature.tsx` — Top bar with phone left + "MADEUP hotel" centered + "CHECK AVAILABILITY"; nav: ROOMS & SUITES + 6 more links; city skyline hero; centered serif body
 - All themes use "MADEUP hotel/HOTEL" branding (not "Maple")
 - Legacy About & Amenities layouts in `src/layouts/v1-original/` and `src/layouts/v2-modern/` (no longer used in catalog)
-- Subpages (Contact & Location, Our Story, FAQs, Pet Friendly, Accessibility, Email Offers, Business Travel, Spa, Golf) only have the "Original Wireframe" version that embeds the source wireframe site
-- Legacy V1/V2 layout components still exist in `src/layouts/` subfolders but are no longer registered in the catalog
+- Contact & Location has 6 signature theme versions in `src/layouts/contact-location/` (AspenSignature, MapleSignature, MahoganySignature, RedwoodSignature, RosewoodSignature, WalnutSignature) plus the Original Wireframe — each matches its theme's header, footer, colors, and typography; content includes contact info, department directory, map placeholder, contact form, and directions/hours
+- Other subpages (Our Story, FAQs, Pet Friendly, Accessibility, Email Offers, Business Travel, Spa, Golf) only have the "Original Wireframe" version that embeds the source wireframe site
 - Uses lucide-react for icons, Tailwind CSS for styling
 - Preview toolbar allows switching between versions and linking back to original wireframe
 - No backend dependencies
