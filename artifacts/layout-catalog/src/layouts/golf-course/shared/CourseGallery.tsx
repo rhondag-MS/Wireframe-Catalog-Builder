@@ -1,6 +1,20 @@
 import { useState, useRef, useEffect, useCallback } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
+const golfBallStyle: React.CSSProperties = {
+  background: `radial-gradient(circle at 35% 30%, #FFFFFF 0%, #F5F5F5 30%, #E0E0E0 65%, #C8C8C8 85%, #B0B0B0 100%)`,
+  boxShadow: "0 4px 14px rgba(0,0,0,0.35), inset 0 -3px 6px rgba(0,0,0,0.12), inset 0 3px 6px rgba(255,255,255,0.9)",
+};
+
+const dimpleOverlayStyle: React.CSSProperties = {
+  backgroundImage: [
+    "radial-gradient(circle, rgba(0,0,0,0.12) 30%, transparent 32%)",
+    "radial-gradient(circle, rgba(255,255,255,0.25) 20%, transparent 22%)",
+  ].join(", "),
+  backgroundSize: "8px 8px",
+  backgroundPosition: "0 0, 1px 1px",
+};
+
 const courseImages = [
   {
     src: "https://images.unsplash.com/photo-1587174486073-ae5e5cff23aa?w=1200&h=600&fit=crop&q=80",
@@ -109,27 +123,23 @@ export default function CourseGallery({
 
         <button
           onClick={() => { prev(); resetAutoplay(); }}
-          className="absolute left-3 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full flex items-center justify-center transition-all hover:scale-110 focus:outline-none"
-          style={{
-            background: `radial-gradient(circle at 35% 35%, #FFFFFF 0%, #F0F0F0 40%, #D8D8D8 80%, #C0C0C0 100%)`,
-            boxShadow: "0 4px 12px rgba(0,0,0,0.3), inset 0 -2px 4px rgba(0,0,0,0.1), inset 0 2px 4px rgba(255,255,255,0.8)",
-            backgroundImage: `radial-gradient(circle at 35% 35%, #FFFFFF 0%, #F0F0F0 40%, #D8D8D8 80%, #C0C0C0 100%), radial-gradient(circle at 30% 25%, transparent 1px, rgba(0,0,0,0.03) 1px, transparent 3px), radial-gradient(circle at 60% 40%, transparent 1px, rgba(0,0,0,0.03) 1px, transparent 3px), radial-gradient(circle at 45% 65%, transparent 1px, rgba(0,0,0,0.03) 1px, transparent 3px), radial-gradient(circle at 70% 20%, transparent 1px, rgba(0,0,0,0.03) 1px, transparent 3px), radial-gradient(circle at 25% 55%, transparent 1px, rgba(0,0,0,0.03) 1px, transparent 3px), radial-gradient(circle at 55% 80%, transparent 1px, rgba(0,0,0,0.03) 1px, transparent 3px)`,
-          }}
+          className="absolute left-3 top-1/2 -translate-y-1/2 w-14 h-14 rounded-full flex items-center justify-center transition-all hover:scale-110 focus:outline-none overflow-hidden"
+          style={golfBallStyle}
           aria-label="Previous image"
         >
-          <ChevronLeft className="w-5 h-5" style={{ color: "#555", filter: "drop-shadow(0 1px 1px rgba(255,255,255,0.5))" }} />
+          <div className="absolute inset-0 rounded-full" style={dimpleOverlayStyle} />
+          <div className="absolute inset-0 rounded-full" style={{ background: "radial-gradient(circle at 35% 30%, rgba(255,255,255,0.35) 0%, transparent 50%)" }} />
+          <ChevronLeft className="w-5 h-5 relative z-10" style={{ color: "#444", filter: "drop-shadow(0 1px 0 rgba(255,255,255,0.6))" }} />
         </button>
         <button
           onClick={() => { next(); resetAutoplay(); }}
-          className="absolute right-3 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full flex items-center justify-center transition-all hover:scale-110 focus:outline-none"
-          style={{
-            background: `radial-gradient(circle at 35% 35%, #FFFFFF 0%, #F0F0F0 40%, #D8D8D8 80%, #C0C0C0 100%)`,
-            boxShadow: "0 4px 12px rgba(0,0,0,0.3), inset 0 -2px 4px rgba(0,0,0,0.1), inset 0 2px 4px rgba(255,255,255,0.8)",
-            backgroundImage: `radial-gradient(circle at 35% 35%, #FFFFFF 0%, #F0F0F0 40%, #D8D8D8 80%, #C0C0C0 100%), radial-gradient(circle at 30% 25%, transparent 1px, rgba(0,0,0,0.03) 1px, transparent 3px), radial-gradient(circle at 60% 40%, transparent 1px, rgba(0,0,0,0.03) 1px, transparent 3px), radial-gradient(circle at 45% 65%, transparent 1px, rgba(0,0,0,0.03) 1px, transparent 3px), radial-gradient(circle at 70% 20%, transparent 1px, rgba(0,0,0,0.03) 1px, transparent 3px), radial-gradient(circle at 25% 55%, transparent 1px, rgba(0,0,0,0.03) 1px, transparent 3px), radial-gradient(circle at 55% 80%, transparent 1px, rgba(0,0,0,0.03) 1px, transparent 3px)`,
-          }}
+          className="absolute right-3 top-1/2 -translate-y-1/2 w-14 h-14 rounded-full flex items-center justify-center transition-all hover:scale-110 focus:outline-none overflow-hidden"
+          style={golfBallStyle}
           aria-label="Next image"
         >
-          <ChevronRight className="w-5 h-5" style={{ color: "#555", filter: "drop-shadow(0 1px 1px rgba(255,255,255,0.5))" }} />
+          <div className="absolute inset-0 rounded-full" style={dimpleOverlayStyle} />
+          <div className="absolute inset-0 rounded-full" style={{ background: "radial-gradient(circle at 35% 30%, rgba(255,255,255,0.35) 0%, transparent 50%)" }} />
+          <ChevronRight className="w-5 h-5 relative z-10" style={{ color: "#444", filter: "drop-shadow(0 1px 0 rgba(255,255,255,0.6))" }} />
         </button>
       </div>
 
