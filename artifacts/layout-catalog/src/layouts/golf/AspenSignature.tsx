@@ -1,5 +1,6 @@
 import { Phone, ArrowRight, Quote } from "lucide-react";
 import GolfTabs from "../golf-shared/GolfTabs";
+import GolfBallDivider from "../golf-shared/GolfBallDivider";
 
 const chapters = [
   {
@@ -68,11 +69,8 @@ export default function AspenSignature() {
           <h1 className="text-5xl md:text-7xl text-[#1B3022] mb-6 leading-[1.1]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
             A Course<br />Worth the Journey
           </h1>
-          <div className="flex items-center gap-4 justify-center mb-5">
-            <div className="w-12 h-px" style={{ backgroundColor: "#9BA19C" }} />
-            <span className="text-xs tracking-[0.3em] text-[#9BA19C] uppercase">18 Holes · Par 72</span>
-            <div className="w-12 h-px" style={{ backgroundColor: "#9BA19C" }} />
-          </div>
+          <GolfBallDivider />
+          <p className="text-xs tracking-[0.3em] text-[#9BA19C] uppercase mb-5 mt-3">18 Holes · Par 72</p>
           <p className="text-[#9BA19C] text-lg max-w-xl mx-auto leading-relaxed italic" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
             "Golf is the closest game to the game we call life."
           </p>

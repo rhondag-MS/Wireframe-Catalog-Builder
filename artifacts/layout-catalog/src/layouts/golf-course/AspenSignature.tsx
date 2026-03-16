@@ -1,6 +1,7 @@
 import { useState, Fragment } from "react";
 import { Phone, Flag, Target, Ruler, Star } from "lucide-react";
 import GolfTabs from "../golf-shared/GolfTabs";
+import GolfBallDivider from "../golf-shared/GolfBallDivider";
 import CourseMap from "./shared/CourseMap";
 import CourseGallery from "./shared/CourseGallery";
 import HoleModal from "./shared/HoleModal";
@@ -60,11 +61,8 @@ export default function AspenGolfCourse() {
         <div className="absolute top-12 right-12 w-32 h-32 rounded-full opacity-[0.04]" style={{ background: "radial-gradient(circle, #9BA19C 0%, transparent 70%)" }} />
 
         <div className="max-w-3xl mx-auto text-center relative">
-          <div className="flex items-center justify-center gap-4 mb-6">
-            <div className="h-px flex-1 max-w-[80px]" style={{ background: "linear-gradient(90deg, transparent, #4F7942)" }} />
-            <p className="text-[#4F7942] text-sm tracking-[0.3em] uppercase">Course Tour</p>
-            <div className="h-px flex-1 max-w-[80px]" style={{ background: "linear-gradient(270deg, transparent, #4F7942)" }} />
-          </div>
+          <GolfBallDivider />
+          <p className="text-[#4F7942] text-sm tracking-[0.3em] uppercase mb-6 mt-3">Course Tour</p>
           <h1 className="text-4xl md:text-5xl text-[#1B3022] mb-6 italic" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
             Course Tour
           </h1>
@@ -83,11 +81,8 @@ export default function AspenGolfCourse() {
         <div className="absolute top-0 left-0 right-0 h-px" style={{ background: "linear-gradient(90deg, transparent, #4F794230, #9BA19C20, #4F794230, transparent)" }} />
         <div className="absolute bottom-0 left-0 right-0 h-px" style={{ background: "linear-gradient(90deg, transparent, #4F794230, #9BA19C20, #4F794230, transparent)" }} />
         <div className="max-w-6xl mx-auto relative">
-          <div className="flex items-center justify-center gap-3 mb-5">
-            <div className="h-px flex-1 max-w-[60px]" style={{ background: "linear-gradient(90deg, transparent, #E5F1EE40)" }} />
-            <p className="text-[11px] uppercase tracking-[0.35em]" style={{ color: "#E5F1EE" }}>Course at a Glance</p>
-            <div className="h-px flex-1 max-w-[60px]" style={{ background: "linear-gradient(270deg, transparent, #E5F1EE40)" }} />
-          </div>
+          <GolfBallDivider />
+          <p className="text-[11px] uppercase tracking-[0.35em] mb-5 mt-2" style={{ color: "#E5F1EE" }}>Course at a Glance</p>
           <div className="grid grid-cols-[1fr_auto_1fr_auto_1fr_auto_1fr] items-center max-w-4xl mx-auto">
             {courseStats.map((stat, i) => (
               <Fragment key={stat.label}>
@@ -147,11 +142,8 @@ export default function AspenGolfCourse() {
         <div className="absolute top-0 left-0 right-0 h-px" style={{ background: "linear-gradient(90deg, transparent, #4F794220, transparent)" }} />
 
         <div className="max-w-4xl mx-auto relative">
-          <div className="flex items-center justify-center gap-4 mb-3">
-            <div className="h-px flex-1 max-w-[60px]" style={{ background: "linear-gradient(90deg, transparent, #4F7942)" }} />
-            <p className="text-[10px] tracking-[0.3em] uppercase" style={{ color: "#4F7942" }}>Scenic Views</p>
-            <div className="h-px flex-1 max-w-[60px]" style={{ background: "linear-gradient(270deg, transparent, #4F7942)" }} />
-          </div>
+          <GolfBallDivider />
+          <p className="text-[10px] tracking-[0.3em] uppercase mb-3 mt-2" style={{ color: "#4F7942" }}>Scenic Views</p>
           <h2 className="text-2xl italic text-[#1B3022] text-center mb-8" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
             Course Gallery
           </h2>
@@ -171,11 +163,8 @@ export default function AspenGolfCourse() {
       <section className="relative py-14 px-8 overflow-hidden" style={{ backgroundColor: "#E5F1EE", backgroundImage: dotPattern }}>
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-10">
-            <div className="flex items-center justify-center gap-4 mb-3">
-              <div className="h-px flex-1 max-w-[60px]" style={{ background: "linear-gradient(90deg, transparent, #4F7942)" }} />
-              <p className="text-[10px] tracking-[0.3em] uppercase" style={{ color: "#4F7942" }}>What to Expect</p>
-              <div className="h-px flex-1 max-w-[60px]" style={{ background: "linear-gradient(270deg, transparent, #4F7942)" }} />
-            </div>
+            <GolfBallDivider />
+            <p className="text-[10px] tracking-[0.3em] uppercase mb-3 mt-2" style={{ color: "#4F7942" }}>What to Expect</p>
             <h2 className="text-2xl italic text-[#1B3022]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
               Course Highlights
             </h2>
