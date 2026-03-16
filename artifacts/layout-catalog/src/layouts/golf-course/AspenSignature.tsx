@@ -8,11 +8,11 @@ import type { HoleData } from "./shared/holeData";
 
 const topographyPattern = `url("data:image/svg+xml,%3Csvg width='200' height='200' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 80c30-10 60 5 100-5s70-20 100-10' fill='none' stroke='%232C241808' stroke-width='1'/%3E%3Cpath d='M0 110c40 10 60-10 100 0s60 15 100 5' fill='none' stroke='%232C241806' stroke-width='1'/%3E%3Cpath d='M0 140c20-5 80 15 100 5s80-20 100-5' fill='none' stroke='%232C241805' stroke-width='1'/%3E%3Cpath d='M0 50c50 10 50-15 100-5s50 20 100 10' fill='none' stroke='%232C241804' stroke-width='1'/%3E%3Cpath d='M0 170c30 5 70-10 100-5s70 15 100 10' fill='none' stroke='%232C241804' stroke-width='1'/%3E%3C/svg%3E")`;
 
-const grassPattern = `url("data:image/svg+xml,%3Csvg width='60' height='60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 55c0-8 2-15 0-20s-3-8 0-12 2-10 0-18' fill='none' stroke='%234A6B3A10' stroke-width='1' stroke-linecap='round'/%3E%3Cpath d='M15 58c0-6 1-12 0-18s-2-8 0-10 1-8 0-14' fill='none' stroke='%234A6B3A08' stroke-width='1' stroke-linecap='round'/%3E%3Cpath d='M45 56c0-7 2-13 0-17s-2-6 0-11 2-9 0-15' fill='none' stroke='%234A6B3A08' stroke-width='1' stroke-linecap='round'/%3E%3C/svg%3E")`;
+const grassPattern = `url("data:image/svg+xml,%3Csvg width='60' height='60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 55c0-8 2-15 0-20s-3-8 0-12 2-10 0-18' fill='none' stroke='%235A6B5A10' stroke-width='1' stroke-linecap='round'/%3E%3Cpath d='M15 58c0-6 1-12 0-18s-2-8 0-10 1-8 0-14' fill='none' stroke='%235A6B5A08' stroke-width='1' stroke-linecap='round'/%3E%3Cpath d='M45 56c0-7 2-13 0-17s-2-6 0-11 2-9 0-15' fill='none' stroke='%235A6B5A08' stroke-width='1' stroke-linecap='round'/%3E%3C/svg%3E")`;
 
 const diagonalLines = `url("data:image/svg+xml,%3Csvg width='40' height='40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 40L40 0' fill='none' stroke='%238B735508' stroke-width='1'/%3E%3C/svg%3E")`;
 
-const dotPattern = `url("data:image/svg+xml,%3Csvg width='20' height='20' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='10' cy='10' r='1' fill='%232C241808'/%3E%3C/svg%3E")`;
+const dotPattern = `url("data:image/svg+xml,%3Csvg width='20' height='20' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='10' cy='10' r='1' fill='%235A6B5A08'/%3E%3C/svg%3E")`;
 
 const courseStats = [
   { label: "Holes", value: "18", icon: Flag },
@@ -54,9 +54,9 @@ export default function AspenGolfCourse() {
         </div>
       </nav>
 
-      <section className="relative py-16 px-8 overflow-hidden" style={{ background: `linear-gradient(180deg, #FAF7F2 0%, #F3EDE3 50%, #EDE5D8 100%)`, backgroundImage: topographyPattern }}>
-        <div className="absolute top-0 left-0 w-full h-1" style={{ background: "linear-gradient(90deg, transparent, #8B735530, #2C241815, #8B735530, transparent)" }} />
-        <div className="absolute top-8 left-8 w-24 h-24 rounded-full opacity-[0.04]" style={{ background: "radial-gradient(circle, #2C2418 0%, transparent 70%)" }} />
+      <section className="relative py-16 px-8 overflow-hidden" style={{ background: `linear-gradient(180deg, #FAF7F2 0%, #F5F0E8 50%, #FAF7F2 100%)`, backgroundImage: topographyPattern }}>
+        <div className="absolute top-0 left-0 w-full h-1" style={{ background: "linear-gradient(90deg, transparent, #C5D5C530, #5A6B5A15, #C5D5C530, transparent)" }} />
+        <div className="absolute top-8 left-8 w-24 h-24 rounded-full opacity-[0.04]" style={{ background: "radial-gradient(circle, #5A6B5A 0%, transparent 70%)" }} />
         <div className="absolute top-12 right-12 w-32 h-32 rounded-full opacity-[0.03]" style={{ background: "radial-gradient(circle, #8B7355 0%, transparent 70%)" }} />
 
         <div className="max-w-3xl mx-auto text-center relative">
@@ -83,10 +83,10 @@ export default function AspenGolfCourse() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
             {courseStats.map((stat) => (
               <div key={stat.label} className="text-center py-4 relative">
-                <div className="w-10 h-10 mx-auto mb-3 rounded-full flex items-center justify-center" style={{ backgroundColor: "#8B735520", border: "1px solid #8B735530" }}>
-                  <stat.icon className="w-5 h-5" style={{ color: "#D4C8B8" }} />
+                <div className="w-10 h-10 mx-auto mb-3 rounded-full flex items-center justify-center" style={{ backgroundColor: "#5A6B5A30", border: "1px solid #5A6B5A40" }}>
+                  <stat.icon className="w-5 h-5" style={{ color: "#C5D5C5" }} />
                 </div>
-                <p className="text-2xl font-bold mb-1" style={{ color: "#F0E8DA", fontFamily: "'Playfair Display', Georgia, serif" }}>{stat.value}</p>
+                <p className="text-2xl font-bold mb-1" style={{ color: "#E8F0ED", fontFamily: "'Playfair Display', Georgia, serif" }}>{stat.value}</p>
                 <p className="text-[10px] uppercase tracking-[0.2em]" style={{ color: "#8B7355" }}>{stat.label}</p>
               </div>
             ))}
@@ -94,39 +94,40 @@ export default function AspenGolfCourse() {
         </div>
       </section>
 
-      <section className="relative px-8 py-14 overflow-hidden" style={{ background: "linear-gradient(180deg, #F3EDE3 0%, #FAF7F2 30%, #F5F0E8 70%, #EDE5D8 100%)", backgroundImage: grassPattern }}>
-        <div className="absolute inset-0 pointer-events-none" style={{ backgroundImage: dotPattern, opacity: 0.5 }} />
+      <div className="h-8" style={{ background: "linear-gradient(180deg, #FAF7F2, #E8F0ED)" }} />
 
-        <div className="absolute left-0 top-0 bottom-0 w-16 pointer-events-none" style={{ background: "linear-gradient(90deg, #4A6B3A08, transparent)" }} />
-        <div className="absolute right-0 top-0 bottom-0 w-16 pointer-events-none" style={{ background: "linear-gradient(270deg, #4A6B3A08, transparent)" }} />
+      <section className="relative px-8 py-14 overflow-hidden" style={{ backgroundColor: "#E8F0ED", backgroundImage: grassPattern }}>
+        <div className="absolute inset-0 pointer-events-none" style={{ backgroundImage: dotPattern, opacity: 0.5 }} />
 
         <div className="max-w-4xl mx-auto relative">
           <div className="text-center mb-8">
-            <div className="inline-flex items-center gap-3 px-6 py-2 rounded-full mb-4" style={{ backgroundColor: "#2C241808", border: "1px solid #2C241810" }}>
-              <div className="w-1.5 h-1.5 rounded-full" style={{ backgroundColor: "#4A6B3A" }} />
+            <div className="inline-flex items-center gap-3 px-6 py-2 rounded-full mb-4" style={{ backgroundColor: "#5A6B5A10", border: "1px solid #5A6B5A15" }}>
+              <div className="w-1.5 h-1.5 rounded-full" style={{ backgroundColor: "#5A6B5A" }} />
               <span className="text-[10px] uppercase tracking-[0.2em]" style={{ color: "#2C2418" }}>Interactive Course Map</span>
-              <div className="w-1.5 h-1.5 rounded-full" style={{ backgroundColor: "#4A6B3A" }} />
+              <div className="w-1.5 h-1.5 rounded-full" style={{ backgroundColor: "#5A6B5A" }} />
             </div>
           </div>
-          <div className="relative p-4 rounded-sm" style={{ backgroundColor: "#FFFFFF", boxShadow: "0 8px 40px rgba(44,36,24,0.08), 0 2px 8px rgba(44,36,24,0.04)", border: "1px solid #2C241808" }}>
-            <div className="absolute -top-px left-8 right-8 h-px" style={{ background: "linear-gradient(90deg, transparent, #8B735540, transparent)" }} />
+          <div className="relative p-4 rounded-sm" style={{ backgroundColor: "#FFFFFF", boxShadow: "0 8px 40px rgba(44,36,24,0.08), 0 2px 8px rgba(44,36,24,0.04)", border: "1px solid #C5D5C540" }}>
+            <div className="absolute -top-px left-8 right-8 h-px" style={{ background: "linear-gradient(90deg, transparent, #5A6B5A30, transparent)" }} />
             <CourseMap
               onHoleClick={setSelectedHole}
               markerColor="#2C2418"
               nameColor="#2C2418"
-              subtitleColor="#8B7355"
+              subtitleColor="#5A6B5A"
             />
           </div>
           <div className="flex items-center justify-center mt-6 gap-2">
-            <div className="w-3 h-3 rounded-full" style={{ backgroundColor: "#4A6B3A30", border: "2px solid #4A6B3A" }} />
-            <span className="text-[10px] uppercase tracking-[0.15em]" style={{ color: "#8B7355" }}>Click any hole marker for details</span>
+            <div className="w-3 h-3 rounded-full" style={{ backgroundColor: "#5A6B5A30", border: "2px solid #5A6B5A" }} />
+            <span className="text-[10px] uppercase tracking-[0.15em]" style={{ color: "#5A6B5A" }}>Click any hole marker for details</span>
           </div>
         </div>
       </section>
 
-      <section className="relative py-14 px-8 overflow-hidden" style={{ background: "linear-gradient(180deg, #EDE5D8 0%, #E8DFD2 50%, #E0D6C8 100%)" }}>
+      <div className="h-8" style={{ background: "linear-gradient(180deg, #E8F0ED, #FAF7F2)" }} />
+
+      <section className="relative py-14 px-8 overflow-hidden" style={{ background: "#FAF7F2" }}>
         <div className="absolute inset-0 pointer-events-none" style={{ backgroundImage: topographyPattern, opacity: 0.7 }} />
-        <div className="absolute top-0 left-0 right-0 h-px" style={{ background: "linear-gradient(90deg, transparent, #8B735530, transparent)" }} />
+        <div className="absolute top-0 left-0 right-0 h-px" style={{ background: "linear-gradient(90deg, transparent, #C5D5C530, transparent)" }} />
 
         <div className="max-w-4xl mx-auto relative">
           <div className="flex items-center justify-center gap-4 mb-3">
@@ -139,22 +140,24 @@ export default function AspenGolfCourse() {
           </h2>
           <div className="relative p-3 rounded-sm" style={{ backgroundColor: "#2C2418", boxShadow: "0 12px 48px rgba(44,36,24,0.15)" }}>
             <CourseGallery
-              accentColor="#F0E8DA"
-              captionColor="#D4C8B8"
-              dotActiveColor="#F0E8DA"
-              dotInactiveColor="#8B7355"
+              accentColor="#E8F0ED"
+              captionColor="#C5D5C5"
+              dotActiveColor="#E8F0ED"
+              dotInactiveColor="#5A6B5A"
             />
           </div>
         </div>
       </section>
 
-      <section className="relative py-14 px-8 overflow-hidden" style={{ background: "linear-gradient(180deg, #FAF7F2 0%, #F5F0E8 100%)", backgroundImage: dotPattern }}>
+      <div className="h-8" style={{ background: "linear-gradient(180deg, #FAF7F2, #E8F0ED)" }} />
+
+      <section className="relative py-14 px-8 overflow-hidden" style={{ backgroundColor: "#E8F0ED", backgroundImage: dotPattern }}>
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-10">
             <div className="flex items-center justify-center gap-4 mb-3">
-              <div className="h-px flex-1 max-w-[60px]" style={{ background: "linear-gradient(90deg, transparent, #8B7355)" }} />
-              <p className="text-[#8B7355] text-[10px] tracking-[0.3em] uppercase">What to Expect</p>
-              <div className="h-px flex-1 max-w-[60px]" style={{ background: "linear-gradient(270deg, transparent, #8B7355)" }} />
+              <div className="h-px flex-1 max-w-[60px]" style={{ background: "linear-gradient(90deg, transparent, #5A6B5A)" }} />
+              <p className="text-[10px] tracking-[0.3em] uppercase" style={{ color: "#5A6B5A" }}>What to Expect</p>
+              <div className="h-px flex-1 max-w-[60px]" style={{ background: "linear-gradient(270deg, transparent, #5A6B5A)" }} />
             </div>
             <h2 className="text-2xl italic text-[#2C2418]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
               Course Highlights
@@ -166,15 +169,15 @@ export default function AspenGolfCourse() {
               { title: "Practice Facilities", desc: "Warm up at our driving range, putting green, and short game area — all maintained to championship standards.", img: "https://images.unsplash.com/photo-1587174486073-ae5e5cff23aa?w=500&h=300&fit=crop" },
               { title: "The 19th Hole", desc: "After your round, relax at our clubhouse bar featuring craft cocktails, local wines, and stunning fairway views.", img: "https://images.unsplash.com/photo-1560089000-7433a4ebbd64?w=500&h=300&fit=crop" },
             ].map((item) => (
-              <div key={item.title} className="group overflow-hidden rounded-sm" style={{ backgroundColor: "#FFFFFF", boxShadow: "0 4px 20px rgba(44,36,24,0.06)", border: "1px solid #2C241808" }}>
+              <div key={item.title} className="group overflow-hidden rounded-sm" style={{ backgroundColor: "#FFFFFF", boxShadow: "0 4px 20px rgba(44,36,24,0.06)", border: "1px solid #C5D5C540" }}>
                 <div className="h-44 overflow-hidden relative">
                   <img src={item.img} alt={item.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
                   <div className="absolute inset-0" style={{ background: "linear-gradient(to top, #2C241830, transparent)" }} />
                 </div>
                 <div className="p-5 relative">
-                  <div className="absolute top-0 left-5 right-5 h-px" style={{ background: "linear-gradient(90deg, transparent, #8B735520, transparent)" }} />
+                  <div className="absolute top-0 left-5 right-5 h-px" style={{ background: "linear-gradient(90deg, transparent, #C5D5C540, transparent)" }} />
                   <h3 className="text-base font-semibold mb-2 italic" style={{ color: "#2C2418", fontFamily: "'Playfair Display', Georgia, serif" }}>{item.title}</h3>
-                  <p className="text-sm leading-relaxed" style={{ color: "#8B7355" }}>{item.desc}</p>
+                  <p className="text-sm leading-relaxed" style={{ color: "#5A6B5A" }}>{item.desc}</p>
                 </div>
               </div>
             ))}
@@ -182,20 +185,22 @@ export default function AspenGolfCourse() {
         </div>
       </section>
 
+      <div className="h-8" style={{ background: "linear-gradient(180deg, #E8F0ED, #FAF7F2)" }} />
+
       <section className="relative py-10 px-8" style={{ backgroundColor: "#2C2418", backgroundImage: diagonalLines }}>
         <div className="max-w-3xl mx-auto text-center">
-          <p className="text-[10px] uppercase tracking-[0.3em] mb-3" style={{ color: "#8B7355" }}>Ready to Play?</p>
-          <h2 className="text-2xl italic mb-4" style={{ color: "#F0E8DA", fontFamily: "'Playfair Display', Georgia, serif" }}>
+          <p className="text-[10px] uppercase tracking-[0.3em] mb-3" style={{ color: "#C5D5C5" }}>Ready to Play?</p>
+          <h2 className="text-2xl italic mb-4" style={{ color: "#E8F0ED", fontFamily: "'Playfair Display', Georgia, serif" }}>
             Book Your Tee Time Today
           </h2>
-          <p className="text-sm mb-6 max-w-lg mx-auto" style={{ color: "#D4C8B8" }}>
+          <p className="text-sm mb-6 max-w-lg mx-auto" style={{ color: "#C5D5C5" }}>
             Experience our championship course firsthand. Tee times available daily from dawn to dusk.
           </p>
           <div className="flex items-center justify-center gap-4">
-            <a href="#" className="inline-block border px-8 py-3 text-[12px] tracking-[0.2em] uppercase transition hover:bg-[#F0E8DA] hover:text-[#2C2418]" style={{ borderColor: "#F0E8DA", color: "#F0E8DA" }}>
+            <a href="#" className="inline-block px-8 py-3 text-[12px] tracking-[0.2em] uppercase transition hover:opacity-90" style={{ backgroundColor: "#E8A0A0", color: "#2C2418" }}>
               Book Now
             </a>
-            <a href="#" className="inline-block px-8 py-3 text-[12px] tracking-[0.2em] uppercase transition hover:opacity-80" style={{ backgroundColor: "#8B735530", color: "#D4C8B8" }}>
+            <a href="#" className="inline-block border px-8 py-3 text-[12px] tracking-[0.2em] uppercase transition hover:bg-[#E8F0ED] hover:text-[#2C2418]" style={{ borderColor: "#E8F0ED", color: "#E8F0ED" }}>
               View Rates
             </a>
           </div>
@@ -231,7 +236,7 @@ export default function AspenGolfCourse() {
                 <input type="text" placeholder="NAME" className="flex-1 border text-sm py-2.5 px-3 outline-none" style={{ backgroundColor: "#FFFFFF30", borderColor: "#4A372830", color: "#2C2418" }} />
                 <input type="email" placeholder="EMAIL ADDRESS" className="flex-1 border text-sm py-2.5 px-3 outline-none" style={{ backgroundColor: "#FFFFFF30", borderColor: "#4A372830", color: "#2C2418" }} />
               </div>
-              <button className="px-6 py-2 text-[12px] font-semibold tracking-wider transition" style={{ backgroundColor: "#2C2418", color: "#F0E8DA" }}>Submit</button>
+              <button className="px-6 py-2 text-[12px] font-semibold tracking-wider transition" style={{ backgroundColor: "#2C2418", color: "#E8F0ED" }}>Submit</button>
             </div>
           </div>
         </div>
@@ -249,8 +254,8 @@ export default function AspenGolfCourse() {
           hole={selectedHole}
           onClose={() => setSelectedHole(null)}
           headingColor="#2C2418"
-          accentColor="#2C2418"
-          linkColor="#8B7355"
+          accentColor="#5A6B5A"
+          linkColor="#5A6B5A"
         />
       )}
     </div>
