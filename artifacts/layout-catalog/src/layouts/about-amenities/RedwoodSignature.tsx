@@ -66,52 +66,50 @@ export default function RedwoodSignature() {
             Marketing<br />Message<br />Goes Here
           </h1>
         </div>
-        <div className="absolute bottom-0 left-0 right-0 bg-white/95 backdrop-blur-sm">
-          <div className="max-w-6xl mx-auto px-8 py-4 flex items-center justify-between">
-            <div className="flex items-center gap-8 text-[11px] text-gray-600 tracking-wider">
-              <div><span className="text-gray-400 block text-[10px]">ARRIVAL</span><span className="text-gray-800 font-medium">Sep 10, 2025</span></div>
-              <div><span className="text-gray-400 block text-[10px]">DEPARTURE</span><span className="text-gray-800 font-medium">Sep 11, 2025</span></div>
-              <div><span className="text-gray-400 block text-[10px]">GUESTS</span><span className="text-gray-800 font-medium">02</span></div>
-              <div><span className="text-gray-400 block text-[10px]">ROOMS</span><span className="text-gray-800 font-medium">01</span></div>
-              <div><span className="text-gray-400 block text-[10px]">PROMO CODE</span><span className="text-gray-400 font-medium">Enter Promo Code</span></div>
-            </div>
-            <button className="bg-[#C4963C] text-white px-6 py-2.5 text-[11px] font-bold tracking-wider uppercase hover:bg-[#B38835] transition">
-              Book Your Stay
-            </button>
-          </div>
-          <div className="text-center pb-2">
-            <span className="text-[10px] text-gray-400 tracking-wider">REMIND ME LATER ↓</span>
-          </div>
-        </div>
       </section>
 
-      <section className="py-32 px-8">
-        <div className="max-w-4xl mx-auto">
-          <div className="grid md:grid-cols-[1fr_2fr] gap-16 items-start">
+      <section className="py-24 px-8">
+        <div className="max-w-6xl mx-auto">
+          <div className="grid md:grid-cols-2 gap-16 items-center">
             <div>
-              <p className="text-xs tracking-[0.3em] text-gray-400 uppercase">About</p>
-            </div>
-            <div>
-              <h2 className="text-4xl font-light text-gray-900 mb-8 leading-snug">
+              <p className="text-xs tracking-[0.3em] text-gray-400 uppercase mb-6">About</p>
+              <h2 className="text-4xl md:text-5xl font-light text-gray-900 mb-8 leading-[1.15]">
                 An unparalleled blend of modern luxury and timeless elegance.
               </h2>
-              <p className="text-gray-500 leading-relaxed text-lg">
+              <div className="w-16 h-px bg-[#C2703E] mb-8" />
+              <p className="text-gray-500 leading-relaxed text-lg mb-6">
                 Nestled in the heart of the city, every detail is crafted to ensure your stay is nothing short of extraordinary.
                 Whether for business or leisure, discover a sanctuary where comfort meets sophistication.
               </p>
+              <a href="#" className="text-xs tracking-[0.2em] uppercase text-gray-900 border-b border-gray-900 pb-1 hover:text-[#C2703E] hover:border-[#C2703E] transition inline-flex items-center gap-2">
+                Our Story <ArrowRight className="w-3.5 h-3.5" />
+              </a>
+            </div>
+            <div className="relative">
+              <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=700&h=500&fit=crop&q=80" alt="Hotel lobby" className="w-full h-[450px] object-cover" />
+              <div className="absolute -bottom-6 -left-6 bg-[#3D4A3A] text-white px-8 py-5">
+                <p className="text-3xl font-light" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>40+</p>
+                <p className="text-[10px] tracking-[0.2em] uppercase text-white/70">Years of Excellence</p>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="px-8 pb-32">
-        <div className="max-w-7xl mx-auto">
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-16">
+      <section className="relative py-20 px-8 overflow-hidden" style={{ backgroundColor: '#f5f0e8' }}>
+        <div className="absolute inset-0 opacity-[0.07] pointer-events-none" style={{ backgroundImage: 'url("https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1200&h=800&fit=crop&q=60")', backgroundSize: 'cover', backgroundPosition: 'center', filter: 'grayscale(0.3) sepia(0.4)' }} />
+        <div className="absolute inset-0 opacity-[0.08] pointer-events-none" style={{
+          backgroundImage: `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400' viewBox='0 0 400 400'%3E%3Cpath d='M200 50 C200 50 220 120 200 200 C180 280 200 350 200 350' stroke='%234a5e3a' fill='none' stroke-width='2' opacity='0.5'/%3E%3Cpath d='M200 100 C200 100 160 130 130 120' stroke='%234a5e3a' fill='none' stroke-width='1.5' opacity='0.4'/%3E%3Cpath d='M200 140 C200 140 240 160 260 150' stroke='%234a5e3a' fill='none' stroke-width='1.5' opacity='0.4'/%3E%3Cpath d='M200 180 C200 180 155 200 140 195' stroke='%234a5e3a' fill='none' stroke-width='1.5' opacity='0.4'/%3E%3Cpath d='M200 220 C200 220 250 235 265 225' stroke='%234a5e3a' fill='none' stroke-width='1.5' opacity='0.4'/%3E%3Cellipse cx='130' cy='115' rx='25' ry='15' fill='%234a5e3a' opacity='0.06' transform='rotate(-20 130 115)'/%3E%3Cellipse cx='265' cy='145' rx='30' ry='18' fill='%234a5e3a' opacity='0.06' transform='rotate(15 265 145)'/%3E%3Cellipse cx='135' cy='190' rx='28' ry='16' fill='%234a5e3a' opacity='0.06' transform='rotate(-15 135 190)'/%3E%3Cellipse cx='270' cy='220' rx='25' ry='14' fill='%234a5e3a' opacity='0.06' transform='rotate(20 270 220)'/%3E%3C/svg%3E")`,
+          backgroundSize: '400px 400px'
+        }} />
+        <div className="relative max-w-7xl mx-auto">
+          <p className="text-xs tracking-[0.3em] text-[#3D4A3A]/50 uppercase mb-10">Features & Amenities</p>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-14">
             {features.map((f) => (
               <div key={f.title} className="group">
-                <f.icon className="w-6 h-6 text-gray-300 mb-6 group-hover:text-gray-900 transition-colors" />
+                <f.icon className="w-6 h-6 text-[#3D4A3A]/30 mb-6 group-hover:text-[#3D4A3A] transition-colors" />
                 <h3 className="text-sm font-medium text-gray-900 mb-2 tracking-wide">{f.title}</h3>
-                <p className="text-sm text-gray-400 leading-relaxed">{f.description}</p>
+                <p className="text-sm text-gray-500 leading-relaxed">{f.description}</p>
               </div>
             ))}
           </div>
@@ -138,10 +136,10 @@ export default function RedwoodSignature() {
         </section>
       ))}
 
-      <section className="py-32 px-8">
+      <section className="py-16 px-8">
         <div className="max-w-4xl mx-auto">
           <p className="text-xs tracking-[0.3em] text-gray-400 uppercase mb-8">Recognition</p>
-          <div className="space-y-6">
+          <div className="space-y-4">
             {awards.map((a) => (
               <div key={a.name} className="flex items-center justify-between py-4 border-b border-gray-100">
                 <div className="flex items-center gap-4">
@@ -155,7 +153,7 @@ export default function RedwoodSignature() {
         </div>
       </section>
 
-      <section className="py-32 px-8 bg-gray-50">
+      <section className="py-16 px-8 bg-gray-50">
         <div className="max-w-4xl mx-auto grid md:grid-cols-[1fr_2fr] gap-16 items-start">
           <div>
             <Accessibility className="w-6 h-6 text-gray-300 mb-4" />
@@ -171,7 +169,7 @@ export default function RedwoodSignature() {
         </div>
       </section>
 
-      <section className="py-32 px-8">
+      <section className="py-20 px-8">
         <div className="max-w-3xl mx-auto">
           <p className="text-xs tracking-[0.3em] text-gray-400 uppercase mb-12">FAQ</p>
           {faqs.map((faq, i) => (
