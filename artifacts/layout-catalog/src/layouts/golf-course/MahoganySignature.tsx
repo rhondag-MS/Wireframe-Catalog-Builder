@@ -1,27 +1,12 @@
-import { ArrowDown, Menu, Phone, ArrowRight } from "lucide-react";
-
-const courseDetails = [
-  { label: "Holes", value: "18" },
-  { label: "Par", value: "72" },
-  { label: "Yardage", value: "7,200" },
-  { label: "Slope", value: "138" },
-  { label: "Rating", value: "74.5" },
-];
-
-const holes = [
-  { number: 1, par: 4, yards: 425, handicap: 7, description: "A welcoming opener with a wide fairway that narrows near the green. A large bunker guards the right side, while mature oaks line the left." },
-  { number: 2, par: 5, yards: 545, handicap: 3, description: "A sweeping dogleg left that rewards a well-placed tee shot. The layup area is generous, but the approach must carry a creek fronting the green." },
-  { number: 3, par: 3, yards: 185, handicap: 13, description: "The signature island green surrounded by native grasses and sand. Club selection is everything on this picturesque par 3." },
-  { number: 4, par: 4, yards: 410, handicap: 9, description: "A straight hole with a slightly elevated green. Two deep bunkers frame the putting surface, demanding precision on approach." },
-];
-
-const rankedFeatures = [
-  "Championship-caliber layout",
-  "Pristine course conditions year-round",
-  "Strategic water features on 12 holes",
-];
+import { useState } from "react";
+import { Menu, Phone } from "lucide-react";
+import CourseMap from "./shared/CourseMap";
+import HoleModal from "./shared/HoleModal";
+import type { HoleData } from "./shared/holeData";
 
 export default function MahoganyGolfCourse() {
+  const [selectedHole, setSelectedHole] = useState<HoleData | null>(null);
+
   return (
     <div className="min-h-screen bg-[#FAF5ED]">
       <header className="fixed top-12 left-0 right-0 z-50 bg-white">
@@ -49,46 +34,7 @@ export default function MahoganyGolfCourse() {
         <div className="h-px bg-gradient-to-r from-transparent via-[#C4A86C] to-transparent" />
       </header>
 
-      <section className="h-screen relative flex items-end">
-        <img src="https://images.unsplash.com/photo-1587174486073-ae5e5cff23aa?w=1600&h=900&fit=crop&q=80" alt="Golf course" className="absolute inset-0 w-full h-full object-cover" />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
-        <div className="relative z-10 max-w-7xl mx-auto px-8 pb-20 w-full">
-          <h1 className="text-6xl md:text-8xl font-bold tracking-tighter leading-[0.9] mb-6 text-white">
-            The<br />
-            <span className="text-white/40">Course</span>
-          </h1>
-          <p className="text-white/60 text-lg max-w-md mb-8">Explore every hole of our championship layout.</p>
-          <div className="flex items-center gap-2 text-white/40 animate-bounce">
-            <ArrowDown className="w-5 h-5" />
-            <span className="text-xs tracking-widest uppercase">Scroll to explore</span>
-          </div>
-        </div>
-      </section>
-
-      <section className="py-16 px-8 bg-[#FAF5ED]">
-        <div className="max-w-5xl mx-auto text-center">
-          <h2 className="text-4xl md:text-5xl font-bold tracking-tight mb-6 text-[#2D3B2D]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
-            A Course Without Equal
-          </h2>
-          <p className="text-[#5A6B5A] text-lg max-w-3xl mx-auto leading-relaxed mb-10">
-            Stretching across 7,200 yards of sculpted terrain, our 18-hole championship course
-            weaves through rolling hills, ancient oaks, and pristine water features. Every hole
-            has been meticulously designed to challenge seasoned players while remaining
-            approachable for those new to the game.
-          </p>
-          <div className="flex items-center justify-between max-w-4xl mx-auto">
-            {courseDetails.map((d, i) => (
-              <div key={d.label} className="flex items-center gap-8">
-                {i > 0 && <div className="w-px h-12 bg-[#C4A86C]/30" />}
-                <div className="text-center">
-                  <p className="text-3xl text-[#2D3B2D]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{d.value}</p>
-                  <p className="text-[10px] text-[#5A6B5A] tracking-[0.25em] uppercase mt-1">{d.label}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <div className="pt-[112px]" />
 
       <nav className="border-b border-[#C4A86C]/20 bg-[#FAF5ED]">
         <div className="max-w-5xl mx-auto px-8 flex items-center justify-center gap-10">
@@ -100,16 +46,15 @@ export default function MahoganyGolfCourse() {
         </div>
       </nav>
 
-      <section className="py-16 px-8 bg-[#FAF5ED]">
-        <div className="max-w-4xl mx-auto text-center">
-          <p className="text-[#C4A86C] text-sm tracking-[0.3em] uppercase mb-4">Golf Course</p>
-          <h1 className="text-3xl md:text-5xl font-bold text-[#2D3B2D] mb-6" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
-            A Championship Layout Like No Other
+      <section className="py-16 px-8">
+        <div className="max-w-3xl mx-auto text-center">
+          <p className="text-[#C4A86C] text-sm tracking-[0.3em] uppercase mb-4">Course Tour</p>
+          <h1 className="text-4xl md:text-5xl font-bold text-[#2D3B2D] mb-6 italic" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
+            Course Tour
           </h1>
-          <p className="text-[#5A6B5A] text-lg max-w-2xl mx-auto leading-relaxed mb-8">
-            From elevated tees overlooking valleys to greens guarded by crystalline water features,
-            every hole is a masterpiece of strategic design. Our course has earned recognition as
-            one of the finest championship layouts in the region.
+          <p className="text-[#5A6B5A] text-lg leading-relaxed mb-8 max-w-xl mx-auto">
+            Explore all 18 holes before you tee off with our immersive course tour — complete with stunning
+            views, expert insights, and a preview of every twist and turn.
           </p>
           <a href="#" className="inline-block bg-[#2D3B2D] text-white px-8 py-3 text-[12px] font-semibold tracking-wider uppercase hover:bg-[#243024] transition">
             Book a Tee Time
@@ -117,57 +62,14 @@ export default function MahoganyGolfCourse() {
         </div>
       </section>
 
-      <section className="py-16 px-8 bg-[#FAF5ED]">
-        <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
-          <div className="border border-[#C4A86C]/30 p-2">
-            <img src="https://images.unsplash.com/photo-1592919505780-303950717480?w=800&h=600&fit=crop&q=80" alt="Course aerial" className="w-full h-[380px] object-cover" />
-          </div>
-          <div>
-            <p className="text-[#C4A86C] text-sm tracking-[0.3em] uppercase mb-3">Recognition</p>
-            <h2 className="text-3xl font-bold text-[#2D3B2D] mb-6" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
-              One of the Top Ranked Courses
-            </h2>
-            <ul className="space-y-3 mb-6">
-              {rankedFeatures.map((f) => (
-                <li key={f} className="flex items-center gap-3 text-[#5A6B5A]">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#C4A86C]" />
-                  {f}
-                </li>
-              ))}
-            </ul>
-            <p className="text-[#5A6B5A] leading-relaxed mb-6">
-              From the dramatic par-3 island green to the risk-reward par-5 finisher, every hole
-              tells a story and leaves a lasting impression on golfers of all abilities.
-            </p>
-            <a href="#" className="inline-flex items-center gap-2 text-[#C4A86C] text-sm tracking-wider uppercase hover:text-[#2D3B2D] transition">
-              View Details <ArrowRight className="w-4 h-4" />
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <section className="px-4 py-16 bg-[#2D3B2D]">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl font-bold mb-3 text-center text-white" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Explore the Course</h2>
-          <p className="text-white/50 text-center text-sm tracking-widest uppercase mb-12">Hole by Hole</p>
-          <div className="grid md:grid-cols-2 gap-6">
-            {holes.map((hole) => (
-              <div key={hole.number} className="border border-[#C4A86C]/30 p-8 bg-black/20 backdrop-blur-sm">
-                <div className="flex items-center justify-between mb-4">
-                  <h3 className="text-xl font-bold text-white">Hole {hole.number}</h3>
-                  <span className="text-5xl font-bold text-white/10">{String(hole.number).padStart(2, "0")}</span>
-                </div>
-                <div className="flex items-center gap-6 mb-4 text-sm">
-                  <span className="font-bold text-[#C4A86C] uppercase">Par {hole.par}</span>
-                  <span className="w-px h-5 bg-white/20" />
-                  <span className="text-white/60">{hole.yards} Yards</span>
-                  <span className="w-px h-5 bg-white/20" />
-                  <span className="text-white/60">HCP {hole.handicap}</span>
-                </div>
-                <p className="text-white/60 text-sm leading-relaxed">{hole.description}</p>
-              </div>
-            ))}
-          </div>
+      <section className="px-8 pb-20">
+        <div className="max-w-4xl mx-auto">
+          <CourseMap
+            onHoleClick={setSelectedHole}
+            markerColor="#2D3B2D"
+            nameColor="#2D3B2D"
+            subtitleColor="#C4A86C"
+          />
         </div>
       </section>
 
@@ -227,6 +129,16 @@ export default function MahoganyGolfCourse() {
           </div>
         </div>
       </footer>
+
+      {selectedHole && (
+        <HoleModal
+          hole={selectedHole}
+          onClose={() => setSelectedHole(null)}
+          headingColor="#2D3B2D"
+          accentColor="#2D3B2D"
+          linkColor="#C4A86C"
+        />
+      )}
     </div>
   );
 }

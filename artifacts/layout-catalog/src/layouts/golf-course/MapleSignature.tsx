@@ -1,27 +1,12 @@
-import { Phone, ChevronRight } from "lucide-react";
-
-const courseStats = [
-  { label: "Holes", value: "18" },
-  { label: "Par", value: "72" },
-  { label: "Yardage", value: "7,200" },
-  { label: "Slope Rating", value: "138" },
-  { label: "Course Rating", value: "74.5" },
-];
-
-const holes = [
-  { number: 1, par: 4, yards: 425, handicap: 7, description: "A welcoming opener with a wide fairway that narrows near the green. A large bunker guards the right side, while mature oaks line the left." },
-  { number: 2, par: 5, yards: 545, handicap: 3, description: "A sweeping dogleg left that rewards a well-placed tee shot. The layup area is generous, but the approach must carry a creek fronting the green." },
-  { number: 3, par: 3, yards: 185, handicap: 13, description: "The signature island green surrounded by native grasses and sand. Club selection is everything on this picturesque par 3." },
-  { number: 4, par: 4, yards: 410, handicap: 9, description: "A straight hole with a slightly elevated green. Two deep bunkers frame the putting surface, demanding precision on approach." },
-];
-
-const rankedFeatures = [
-  "Championship-caliber layout",
-  "Pristine course conditions year-round",
-  "Strategic water features on 12 holes",
-];
+import { useState } from "react";
+import { Phone } from "lucide-react";
+import CourseMap from "./shared/CourseMap";
+import HoleModal from "./shared/HoleModal";
+import type { HoleData } from "./shared/holeData";
 
 export default function MapleGolfCourse() {
+  const [selectedHole, setSelectedHole] = useState<HoleData | null>(null);
+
   return (
     <div className="min-h-screen bg-white">
       <header className="bg-white sticky top-12 z-50 border-b border-gray-200">
@@ -47,31 +32,6 @@ export default function MapleGolfCourse() {
         </div>
       </header>
 
-      <section className="relative w-full h-[550px] overflow-hidden">
-        <img src="https://images.unsplash.com/photo-1587174486073-ae5e5cff23aa?w=1440&h=640&fit=crop" alt="Golf course" className="w-full h-full object-cover" />
-        <div className="absolute inset-0 bg-black/30" />
-        <div className="absolute bottom-16 left-0 right-0 text-center">
-          <p className="text-white/70 text-xs uppercase tracking-[0.25em] mb-3">Championship Golf</p>
-          <p className="text-white text-4xl" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>The Golf Course</p>
-        </div>
-      </section>
-
-      <section className="py-10 px-4 bg-[#f8f6f3]">
-        <div className="max-w-5xl mx-auto">
-          <div className="flex items-center justify-between">
-            {courseStats.map((s, i) => (
-              <div key={s.label} className="flex items-center gap-8">
-                {i > 0 && <div className="w-px h-12 bg-[#1a1a2e]/15" />}
-                <div className="text-center">
-                  <p className="text-3xl text-[#1a1a2e]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{s.value}</p>
-                  <p className="text-[10px] text-gray-500 tracking-[0.25em] uppercase mt-1">{s.label}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       <nav className="border-b border-gray-200 bg-white">
         <div className="max-w-5xl mx-auto px-4 flex items-center justify-center gap-10">
           {["Overview", "Golf Course", "Golf Memberships", "Golf Packages", "Tournaments", "Book a Tee Time"].map((tab, i) => (
@@ -84,14 +44,12 @@ export default function MapleGolfCourse() {
 
       <section className="py-16 px-4">
         <div className="max-w-3xl mx-auto text-center">
-          <p className="text-sm uppercase tracking-[0.25em] text-[#8B7355] mb-4">Golf Course</p>
-          <h1 className="text-3xl md:text-5xl font-serif font-bold text-[#1a1a2e] mb-6">A Championship Layout Like No Other</h1>
+          <p className="text-sm uppercase tracking-[0.25em] text-[#8B7355] mb-4">Course Tour</p>
+          <h1 className="text-3xl md:text-5xl font-serif font-bold text-[#1a1a2e] mb-6 italic">Course Tour</h1>
           <div className="w-16 h-px bg-[#8B7355] mx-auto mb-6" />
-          <p className="text-gray-600 leading-relaxed text-lg mb-8">
-            Stretching across 7,200 yards of sculpted terrain, our 18-hole championship course
-            weaves through rolling hills, ancient oaks, and pristine water features. Every hole
-            has been meticulously designed to challenge seasoned players while remaining
-            approachable for those new to the game.
+          <p className="text-gray-600 leading-relaxed text-lg mb-8 max-w-xl mx-auto">
+            Explore all 18 holes before you tee off with our immersive course tour — complete with stunning
+            views, expert insights, and a preview of every twist and turn.
           </p>
           <a href="#" className="inline-block border-2 border-[#1a1a2e] text-[#1a1a2e] px-8 py-3 text-[12px] tracking-wider uppercase hover:bg-[#1a1a2e] hover:text-white transition">
             Book a Tee Time
@@ -99,56 +57,14 @@ export default function MapleGolfCourse() {
         </div>
       </section>
 
-      <section className="py-16 px-4">
-        <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
-          <img src="https://images.unsplash.com/photo-1592919505780-303950717480?w=800&h=600&fit=crop&q=80" alt="Course aerial" className="w-full h-[400px] object-cover" />
-          <div>
-            <p className="text-xs uppercase tracking-[0.25em] text-[#8B7355] mb-2">Recognition</p>
-            <h2 className="text-2xl font-serif font-bold text-[#1a1a2e] mb-4">One of the Top Ranked Courses</h2>
-            <div className="w-12 h-px bg-[#8B7355] mb-4" />
-            <ul className="space-y-2 text-gray-600 text-sm mb-6">
-              {rankedFeatures.map((item) => (
-                <li key={item} className="flex items-center gap-2">
-                  <ChevronRight className="w-3 h-3 text-[#8B7355]" />
-                  {item}
-                </li>
-              ))}
-            </ul>
-            <p className="text-gray-600 leading-relaxed mb-6">
-              Recognized by Golf Digest as a regional best, our course combines strategic design
-              with natural beauty. From the dramatic par-3 island green to the risk-reward par-5
-              finisher, every hole tells a story.
-            </p>
-            <a href="#" className="inline-block border-2 border-[#1a1a2e] text-[#1a1a2e] px-6 py-3 text-[12px] tracking-wider uppercase hover:bg-[#1a1a2e] hover:text-white transition">
-              View Details
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <section className="py-16 px-4 bg-[#f8f6f3]">
-        <div className="max-w-6xl mx-auto">
-          <p className="text-xs uppercase tracking-[0.25em] text-[#8B7355] text-center mb-3">Hole by Hole</p>
-          <h2 className="text-3xl font-serif font-bold text-center text-[#1a1a2e] mb-3">Explore the Course</h2>
-          <div className="w-16 h-px bg-[#8B7355] mx-auto mb-12" />
-          <div className="grid md:grid-cols-2 gap-8">
-            {holes.map((hole) => (
-              <div key={hole.number} className="bg-white border border-gray-100 p-8">
-                <div className="flex items-center justify-between mb-4">
-                  <h3 className="text-xl font-serif font-bold text-[#1a1a2e]">Hole {hole.number}</h3>
-                  <span className="text-5xl font-bold text-gray-100">{String(hole.number).padStart(2, "0")}</span>
-                </div>
-                <div className="flex items-center gap-6 mb-4 text-sm">
-                  <span className="font-bold text-[#1a1a2e] uppercase">Par {hole.par}</span>
-                  <span className="w-px h-5 bg-gray-200" />
-                  <span className="text-gray-500">{hole.yards} Yards</span>
-                  <span className="w-px h-5 bg-gray-200" />
-                  <span className="text-gray-500">HCP {hole.handicap}</span>
-                </div>
-                <p className="text-gray-600 text-sm leading-relaxed">{hole.description}</p>
-              </div>
-            ))}
-          </div>
+      <section className="px-4 pb-20">
+        <div className="max-w-4xl mx-auto">
+          <CourseMap
+            onHoleClick={setSelectedHole}
+            markerColor="#1a1a2e"
+            nameColor="#1a1a2e"
+            subtitleColor="#8B7355"
+          />
         </div>
       </section>
 
@@ -205,6 +121,16 @@ export default function MapleGolfCourse() {
           </div>
         </div>
       </footer>
+
+      {selectedHole && (
+        <HoleModal
+          hole={selectedHole}
+          onClose={() => setSelectedHole(null)}
+          headingColor="#1a1a2e"
+          accentColor="#1a1a2e"
+          linkColor="#1a1a2e"
+        />
+      )}
     </div>
   );
 }
