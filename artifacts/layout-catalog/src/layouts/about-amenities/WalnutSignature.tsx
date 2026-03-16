@@ -50,7 +50,7 @@ export default function WalnutSignature() {
 
   return (
     <div className="min-h-screen bg-white">
-      <header className="bg-[#3B4A2C] sticky top-0 z-50">
+      <header className="bg-[#3B4A2C] sticky top-[48px] z-50">
         <div className="max-w-7xl mx-auto px-8 h-16 flex items-center justify-between">
           <div className="text-white">
             <span className="block text-[9px] tracking-[0.2em] uppercase" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Hotel</span>
