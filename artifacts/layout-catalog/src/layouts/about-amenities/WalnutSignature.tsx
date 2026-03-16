@@ -88,13 +88,13 @@ export default function WalnutSignature() {
         </div>
       </section>
 
-      <section className="bg-[#F5F2ED] py-12 px-8">
+      <section className="bg-[#F5F2ED] pt-12 pb-8 px-8">
         <div className="max-w-6xl mx-auto">
           <div className="border-t border-[#3B4A2C]/20 mb-10" />
           <div className="grid md:grid-cols-2 gap-8">
             {highlights.slice(0, 2).map((item) => (
-              <div key={item.title} className="border border-[#3B4A2C]/15 bg-[#F5F2ED]">
-                <div className="p-6">
+              <div key={item.title}>
+                <div className="mb-4">
                   <div className="flex items-center justify-between mb-3">
                     <h3 className="text-xl text-[#3B4A2C] tracking-wide" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{item.title}</h3>
                     <ArrowRight className="w-4 h-4 text-[#3B4A2C]/60" />
@@ -111,7 +111,8 @@ export default function WalnutSignature() {
       </section>
 
       <section className="bg-[#F5F2ED] py-12 px-8">
-        <div className="max-w-6xl mx-auto border border-[#3B4A2C]/15 p-10">
+        <div className="max-w-6xl mx-auto">
+          <div className="border-t border-[#3B4A2C]/20 mb-10" />
           <div className="max-w-4xl mx-auto text-center">
             <h2 className="text-3xl md:text-4xl text-gray-900 mb-6 tracking-wide" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
               About & Amenities
@@ -126,7 +127,8 @@ export default function WalnutSignature() {
       </section>
 
       <section className="bg-[#F5F2ED] py-12 px-8">
-        <div className="max-w-6xl mx-auto border border-[#3B4A2C]/15 p-10">
+        <div className="max-w-6xl mx-auto">
+          <div className="border-t border-[#3B4A2C]/20 mb-10" />
           <div className="grid grid-cols-2 md:grid-cols-3 gap-x-12 gap-y-10">
             {features.map((f) => (
               <div key={f.title} className="text-center">
@@ -140,13 +142,14 @@ export default function WalnutSignature() {
       </section>
 
       <section className="bg-[#F5F2ED] py-12 px-8">
-        <div className="max-w-6xl mx-auto border border-[#3B4A2C]/15 p-10">
+        <div className="max-w-6xl mx-auto">
+          <div className="border-t border-[#3B4A2C]/20 mb-10" />
           <h2 className="text-2xl text-gray-900 text-center mb-12 tracking-wide" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
             More Amenities
           </h2>
           <div className="grid grid-cols-2 md:grid-cols-5 gap-4">
             {moreAmenities.map((a) => (
-              <div key={a} className="bg-white px-4 py-3 text-center text-sm text-gray-600 border border-[#3B4A2C]/10">
+              <div key={a} className="bg-white px-4 py-3 text-center text-sm text-gray-600 border border-gray-200">
                 {a}
               </div>
             ))}
@@ -155,7 +158,8 @@ export default function WalnutSignature() {
       </section>
 
       <section className="bg-[#F5F2ED] py-12 px-8">
-        <div className="max-w-6xl mx-auto border border-[#3B4A2C]/15 overflow-hidden">
+        <div className="max-w-6xl mx-auto">
+          <div className="border-t border-[#3B4A2C]/20 mb-10" />
           <div className="grid lg:grid-cols-[3fr_2fr]">
             <div className="overflow-hidden">
               <img src={highlights[2].image} alt={highlights[2].title} className="w-full h-[500px] object-cover" />
@@ -192,10 +196,11 @@ export default function WalnutSignature() {
       </section>
 
       <section className="bg-[#F5F2ED] py-12 px-8">
-        <div className="max-w-6xl mx-auto border border-[#3B4A2C]/15 overflow-hidden">
-          <div className="grid lg:grid-cols-2">
+        <div className="max-w-6xl mx-auto">
+          <div className="border-t border-[#3B4A2C]/20 mb-10" />
+          <div className="grid lg:grid-cols-2 gap-0">
             <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&h=500&fit=crop" alt="Accessible room" className="w-full h-full object-cover" />
-            <div className="p-12 lg:p-16 flex flex-col justify-center bg-[#F5F2ED]">
+            <div className="p-12 lg:p-16 flex flex-col justify-center">
               <Accessibility className="w-7 h-7 text-[#3B4A2C]/40 mb-4" />
               <h2 className="text-2xl text-gray-900 mb-4 tracking-wide" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Accessibility</h2>
               <div className="w-8 h-0.5 bg-black mb-6" />
@@ -212,20 +217,23 @@ export default function WalnutSignature() {
       </section>
 
       <section className="py-12 px-8 bg-[#F5F2ED]">
-        <div className="max-w-3xl mx-auto border border-[#3B4A2C]/15 p-10 bg-[#F5F2ED]">
-          <h2 className="text-2xl text-gray-900 text-center mb-10 tracking-wide" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
-            Frequently Asked Questions
-          </h2>
-          <div className="space-y-0">
-            {faqs.map((faq, i) => (
-              <div key={i} className="border-b border-gray-200">
-                <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full flex items-center justify-between py-5 text-left">
-                  <span className="text-gray-900 font-medium">{faq.question}</span>
-                  <ChevronDown className={`w-4 h-4 text-gray-400 transition-transform ${openFaq === i ? "rotate-180" : ""}`} />
-                </button>
-                {openFaq === i && <p className="pb-5 text-gray-500 text-sm leading-relaxed">{faq.answer}</p>}
-              </div>
-            ))}
+        <div className="max-w-6xl mx-auto">
+          <div className="border-t border-[#3B4A2C]/20 mb-10" />
+          <div className="max-w-3xl mx-auto">
+            <h2 className="text-2xl text-gray-900 text-center mb-10 tracking-wide" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
+              Frequently Asked Questions
+            </h2>
+            <div className="space-y-0">
+              {faqs.map((faq, i) => (
+                <div key={i} className="border-b border-gray-300">
+                  <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full flex items-center justify-between py-5 text-left">
+                    <span className="text-gray-900 font-medium">{faq.question}</span>
+                    <ChevronDown className={`w-4 h-4 text-gray-400 transition-transform ${openFaq === i ? "rotate-180" : ""}`} />
+                  </button>
+                  {openFaq === i && <p className="pb-5 text-gray-500 text-sm leading-relaxed">{faq.answer}</p>}
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
