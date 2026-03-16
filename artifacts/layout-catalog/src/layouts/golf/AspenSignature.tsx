@@ -114,8 +114,9 @@ export default function AspenSignature() {
               </div>
               <div className={i % 2 === 1 ? "lg:order-1" : ""}>
                 <span className="text-6xl font-bold text-[#4F7942]" style={{ fontFamily: "'Playfair Display', Georgia, serif", opacity: 0.3 }}>{ch.number}</span>
-                <h2 className="text-3xl text-[#1B3022] mt-2 mb-6" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{ch.title}</h2>
-                <p className="text-[#9BA19C] leading-relaxed text-lg mb-6">{ch.body}</p>
+                <h2 className="text-3xl text-[#1B3022] mt-2 mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{ch.title}</h2>
+                <GolfBallDivider />
+                <p className="text-[#9BA19C] leading-relaxed text-lg mb-6 mt-4">{ch.body}</p>
                 <a href="#" className="inline-flex items-center gap-2 text-[#4F7942] text-sm tracking-wider uppercase hover:text-[#1B3022] transition">
                   Learn More <ArrowRight className="w-4 h-4" />
                 </a>
@@ -155,8 +156,9 @@ export default function AspenSignature() {
           <img src="https://images.unsplash.com/photo-1593111774240-d529f12cf4bb?w=700&h=500&fit=crop&q=80" alt="Pro shop" className="w-full h-[350px] object-cover" />
           <div>
             <span className="text-6xl font-bold text-[#4F7942]" style={{ fontFamily: "'Playfair Display', Georgia, serif", opacity: 0.3 }}>04</span>
-            <h2 className="text-3xl text-[#1B3022] mt-2 mb-6" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>The Pro Shop</h2>
-            <p className="text-[#9BA19C] leading-relaxed mb-6">
+            <h2 className="text-3xl text-[#1B3022] mt-2 mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>The Pro Shop</h2>
+            <GolfBallDivider />
+            <p className="text-[#9BA19C] leading-relaxed mb-6 mt-4">
               Our fully stocked pro shop carries the latest equipment, apparel, and accessories
               from top brands. Our knowledgeable staff can help with club fitting, regripping,
               and personalized recommendations to elevate your game.
