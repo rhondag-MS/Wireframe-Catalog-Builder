@@ -36,13 +36,13 @@ export default function AspenGolfCourse() {
             </span>
           </div>
           <div className="hidden md:flex items-center gap-7">
-            <nav className="flex items-center gap-7 text-[12px] text-[#9BA19C]">
+            <nav className="flex items-center gap-7 text-[12px] text-[#5C6660]" aria-label="Main navigation">
               {["Our Hotel", "Rooms", "Specials", "Meetings", "Weddings", "Explore Nearby", "Gallery"].map((item) => (
                 <a key={item} href="#" className="hover:text-[#1B3022] transition">{item}</a>
               ))}
             </nav>
-            <div className="flex items-center gap-1.5 text-[#9BA19C]">
-              <Phone className="w-3.5 h-3.5" />
+            <div className="flex items-center gap-1.5 text-[#5C6660]">
+              <Phone className="w-3.5 h-3.5" aria-hidden="true" />
               <span className="text-[13px]">888-666-1234</span>
             </div>
           </div>
@@ -66,7 +66,7 @@ export default function AspenGolfCourse() {
             Course Tour
           </h1>
           <GolfBallDivider />
-          <p className="text-lg leading-relaxed mb-8 max-w-xl mx-auto" style={{ color: "#9BA19C" }}>
+          <p className="text-lg leading-relaxed mb-8 max-w-xl mx-auto" style={{ color: "#5C6660" }}>
             Explore all 18 holes before you tee off with our immersive course tour — complete with stunning
             views, expert insights, and a preview of every twist and turn.
           </p>
@@ -130,7 +130,7 @@ export default function AspenGolfCourse() {
           </div>
           <div className="flex items-center justify-center mt-6 gap-2">
             <div className="w-3 h-3 rounded-full" style={{ backgroundColor: "#4F794230", border: "2px solid #4F7942" }} />
-            <span className="text-[10px] uppercase tracking-[0.15em]" style={{ color: "#9BA19C" }}>Click any hole marker for details</span>
+            <span className="text-[10px] uppercase tracking-[0.15em]" style={{ color: "#5C6660" }}>Click any hole marker for details</span>
           </div>
         </div>
       </section>
@@ -183,7 +183,7 @@ export default function AspenGolfCourse() {
                 <div className="p-5 relative">
                   <div className="absolute top-0 left-5 right-5 h-px" style={{ background: "linear-gradient(90deg, transparent, #4F794230, transparent)" }} />
                   <h3 className="text-base font-semibold mb-2 italic" style={{ color: "#1B3022", fontFamily: "'Playfair Display', Georgia, serif" }}>{item.title}</h3>
-                  <p className="text-sm leading-relaxed" style={{ color: "#9BA19C" }}>{item.desc}</p>
+                  <p className="text-sm leading-relaxed" style={{ color: "#5C6660" }}>{item.desc}</p>
                 </div>
               </div>
             ))}
@@ -195,11 +195,11 @@ export default function AspenGolfCourse() {
 
       <section className="relative py-10 px-8" style={{ backgroundColor: "#1B3022", backgroundImage: diagonalLines }}>
         <div className="max-w-3xl mx-auto text-center">
-          <p className="text-[10px] uppercase tracking-[0.3em] mb-3" style={{ color: "#4F7942" }}>Ready to Play?</p>
+          <p className="text-[10px] uppercase tracking-[0.3em] mb-3" style={{ color: "#E5F1EE" }}>Ready to Play?</p>
           <h2 className="text-2xl italic mb-4" style={{ color: "#FAF9F6", fontFamily: "'Playfair Display', Georgia, serif" }}>
             Book Your Tee Time Today
           </h2>
-          <p className="text-sm mb-6 max-w-lg mx-auto" style={{ color: "#9BA19C" }}>
+          <p className="text-sm mb-6 max-w-lg mx-auto" style={{ color: "#E5F1EE" }}>
             Experience our championship course firsthand. Tee times available daily from dawn to dusk.
           </p>
           <div className="flex items-center justify-center gap-4">
@@ -229,8 +229,8 @@ export default function AspenGolfCourse() {
                 Email: example@email.com
               </p>
               <div className="flex gap-4 text-[#9BA19C] text-sm">
-                {["f", "X", "ig", "P", "yt"].map((s) => (
-                  <a key={s} href="#" className="w-8 h-8 rounded-full flex items-center justify-center transition hover:opacity-70" style={{ backgroundColor: "#4F794215", border: "1px solid #4F794220" }}>{s}</a>
+                {[{abbr: "f", label: "Facebook"}, {abbr: "X", label: "Twitter"}, {abbr: "ig", label: "Instagram"}, {abbr: "P", label: "Pinterest"}, {abbr: "yt", label: "YouTube"}].map((s) => (
+                  <a key={s.abbr} href="#" aria-label={s.label} className="w-8 h-8 rounded-full flex items-center justify-center transition hover:opacity-70" style={{ backgroundColor: "#4F794215", border: "1px solid #4F794220" }}>{s.abbr}</a>
                 ))}
               </div>
             </div>
@@ -239,8 +239,8 @@ export default function AspenGolfCourse() {
                 Subscribe To Receive Our Latest News And Information
               </h3>
               <div className="flex gap-3 mb-4">
-                <input type="text" placeholder="NAME" className="flex-1 border text-sm py-2.5 px-3 outline-none" style={{ backgroundColor: "#FAF9F610", borderColor: "#9BA19C30", color: "#FAF9F6" }} />
-                <input type="email" placeholder="EMAIL ADDRESS" className="flex-1 border text-sm py-2.5 px-3 outline-none" style={{ backgroundColor: "#FAF9F610", borderColor: "#9BA19C30", color: "#FAF9F6" }} />
+                <input type="text" placeholder="NAME" aria-label="Name" className="flex-1 border text-sm py-2.5 px-3 focus:outline focus:outline-2 focus:outline-[#4F7942]" style={{ backgroundColor: "#FAF9F610", borderColor: "#9BA19C30", color: "#FAF9F6" }} />
+                <input type="email" placeholder="EMAIL ADDRESS" aria-label="Email address" className="flex-1 border text-sm py-2.5 px-3 focus:outline focus:outline-2 focus:outline-[#4F7942]" style={{ backgroundColor: "#FAF9F610", borderColor: "#9BA19C30", color: "#FAF9F6" }} />
               </div>
               <button className="px-6 py-2 text-[12px] font-semibold tracking-wider transition" style={{ backgroundColor: "#4F7942", color: "#FAF9F6" }}>Submit</button>
             </div>

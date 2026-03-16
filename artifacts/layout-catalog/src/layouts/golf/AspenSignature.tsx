@@ -50,13 +50,13 @@ export default function AspenSignature() {
             </span>
           </div>
           <div className="hidden md:flex items-center gap-7">
-            <nav className="flex items-center gap-7 text-[12px] text-[#9BA19C]">
+            <nav className="flex items-center gap-7 text-[12px] text-[#5C6660]" aria-label="Main navigation">
               {["Our Hotel", "Rooms", "Specials", "Meetings", "Weddings", "Explore Nearby", "Gallery"].map((item) => (
                 <a key={item} href="#" className="hover:text-[#1B3022] transition">{item}</a>
               ))}
             </nav>
-            <div className="flex items-center gap-1.5 text-[#9BA19C]">
-              <Phone className="w-3.5 h-3.5" />
+            <div className="flex items-center gap-1.5 text-[#5C6660]">
+              <Phone className="w-3.5 h-3.5" aria-hidden="true" />
               <span className="text-[13px]">888-666-1234</span>
             </div>
           </div>
@@ -70,8 +70,8 @@ export default function AspenSignature() {
             A Course<br />Worth the Journey
           </h1>
           <GolfBallDivider />
-          <p className="text-xs tracking-[0.3em] text-[#9BA19C] uppercase mb-5 mt-3">18 Holes · Par 72</p>
-          <p className="text-[#9BA19C] text-lg max-w-xl mx-auto leading-relaxed italic" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
+          <p className="text-xs tracking-[0.3em] text-[#5C6660] uppercase mb-5 mt-3">18 Holes · Par 72</p>
+          <p className="text-[#5C6660] text-lg max-w-xl mx-auto leading-relaxed italic" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
             "Golf is the closest game to the game we call life."
           </p>
         </div>
@@ -91,7 +91,7 @@ export default function AspenSignature() {
                 {i > 0 && <div className="w-px h-10" style={{ backgroundColor: "#1B302215" }} />}
                 <div className="text-center">
                   <p className="text-2xl text-[#1B3022]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{d.value}</p>
-                  <p className="text-[10px] text-[#9BA19C] tracking-[0.25em] uppercase mt-0.5">{d.label}</p>
+                  <p className="text-[10px] text-[#5C6660] tracking-[0.25em] uppercase mt-0.5">{d.label}</p>
                 </div>
               </div>
             ))}
@@ -116,7 +116,7 @@ export default function AspenSignature() {
                 <span className="text-6xl font-bold text-[#4F7942]" style={{ fontFamily: "'Playfair Display', Georgia, serif", opacity: 0.3 }}>{ch.number}</span>
                 <h2 className="text-3xl text-[#1B3022] mt-2 mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{ch.title}</h2>
                 <GolfBallDivider />
-                <p className="text-[#9BA19C] leading-relaxed text-lg mb-6 mt-4">{ch.body}</p>
+                <p className="text-[#5C6660] leading-relaxed text-lg mb-6 mt-4">{ch.body}</p>
                 <a href="#" className="inline-flex items-center gap-2 text-[#4F7942] text-sm tracking-wider uppercase hover:text-[#1B3022] transition">
                   Learn More <ArrowRight className="w-4 h-4" />
                 </a>
@@ -139,7 +139,7 @@ export default function AspenSignature() {
               <div key={pkg.name} className="p-8" style={{ backgroundColor: "#E5F1EE" }}>
                 <h3 className="text-lg font-bold text-[#1B3022] mb-2" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{pkg.name}</h3>
                 <p className="text-2xl text-[#4F7942] mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{pkg.price}<span className="text-sm"> / person</span></p>
-                <p className="text-sm text-[#9BA19C] leading-relaxed mb-6">{pkg.description}</p>
+                <p className="text-sm text-[#5C6660] leading-relaxed mb-6">{pkg.description}</p>
                 <a href="#" className="text-sm text-[#4F7942] tracking-wider uppercase hover:text-[#1B3022] transition inline-flex items-center gap-2">
                   Book Now <ArrowRight className="w-3.5 h-3.5" />
                 </a>
@@ -158,7 +158,7 @@ export default function AspenSignature() {
             <span className="text-6xl font-bold text-[#4F7942]" style={{ fontFamily: "'Playfair Display', Georgia, serif", opacity: 0.3 }}>04</span>
             <h2 className="text-3xl text-[#1B3022] mt-2 mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>The Pro Shop</h2>
             <GolfBallDivider />
-            <p className="text-[#9BA19C] leading-relaxed mb-6 mt-4">
+            <p className="text-[#5C6660] leading-relaxed mb-6 mt-4">
               Our fully stocked pro shop carries the latest equipment, apparel, and accessories
               from top brands. Our knowledgeable staff can help with club fitting, regripping,
               and personalized recommendations to elevate your game.
@@ -174,12 +174,12 @@ export default function AspenSignature() {
 
       <section className="py-10 px-8" style={{ backgroundColor: "#FAF9F6" }}>
         <div className="max-w-4xl mx-auto text-center">
-          <Quote className="w-10 h-10 text-[#9BA19C] mx-auto mb-4" style={{ opacity: 0.3 }} />
+          <Quote className="w-10 h-10 text-[#5C6660] mx-auto mb-4" aria-hidden="true" style={{ opacity: 0.3 }} />
           <p className="text-xl italic text-[#1B3022] mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
             "The course at Hotel Escape is a hidden gem. Challenging yet fair, beautifully maintained,
             and the views from the back nine are simply breathtaking."
           </p>
-          <p className="text-sm text-[#9BA19C]">— Golf Digest, Regional Best</p>
+          <p className="text-sm text-[#5C6660]">— Golf Digest, Regional Best</p>
         </div>
       </section>
 
@@ -199,8 +199,8 @@ export default function AspenSignature() {
                 Email: example@email.com
               </p>
               <div className="flex gap-4 text-[#9BA19C] text-sm">
-                {["f", "X", "ig", "P", "yt"].map((s) => (
-                  <a key={s} href="#" className="w-8 h-8 rounded-full flex items-center justify-center transition hover:opacity-70" style={{ backgroundColor: "#4F794215", border: "1px solid #4F794220" }}>{s}</a>
+                {[{abbr: "f", label: "Facebook"}, {abbr: "X", label: "Twitter"}, {abbr: "ig", label: "Instagram"}, {abbr: "P", label: "Pinterest"}, {abbr: "yt", label: "YouTube"}].map((s) => (
+                  <a key={s.abbr} href="#" aria-label={s.label} className="w-8 h-8 rounded-full flex items-center justify-center transition hover:opacity-70" style={{ backgroundColor: "#4F794215", border: "1px solid #4F794220" }}>{s.abbr}</a>
                 ))}
               </div>
             </div>
@@ -209,8 +209,8 @@ export default function AspenSignature() {
                 Subscribe To Receive Our Latest News And Information
               </h3>
               <div className="flex gap-3 mb-4">
-                <input type="text" placeholder="NAME" className="flex-1 border text-sm py-2.5 px-3 outline-none" style={{ backgroundColor: "#FAF9F610", borderColor: "#9BA19C30", color: "#FAF9F6" }} />
-                <input type="email" placeholder="EMAIL ADDRESS" className="flex-1 border text-sm py-2.5 px-3 outline-none" style={{ backgroundColor: "#FAF9F610", borderColor: "#9BA19C30", color: "#FAF9F6" }} />
+                <input type="text" placeholder="NAME" aria-label="Name" className="flex-1 border text-sm py-2.5 px-3 focus:outline focus:outline-2 focus:outline-[#4F7942]" style={{ backgroundColor: "#FAF9F610", borderColor: "#9BA19C30", color: "#FAF9F6" }} />
+                <input type="email" placeholder="EMAIL ADDRESS" aria-label="Email address" className="flex-1 border text-sm py-2.5 px-3 focus:outline focus:outline-2 focus:outline-[#4F7942]" style={{ backgroundColor: "#FAF9F610", borderColor: "#9BA19C30", color: "#FAF9F6" }} />
               </div>
               <button className="px-6 py-2 text-[12px] font-semibold tracking-wider transition" style={{ backgroundColor: "#4F7942", color: "#FAF9F6" }}>Submit</button>
             </div>

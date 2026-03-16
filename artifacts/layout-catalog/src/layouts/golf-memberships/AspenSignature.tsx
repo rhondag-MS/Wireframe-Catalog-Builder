@@ -44,13 +44,13 @@ export default function AspenGolfMemberships() {
             </span>
           </div>
           <div className="hidden md:flex items-center gap-7">
-            <nav className="flex items-center gap-7 text-[12px] text-[#9BA19C]">
+            <nav className="flex items-center gap-7 text-[12px] text-[#5C6660]" aria-label="Main navigation">
               {["Our Hotel", "Rooms", "Specials", "Meetings", "Weddings", "Explore Nearby", "Gallery"].map((item) => (
                 <a key={item} href="#" className="hover:text-[#1B3022] transition">{item}</a>
               ))}
             </nav>
-            <div className="flex items-center gap-1.5 text-[#9BA19C]">
-              <Phone className="w-3.5 h-3.5" />
+            <div className="flex items-center gap-1.5 text-[#5C6660]">
+              <Phone className="w-3.5 h-3.5" aria-hidden="true" />
               <span className="text-[13px]">888-666-1234</span>
             </div>
           </div>
@@ -92,7 +92,7 @@ export default function AspenGolfMemberships() {
             A Membership Worth Every Round
           </h2>
           <GolfBallDivider />
-          <p className="text-[#9BA19C] text-lg leading-relaxed mt-6 max-w-2xl mx-auto">
+          <p className="text-[#5C6660] text-lg leading-relaxed mt-6 max-w-2xl mx-auto">
             Join an exclusive community of golf enthusiasts who call Hotel Escape their home course.
             Our membership programs are designed to elevate your game and enrich your lifestyle with
             unmatched access, privileges, and camaraderie.
@@ -118,10 +118,10 @@ export default function AspenGolfMemberships() {
                 <h3 className="text-3xl text-[#1B3022] mb-2" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{tier.title}</h3>
                 <div className="flex items-baseline gap-1 mb-6">
                   <span className="text-2xl text-[#4F7942]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{tier.price}</span>
-                  <span className="text-sm text-[#9BA19C]">/ {tier.period}</span>
+                  <span className="text-sm text-[#5C6660]">/ {tier.period}</span>
                 </div>
                 <GolfBallDivider />
-                <p className="text-[#9BA19C] leading-relaxed text-lg mb-6 mt-4">{tier.description}</p>
+                <p className="text-[#5C6660] leading-relaxed text-lg mb-6 mt-4">{tier.description}</p>
                 <ul className="grid grid-cols-2 gap-x-4 gap-y-2.5 mb-8">
                   {tier.features.map((f) => (
                     <li key={f} className="flex items-center gap-3">
@@ -186,7 +186,7 @@ export default function AspenGolfMemberships() {
                 >
                   {tier.price}
                 </p>
-                <p className="text-xs mb-6" style={{ color: i === 2 ? "#9BA19C" : "#9BA19C" }}>
+                <p className="text-xs mb-6" style={{ color: "#9BA19C" }}>
                   {tier.period}
                 </p>
                 <a
@@ -217,7 +217,7 @@ export default function AspenGolfMemberships() {
           <div className="absolute inset-0" style={{ background: "linear-gradient(to right, #1B3022C0 0%, #1B302290 50%, #1B302250 100%)" }} />
         </div>
         <div className="max-w-3xl mx-auto relative">
-          <p className="text-[#4F7942] text-sm tracking-[0.3em] uppercase mb-4">Ready to Join?</p>
+          <p className="text-[#E5F1EE] text-sm tracking-[0.3em] uppercase mb-4">Ready to Join?</p>
           <h2 className="text-3xl md:text-4xl text-[#FAF9F6] mb-6" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
             Begin Your Membership Journey Today
           </h2>
@@ -249,8 +249,8 @@ export default function AspenGolfMemberships() {
                 Email: example@email.com
               </p>
               <div className="flex gap-4 text-[#9BA19C] text-sm">
-                {["f", "X", "ig", "P", "yt"].map((s) => (
-                  <a key={s} href="#" className="w-8 h-8 rounded-full flex items-center justify-center transition hover:opacity-70" style={{ backgroundColor: "#4F794215", border: "1px solid #4F794220" }}>{s}</a>
+                {[{abbr: "f", label: "Facebook"}, {abbr: "X", label: "Twitter"}, {abbr: "ig", label: "Instagram"}, {abbr: "P", label: "Pinterest"}, {abbr: "yt", label: "YouTube"}].map((s) => (
+                  <a key={s.abbr} href="#" aria-label={s.label} className="w-8 h-8 rounded-full flex items-center justify-center transition hover:opacity-70" style={{ backgroundColor: "#4F794215", border: "1px solid #4F794220" }}>{s.abbr}</a>
                 ))}
               </div>
             </div>
@@ -259,8 +259,8 @@ export default function AspenGolfMemberships() {
                 Subscribe To Receive Our Latest News And Information
               </h3>
               <div className="flex gap-3 mb-4">
-                <input type="text" placeholder="NAME" className="flex-1 border text-sm py-2.5 px-3 outline-none" style={{ backgroundColor: "#FAF9F610", borderColor: "#9BA19C30", color: "#FAF9F6" }} />
-                <input type="email" placeholder="EMAIL ADDRESS" className="flex-1 border text-sm py-2.5 px-3 outline-none" style={{ backgroundColor: "#FAF9F610", borderColor: "#9BA19C30", color: "#FAF9F6" }} />
+                <input type="text" placeholder="NAME" aria-label="Name" className="flex-1 border text-sm py-2.5 px-3 focus:outline focus:outline-2 focus:outline-[#4F7942]" style={{ backgroundColor: "#FAF9F610", borderColor: "#9BA19C30", color: "#FAF9F6" }} />
+                <input type="email" placeholder="EMAIL ADDRESS" aria-label="Email address" className="flex-1 border text-sm py-2.5 px-3 focus:outline focus:outline-2 focus:outline-[#4F7942]" style={{ backgroundColor: "#FAF9F610", borderColor: "#9BA19C30", color: "#FAF9F6" }} />
               </div>
               <button className="px-6 py-2 text-[12px] font-semibold tracking-wider transition" style={{ backgroundColor: "#4F7942", color: "#FAF9F6" }}>Submit</button>
             </div>
