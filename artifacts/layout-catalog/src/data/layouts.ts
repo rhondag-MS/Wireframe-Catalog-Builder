@@ -297,6 +297,19 @@ export const layoutPages: LayoutPage[] = [
     ],
   },
   {
+    id: "golf-packages",
+    pageName: "Golf Packages",
+    sourceUrl: "https://maple-2024.web4cms.milestoneinternet.info/golf/packages",
+    versions: [
+      {
+        id: "aspen",
+        name: "Aspen Signature",
+        description: "Zigzag layout with numbered tiers, decorative leaf elements, pricing comparison cards, and nature-inspired green palette.",
+        tags: ["Boutique", "Storytelling", "Editorial", "Green", "Golf"],
+      },
+    ],
+  },
+  {
     id: "golf-course",
     pageName: "Golf Course",
     sourceUrl: "https://maple-2024.web4cms.milestoneinternet.info/golf/golf-course",

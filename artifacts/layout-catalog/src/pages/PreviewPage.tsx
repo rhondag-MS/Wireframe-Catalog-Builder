@@ -27,6 +27,7 @@ import RedwoodGolf from "@/layouts/golf/RedwoodSignature";
 import RosewoodGolf from "@/layouts/golf/RosewoodSignature";
 import WalnutGolf from "@/layouts/golf/WalnutSignature";
 import AspenGolfMemberships from "@/layouts/golf-memberships/AspenSignature";
+import AspenGolfPackages from "@/layouts/golf-packages/AspenSignature";
 import AspenGolfCourse from "@/layouts/golf-course/AspenSignature";
 import MapleGolfCourse from "@/layouts/golf-course/MapleSignature";
 import MahoganyGolfCourse from "@/layouts/golf-course/MahoganySignature";
@@ -41,6 +42,7 @@ const layoutComponents: Record<string, Record<string, React.ComponentType>> = {
   "our-story": { "aspen": AspenOurStory, "maple": MapleOurStory, "mahogany": MahoganyOurStory, "redwood": RedwoodOurStory, "rosewood": RosewoodOurStory, "walnut": WalnutOurStory },
   "golf": { "aspen": AspenGolf, "maple": MapleGolf, "mahogany": MahoganyGolf, "redwood": RedwoodGolf, "rosewood": RosewoodGolf, "walnut": WalnutGolf },
   "golf-memberships": { "aspen": AspenGolfMemberships },
+  "golf-packages": { "aspen": AspenGolfPackages },
   "golf-course": { "aspen": AspenGolfCourse, "maple": MapleGolfCourse, "mahogany": MahoganyGolfCourse, "redwood": RedwoodGolfCourse, "rosewood": RosewoodGolfCourse, "walnut": WalnutGolfCourse },
 };
 

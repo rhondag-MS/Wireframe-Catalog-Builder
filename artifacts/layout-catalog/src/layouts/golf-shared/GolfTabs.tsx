@@ -13,7 +13,7 @@ const tabs = [
   { label: "Overview", pageId: "golf" },
   { label: "Golf Course", pageId: "golf-course" },
   { label: "Golf Memberships", pageId: "golf-memberships" },
-  { label: "Golf Packages", pageId: null },
+  { label: "Golf Packages", pageId: "golf-packages" },
   { label: "Tournaments", pageId: null },
   { label: "Book a Tee Time", pageId: null },
 ];
