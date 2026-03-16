@@ -1,5 +1,6 @@
 import { useState, useRef, useEffect, useCallback } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import sunsetImg from "@assets/Golf_Course_Sunset_1773681906672.jpg";
 
 const golfBallStyle: React.CSSProperties = {
   background: `radial-gradient(circle at 35% 30%, #FFFFFF 0%, #F5F5F5 30%, #E0E0E0 65%, #C8C8C8 85%, #B0B0B0 100%)`,
@@ -33,7 +34,7 @@ const courseImages = [
     caption: "Lakeside approach on hole 17",
   },
   {
-    src: "https://images.unsplash.com/photo-1622819584099-e04ccb14e8a7?w=1200&h=600&fit=crop&q=80",
+    src: sunsetImg,
     caption: "Sunset over the championship course",
   },
 ];
