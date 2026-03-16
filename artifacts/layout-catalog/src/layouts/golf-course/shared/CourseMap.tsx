@@ -72,6 +72,24 @@ export default function CourseMap({
         const aerialData = aerialCtx.getImageData(0, 0, w, h);
         const ad = aerialData.data;
 
+        const edgeMap = new Float32Array(w * h);
+        for (let y = 1; y < h - 1; y++) {
+          for (let x = 1; x < w - 1; x++) {
+            const idx = (y * w + x) * 4;
+            const cr = md[idx], cg = md[idx + 1], cb = md[idx + 2];
+            let maxDiff = 0;
+            for (let dy = -1; dy <= 1; dy++) {
+              for (let dx = -1; dx <= 1; dx++) {
+                if (dx === 0 && dy === 0) continue;
+                const ni = ((y + dy) * w + (x + dx)) * 4;
+                const diff = Math.abs(cr - md[ni]) + Math.abs(cg - md[ni + 1]) + Math.abs(cb - md[ni + 2]);
+                if (diff > maxDiff) maxDiff = diff;
+              }
+            }
+            edgeMap[y * w + x] = Math.min(1, maxDiff / 120);
+          }
+        }
+
         const output = ctx.createImageData(w, h);
         const od = output.data;
 
@@ -81,6 +99,10 @@ export default function CourseMap({
             od[i + 3] = 0;
             continue;
           }
+
+          const px = (i / 4) % w;
+          const py = Math.floor(i / 4 / w);
+          const edge = edgeMap[py * w + px];
 
           const mr = md[i], mg = md[i + 1], mb = md[i + 2];
           const ar = ad[i], ag = ad[i + 1], ab = ad[i + 2];
@@ -99,44 +121,53 @@ export default function CourseMap({
                          Math.abs(mr - mg) < 25 && Math.abs(mg - mb) < 25;
           const isBuilding = mr > 120 && (mg < 90 || (mr > 160 && mg > 130 && mb > 120));
 
+          const edgeFade = Math.max(0, 1 - edge * 2.5);
+
           if (isMarker) {
             od[i] = mr;
             od[i + 1] = mg;
             od[i + 2] = mb;
           } else if (isWater) {
-            const b = 0.35;
+            const b = 0.3 * edgeFade;
             od[i]     = Math.round(ar * b + mr * (1 - b));
             od[i + 1] = Math.round(ag * b + mg * (1 - b));
             od[i + 2] = Math.round(ab * b + mb * (1 - b));
           } else if (isDarkGreen) {
             const treeLum = mLum / 255;
-            const b = 0.65;
-            od[i]     = Math.min(255, Math.round((ar * b + mr * (1 - b)) * (0.5 + treeLum * 0.7)));
-            od[i + 1] = Math.min(255, Math.round((ag * b + mg * (1 - b)) * (0.5 + treeLum * 0.7)));
-            od[i + 2] = Math.min(255, Math.round((ab * b + mb * (1 - b)) * (0.5 + treeLum * 0.7)));
+            const b = 0.5 * edgeFade;
+            const mixed_r = ar * b + mr * (1 - b);
+            const mixed_g = ag * b + mg * (1 - b);
+            const mixed_b = ab * b + mb * (1 - b);
+            const shade = 0.45 + treeLum * 0.55;
+            od[i]     = Math.min(255, Math.round(mixed_r * shade));
+            od[i + 1] = Math.min(255, Math.round(mixed_g * shade));
+            od[i + 2] = Math.min(255, Math.round(mixed_b * shade));
           } else if (isLightGreen) {
             const fairwayLum = mLum / 255;
-            const b = 0.6;
-            const boost = 1.15;
-            od[i]     = Math.min(255, Math.round((ar * b + mr * (1 - b)) * (0.6 + fairwayLum * 0.6) * boost));
-            od[i + 1] = Math.min(255, Math.round((ag * b + mg * (1 - b)) * (0.6 + fairwayLum * 0.6) * boost));
-            od[i + 2] = Math.min(255, Math.round((ab * b + mb * (1 - b)) * (0.6 + fairwayLum * 0.6) * boost));
+            const b = 0.45 * edgeFade;
+            const boost = 1.2;
+            const mixed_r = ar * b + mr * (1 - b);
+            const mixed_g = ag * b + mg * (1 - b);
+            const mixed_b = ab * b + mb * (1 - b);
+            const shade = (0.6 + fairwayLum * 0.55) * boost;
+            od[i]     = Math.min(255, Math.round(mixed_r * shade));
+            od[i + 1] = Math.min(255, Math.round(mixed_g * shade));
+            od[i + 2] = Math.min(255, Math.round(mixed_b * shade));
           } else if (isSand) {
-            const b = 0.25;
+            const b = 0.2 * edgeFade;
             od[i]     = Math.round(ar * b + mr * (1 - b));
             od[i + 1] = Math.round(ag * b + mg * (1 - b));
             od[i + 2] = Math.round(ab * b + mb * (1 - b));
           } else if (isPath) {
-            const b = 0.2;
-            od[i]     = Math.round(ar * b + mr * (1 - b));
-            od[i + 1] = Math.round(ag * b + mg * (1 - b));
-            od[i + 2] = Math.round(ab * b + mb * (1 - b));
+            od[i] = mr;
+            od[i + 1] = mg;
+            od[i + 2] = mb;
           } else if (isBuilding) {
             od[i] = mr;
             od[i + 1] = mg;
             od[i + 2] = mb;
           } else {
-            const b = 0.45;
+            const b = 0.35 * edgeFade;
             od[i]     = Math.round(ar * b + mr * (1 - b));
             od[i + 1] = Math.round(ag * b + mg * (1 - b));
             od[i + 2] = Math.round(ab * b + mb * (1 - b));
