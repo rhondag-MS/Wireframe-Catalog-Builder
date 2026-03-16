@@ -82,17 +82,17 @@ export default function AspenGolfCourse() {
         <div className="absolute inset-0 pointer-events-none" style={{ background: "radial-gradient(ellipse at 20% 50%, #FFCDB208 0%, transparent 50%), radial-gradient(ellipse at 80% 50%, #E5989B06 0%, transparent 50%)" }} />
         <div className="absolute top-0 left-0 right-0 h-px" style={{ background: "linear-gradient(90deg, transparent, #FFCDB230, #E5989B20, #FFCDB230, transparent)" }} />
         <div className="absolute bottom-0 left-0 right-0 h-px" style={{ background: "linear-gradient(90deg, transparent, #FFCDB230, #E5989B20, #FFCDB230, transparent)" }} />
-        <div className="max-w-5xl mx-auto relative">
+        <div className="max-w-6xl mx-auto relative">
           <div className="flex items-center justify-center gap-3 mb-5">
             <div className="h-px flex-1 max-w-[60px]" style={{ background: "linear-gradient(90deg, transparent, #FFCDB240)" }} />
             <p className="text-[9px] uppercase tracking-[0.35em]" style={{ color: "#FFCDB2" }}>Course at a Glance</p>
             <div className="h-px flex-1 max-w-[60px]" style={{ background: "linear-gradient(270deg, transparent, #FFCDB240)" }} />
           </div>
-          <div className="flex items-center justify-center">
+          <div className="flex items-center justify-between max-w-4xl mx-auto">
             {courseStats.map((stat, i) => (
-              <div key={stat.label} className="flex items-center">
+              <div key={stat.label} className="flex items-center flex-1 justify-center">
                 {i > 0 && (
-                  <div className="w-px h-16 mx-6 md:mx-10 relative">
+                  <div className="w-px h-16 mr-auto relative">
                     <div className="absolute inset-0" style={{ background: "linear-gradient(180deg, transparent, #FFCDB225, transparent)" }} />
                     <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-1.5 h-1.5 rounded-full" style={{ backgroundColor: "#FFCDB230" }} />
                   </div>
