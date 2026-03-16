@@ -84,26 +84,26 @@ export default function AspenGolfCourse() {
         <div className="absolute bottom-0 left-0 right-0 h-px" style={{ background: "linear-gradient(90deg, transparent, #4F794230, #9BA19C20, #4F794230, transparent)" }} />
         <div className="max-w-6xl mx-auto relative">
           <div className="flex items-center justify-center gap-3 mb-5">
-            <div className="h-px flex-1 max-w-[60px]" style={{ background: "linear-gradient(90deg, transparent, #4F794240)" }} />
-            <p className="text-[9px] uppercase tracking-[0.35em]" style={{ color: "#4F7942" }}>Course at a Glance</p>
-            <div className="h-px flex-1 max-w-[60px]" style={{ background: "linear-gradient(270deg, transparent, #4F794240)" }} />
+            <div className="h-px flex-1 max-w-[60px]" style={{ background: "linear-gradient(90deg, transparent, #E5F1EE40)" }} />
+            <p className="text-[11px] uppercase tracking-[0.35em]" style={{ color: "#E5F1EE" }}>Course at a Glance</p>
+            <div className="h-px flex-1 max-w-[60px]" style={{ background: "linear-gradient(270deg, transparent, #E5F1EE40)" }} />
           </div>
           <div className="grid grid-cols-[1fr_auto_1fr_auto_1fr_auto_1fr] items-center max-w-4xl mx-auto">
             {courseStats.map((stat, i) => (
               <Fragment key={stat.label}>
                 {i > 0 && (
                   <div className="w-px h-16 justify-self-center relative">
-                    <div className="absolute inset-0" style={{ background: "linear-gradient(180deg, transparent 10%, #4F7942 50%, transparent 90%)", opacity: 0.5 }} />
-                    <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-2 h-2 rounded-full" style={{ backgroundColor: "#4F7942", opacity: 0.6, boxShadow: "0 0 8px #4F794280, 0 0 16px #4F794240" }} />
+                    <div className="absolute inset-0" style={{ background: "linear-gradient(180deg, transparent 10%, #E5F1EE 50%, transparent 90%)", opacity: 0.4 }} />
+                    <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-2 h-2 rounded-full" style={{ backgroundColor: "#E5F1EE", opacity: 0.5, boxShadow: "0 0 8px #E5F1EE80, 0 0 16px #E5F1EE40" }} />
                   </div>
                 )}
                 <div className="text-center relative justify-self-center">
-                  <div className="w-11 h-11 mx-auto mb-2.5 rounded-full flex items-center justify-center relative" style={{ background: "linear-gradient(135deg, #4F794218, #9BA19C10)", border: "1px solid #4F794225", boxShadow: "0 4px 20px rgba(79,121,66,0.08), inset 0 1px 0 #4F794215" }}>
-                    <div className="absolute inset-0 rounded-full" style={{ background: "radial-gradient(circle at 30% 30%, #4F794210, transparent 60%)" }} />
-                    <stat.icon className="w-4.5 h-4.5 relative" style={{ color: "#4F7942" }} />
+                  <div className="w-14 h-14 mx-auto mb-3 rounded-full flex items-center justify-center relative" style={{ background: "linear-gradient(135deg, #E5F1EE18, #FAF9F610)", border: "1px solid #E5F1EE30", boxShadow: "0 4px 20px rgba(229,241,238,0.10), inset 0 1px 0 #E5F1EE15" }}>
+                    <div className="absolute inset-0 rounded-full" style={{ background: "radial-gradient(circle at 30% 30%, #E5F1EE10, transparent 60%)" }} />
+                    <stat.icon className="w-6 h-6 relative" style={{ color: "#E5F1EE" }} />
                   </div>
-                  <p className="text-2xl font-bold mb-1 tracking-tight" style={{ color: "#FAF9F6", fontFamily: "'Playfair Display', Georgia, serif", textShadow: "0 2px 8px rgba(0,0,0,0.15)" }}>{stat.value}</p>
-                  <p className="text-[9px] uppercase tracking-[0.25em]" style={{ color: "#4F7942", letterSpacing: "0.25em" }}>{stat.label}</p>
+                  <p className="text-2xl font-bold mb-1 tracking-tight" style={{ color: "#FAF9F6", fontFamily: "'Playfair Display', Georgia, serif" }}>{stat.value}</p>
+                  <p className="text-[10px] uppercase tracking-[0.25em]" style={{ color: "#E5F1EE", letterSpacing: "0.25em" }}>{stat.label}</p>
                 </div>
               </Fragment>
             ))}
