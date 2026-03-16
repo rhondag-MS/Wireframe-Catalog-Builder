@@ -136,7 +136,10 @@ export default function AspenGolfMemberships() {
                 </div>
               </div>
               <div className={i % 2 === 1 ? "lg:order-1" : ""}>
-                <p className="text-[#4F7942] text-sm tracking-[0.3em] uppercase mb-2">{tier.tagline}</p>
+                <span className="text-6xl font-bold text-[#4F7942]" style={{ fontFamily: "'Playfair Display', Georgia, serif", opacity: 0.3 }}>
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                <p className="text-[#4F7942] text-sm tracking-[0.3em] uppercase mb-2 mt-2">{tier.tagline}</p>
                 <h3 className="text-3xl text-[#1B3022] mb-2" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{tier.title}</h3>
                 <div className="flex items-baseline gap-1 mb-6">
                   <span className="text-2xl text-[#4F7942]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{tier.price}</span>
@@ -144,7 +147,7 @@ export default function AspenGolfMemberships() {
                 </div>
                 <LeafDivider />
                 <p className="text-[#9BA19C] leading-relaxed text-lg mb-6 mt-4">{tier.description}</p>
-                <ul className="space-y-2.5 mb-8">
+                <ul className="grid grid-cols-2 gap-x-4 gap-y-2.5 mb-8">
                   {tier.features.map((f) => (
                     <li key={f} className="flex items-center gap-3">
                       <div className="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0" style={{ backgroundColor: "#4F794215" }}>
