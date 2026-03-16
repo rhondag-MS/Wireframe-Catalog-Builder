@@ -25,7 +25,7 @@ const courseImages = [
     caption: "Signature par-3 island green",
   },
   {
-    src: "https://images.unsplash.com/photo-1592919505780-303950717480?w=1200&h=600&fit=crop&q=80",
+    src: "https://images.unsplash.com/photo-1495819903255-00fdfa38a8de?w=1200&h=600&fit=crop&q=80",
     caption: "Tree-lined fairway on the back nine",
   },
   {
@@ -37,7 +37,7 @@ const courseImages = [
     caption: "Lakeside approach on hole 17",
   },
   {
-    src: "https://images.unsplash.com/photo-1600166898405-da9535204843?w=1200&h=600&fit=crop&q=80",
+    src: "https://images.unsplash.com/photo-1622819584099-e04ccb14e8a7?w=1200&h=600&fit=crop&q=80",
     caption: "Sunset over the championship course",
   },
 ];
