@@ -1,6 +1,7 @@
 import { Phone, ArrowRight, Check } from "lucide-react";
 import GolfTabs from "../golf-shared/GolfTabs";
 import GolfBallDivider from "../golf-shared/GolfBallDivider";
+import sunsetBg from "@assets/Golf_Course_Sunset_1773682012371.jpg";
 
 const golfPackages = [
   {
@@ -209,7 +210,7 @@ export default function AspenGolfPackages() {
       <section className="relative py-20 px-8 overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src="https://images.unsplash.com/photo-1622819584099-e04ccb14e8a7?w=1600&h=800&fit=crop&q=80"
+            src={sunsetBg}
             alt="Golf course at sunset"
             className="w-full h-full object-cover"
           />
