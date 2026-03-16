@@ -39,22 +39,22 @@ const packages = [
 
 export default function AspenSignature() {
   return (
-    <div className="min-h-screen bg-[#FBF9F6]">
-      <header className="bg-white sticky top-12 z-50 border-b border-gray-100">
+    <div className="min-h-screen" style={{ backgroundColor: "#E5F1EE" }}>
+      <header className="sticky top-12 z-50 border-b" style={{ backgroundColor: "#FAF9F6", borderColor: "#9BA19C30" }}>
         <div className="max-w-7xl mx-auto px-8 h-16 flex items-center justify-between">
-          <div className="text-[#2C2418]">
-            <span className="block text-[9px] tracking-[0.2em] text-[#E5989B] uppercase" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Hotel</span>
+          <div className="text-[#1B3022]">
+            <span className="block text-[9px] tracking-[0.2em] text-[#4F7942] uppercase" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Hotel</span>
             <span className="text-2xl tracking-wide uppercase" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
               Esc<span className="text-lg">A</span>pe
             </span>
           </div>
           <div className="hidden md:flex items-center gap-7">
-            <nav className="flex items-center gap-7 text-[12px] text-gray-600">
+            <nav className="flex items-center gap-7 text-[12px] text-[#9BA19C]">
               {["Our Hotel", "Rooms", "Specials", "Meetings", "Weddings", "Explore Nearby", "Gallery"].map((item) => (
-                <a key={item} href="#" className="hover:text-gray-900 transition">{item}</a>
+                <a key={item} href="#" className="hover:text-[#1B3022] transition">{item}</a>
               ))}
             </nav>
-            <div className="flex items-center gap-1.5 text-gray-600">
+            <div className="flex items-center gap-1.5 text-[#9BA19C]">
               <Phone className="w-3.5 h-3.5" />
               <span className="text-[13px]">888-666-1234</span>
             </div>
@@ -64,16 +64,16 @@ export default function AspenSignature() {
 
       <section className="py-12 px-8">
         <div className="max-w-4xl mx-auto text-center">
-          <p className="text-[#8B7355] text-sm tracking-[0.3em] uppercase mb-4">Championship Golf</p>
-          <h1 className="text-5xl md:text-7xl text-[#2C2418] mb-6 leading-[1.1]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
+          <p className="text-[#4F7942] text-sm tracking-[0.3em] uppercase mb-4">Championship Golf</p>
+          <h1 className="text-5xl md:text-7xl text-[#1B3022] mb-6 leading-[1.1]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
             A Course<br />Worth the Journey
           </h1>
           <div className="flex items-center gap-4 justify-center mb-5">
-            <div className="w-12 h-px bg-[#8B7355]" />
-            <span className="text-xs tracking-[0.3em] text-[#8B7355] uppercase">18 Holes · Par 72</span>
-            <div className="w-12 h-px bg-[#8B7355]" />
+            <div className="w-12 h-px" style={{ backgroundColor: "#9BA19C" }} />
+            <span className="text-xs tracking-[0.3em] text-[#9BA19C] uppercase">18 Holes · Par 72</span>
+            <div className="w-12 h-px" style={{ backgroundColor: "#9BA19C" }} />
           </div>
-          <p className="text-[#8B7355] text-lg max-w-xl mx-auto leading-relaxed italic" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
+          <p className="text-[#9BA19C] text-lg max-w-xl mx-auto leading-relaxed italic" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
             "Golf is the closest game to the game we call life."
           </p>
         </div>
@@ -85,15 +85,15 @@ export default function AspenSignature() {
         </div>
       </section>
 
-      <section className="py-4 px-8 bg-[#FBF9F6]">
+      <section className="py-4 px-8" style={{ backgroundColor: "#E5F1EE" }}>
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center justify-between">
             {courseDetails.map((d, i) => (
               <div key={d.label} className="flex items-center gap-8">
-                {i > 0 && <div className="w-px h-10 bg-[#2C2418]/15" />}
+                {i > 0 && <div className="w-px h-10" style={{ backgroundColor: "#1B302215" }} />}
                 <div className="text-center">
-                  <p className="text-2xl text-[#2C2418]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{d.value}</p>
-                  <p className="text-[10px] text-[#8B7355] tracking-[0.25em] uppercase mt-0.5">{d.label}</p>
+                  <p className="text-2xl text-[#1B3022]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{d.value}</p>
+                  <p className="text-[10px] text-[#9BA19C] tracking-[0.25em] uppercase mt-0.5">{d.label}</p>
                 </div>
               </div>
             ))}
@@ -101,9 +101,9 @@ export default function AspenSignature() {
         </div>
       </section>
 
-      <nav className="border-b border-gray-200 bg-white sticky top-[108px] z-40">
+      <nav className="border-b sticky top-[108px] z-40" style={{ backgroundColor: "#FAF9F6", borderColor: "#9BA19C30" }}>
         <div className="max-w-5xl mx-auto px-8 flex items-center gap-10">
-          <GolfTabs activeIndex={0} versionId="aspen" activeColor="#2C2418" inactiveColor="#8B7355" />
+          <GolfTabs activeIndex={0} versionId="aspen" activeColor="#1B3022" inactiveColor="#9BA19C" />
         </div>
       </nav>
 
@@ -115,10 +115,10 @@ export default function AspenSignature() {
                 <img src={ch.image} alt={ch.title} className="w-full h-[450px] object-cover" />
               </div>
               <div className={i % 2 === 1 ? "lg:order-1" : ""}>
-                <span className="text-6xl font-bold text-[#FFCDB2]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{ch.number}</span>
-                <h2 className="text-3xl text-[#2C2418] mt-2 mb-6" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{ch.title}</h2>
-                <p className="text-[#8B7355] leading-relaxed text-lg mb-6">{ch.body}</p>
-                <a href="#" className="inline-flex items-center gap-2 text-[#8B7355] text-sm tracking-wider uppercase hover:text-[#2C2418] transition">
+                <span className="text-6xl font-bold text-[#4F7942]" style={{ fontFamily: "'Playfair Display', Georgia, serif", opacity: 0.3 }}>{ch.number}</span>
+                <h2 className="text-3xl text-[#1B3022] mt-2 mb-6" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{ch.title}</h2>
+                <p className="text-[#9BA19C] leading-relaxed text-lg mb-6">{ch.body}</p>
+                <a href="#" className="inline-flex items-center gap-2 text-[#4F7942] text-sm tracking-wider uppercase hover:text-[#1B3022] transition">
                   Learn More <ArrowRight className="w-4 h-4" />
                 </a>
               </div>
@@ -127,21 +127,21 @@ export default function AspenSignature() {
         </section>
       ))}
 
-      <div className="h-8 bg-gradient-to-b from-[#FBF9F6] to-[#E0EDEA]" />
+      <div className="h-8" style={{ background: "linear-gradient(180deg, #E5F1EE, #FAF9F6)" }} />
 
-      <section className="py-10 px-8 bg-[#E0EDEA]">
+      <section className="py-10 px-8" style={{ backgroundColor: "#FAF9F6" }}>
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-8">
-            <p className="text-[#8B7355] text-sm tracking-[0.3em] uppercase mb-4">Play Your Way</p>
-            <h2 className="text-3xl text-[#2C2418]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Golf Packages</h2>
+            <p className="text-[#4F7942] text-sm tracking-[0.3em] uppercase mb-4">Play Your Way</p>
+            <h2 className="text-3xl text-[#1B3022]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Golf Packages</h2>
           </div>
           <div className="grid md:grid-cols-3 gap-8">
             {packages.map((pkg) => (
-              <div key={pkg.name} className="bg-white p-8">
-                <h3 className="text-lg font-bold text-[#2C2418] mb-2" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{pkg.name}</h3>
-                <p className="text-2xl text-[#8B7355] mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{pkg.price}<span className="text-sm"> / person</span></p>
-                <p className="text-sm text-[#8B7355] leading-relaxed mb-6">{pkg.description}</p>
-                <a href="#" className="text-sm text-[#8B7355] tracking-wider uppercase hover:text-[#2C2418] transition inline-flex items-center gap-2">
+              <div key={pkg.name} className="p-8" style={{ backgroundColor: "#E5F1EE" }}>
+                <h3 className="text-lg font-bold text-[#1B3022] mb-2" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{pkg.name}</h3>
+                <p className="text-2xl text-[#4F7942] mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{pkg.price}<span className="text-sm"> / person</span></p>
+                <p className="text-sm text-[#9BA19C] leading-relaxed mb-6">{pkg.description}</p>
+                <a href="#" className="text-sm text-[#4F7942] tracking-wider uppercase hover:text-[#1B3022] transition inline-flex items-center gap-2">
                   Book Now <ArrowRight className="w-3.5 h-3.5" />
                 </a>
               </div>
@@ -150,76 +150,76 @@ export default function AspenSignature() {
         </div>
       </section>
 
-      <div className="h-8 bg-gradient-to-b from-[#E0EDEA] to-[#FBF9F6]" />
+      <div className="h-8" style={{ background: "linear-gradient(180deg, #FAF9F6, #E5F1EE)" }} />
 
       <section className="py-10 px-8">
         <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-10 items-center">
           <img src="https://images.unsplash.com/photo-1593111774240-d529f12cf4bb?w=700&h=500&fit=crop&q=80" alt="Pro shop" className="w-full h-[350px] object-cover" />
           <div>
-            <span className="text-6xl font-bold text-[#FFCDB2]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>04</span>
-            <h2 className="text-3xl text-[#2C2418] mt-2 mb-6" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>The Pro Shop</h2>
-            <p className="text-[#8B7355] leading-relaxed mb-6">
+            <span className="text-6xl font-bold text-[#4F7942]" style={{ fontFamily: "'Playfair Display', Georgia, serif", opacity: 0.3 }}>04</span>
+            <h2 className="text-3xl text-[#1B3022] mt-2 mb-6" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>The Pro Shop</h2>
+            <p className="text-[#9BA19C] leading-relaxed mb-6">
               Our fully stocked pro shop carries the latest equipment, apparel, and accessories
               from top brands. Our knowledgeable staff can help with club fitting, regripping,
               and personalized recommendations to elevate your game.
             </p>
-            <a href="#" className="inline-block bg-[#E5989B] text-[#2C2418] border border-[#E5989B] px-8 py-3 text-[12px] tracking-[0.2em] uppercase hover:bg-[#FFB4A2] transition">
+            <a href="#" className="inline-block text-[#FAF9F6] px-8 py-3 text-[12px] tracking-[0.2em] uppercase hover:opacity-90 transition" style={{ backgroundColor: "#4F7942" }}>
               Book a Tee Time
             </a>
           </div>
         </div>
       </section>
 
-      <div className="h-8 bg-gradient-to-b from-[#FBF9F6] to-[#E0EDEA]" />
+      <div className="h-8" style={{ background: "linear-gradient(180deg, #E5F1EE, #FAF9F6)" }} />
 
-      <section className="py-10 px-8 bg-[#E0EDEA]">
+      <section className="py-10 px-8" style={{ backgroundColor: "#FAF9F6" }}>
         <div className="max-w-4xl mx-auto text-center">
-          <Quote className="w-10 h-10 text-[#E0EDEA] mx-auto mb-4" />
-          <p className="text-xl italic text-[#2C2418] mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
+          <Quote className="w-10 h-10 text-[#9BA19C] mx-auto mb-4" style={{ opacity: 0.3 }} />
+          <p className="text-xl italic text-[#1B3022] mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
             "The course at Hotel Escape is a hidden gem. Challenging yet fair, beautifully maintained,
             and the views from the back nine are simply breathtaking."
           </p>
-          <p className="text-sm text-[#8B7355]">— Golf Digest, Regional Best</p>
+          <p className="text-sm text-[#9BA19C]">— Golf Digest, Regional Best</p>
         </div>
       </section>
 
-      <div className="h-8 bg-gradient-to-b from-[#E0EDEA] to-[#FBF9F6]" />
+      <div className="h-8" style={{ background: "linear-gradient(180deg, #FAF9F6, #1B3022)" }} />
 
-      <footer className="bg-[#E5989B] pt-14 pb-0">
+      <footer className="pt-14 pb-0" style={{ backgroundColor: "#1B3022" }}>
         <div className="max-w-5xl mx-auto px-8">
           <div className="grid md:grid-cols-2 gap-12 mb-12">
             <div>
               <div className="mb-6">
-                <span className="block text-[9px] tracking-[0.2em] text-[#4A3728] uppercase" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Hotel</span>
-                <span className="text-3xl text-[#2C2418]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Escape</span>
+                <span className="block text-[9px] tracking-[0.2em] text-[#4F7942] uppercase" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Hotel</span>
+                <span className="text-3xl text-[#FAF9F6]" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Escape</span>
               </div>
-              <p className="text-sm text-[#4A3728] leading-relaxed mb-4">
+              <p className="text-sm text-[#9BA19C] leading-relaxed mb-4">
                 322 Street Name, City, State 12345<br />
                 Reservations: 123-456-789<br />
                 Email: example@email.com
               </p>
-              <div className="flex gap-4 text-[#4A3728] text-sm">
+              <div className="flex gap-4 text-[#9BA19C] text-sm">
                 {["f", "X", "ig", "P", "yt"].map((s) => (
-                  <a key={s} href="#" className="hover:text-[#2C2418] transition">{s}</a>
+                  <a key={s} href="#" className="w-8 h-8 rounded-full flex items-center justify-center transition hover:opacity-70" style={{ backgroundColor: "#4F794215", border: "1px solid #4F794220" }}>{s}</a>
                 ))}
               </div>
             </div>
             <div>
-              <h3 className="text-xl italic text-[#2C2418] mb-6 leading-snug" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
+              <h3 className="text-xl italic text-[#FAF9F6] mb-6 leading-snug" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
                 Subscribe To Receive Our Latest News And Information
               </h3>
               <div className="flex gap-3 mb-4">
-                <input type="text" placeholder="NAME" className="flex-1 bg-white/30 border border-[#4A3728]/30 text-[#2C2418] text-sm py-2.5 px-3 placeholder:text-[#4A3728]/60 outline-none" />
-                <input type="email" placeholder="EMAIL ADDRESS" className="flex-1 bg-white/30 border border-[#4A3728]/30 text-[#2C2418] text-sm py-2.5 px-3 placeholder:text-[#4A3728]/60 outline-none" />
+                <input type="text" placeholder="NAME" className="flex-1 border text-sm py-2.5 px-3 outline-none" style={{ backgroundColor: "#FAF9F610", borderColor: "#9BA19C30", color: "#FAF9F6" }} />
+                <input type="email" placeholder="EMAIL ADDRESS" className="flex-1 border text-sm py-2.5 px-3 outline-none" style={{ backgroundColor: "#FAF9F610", borderColor: "#9BA19C30", color: "#FAF9F6" }} />
               </div>
-              <button className="bg-[#2C2418] text-white px-6 py-2 text-[12px] font-semibold tracking-wider hover:bg-[#3D2E1E] transition">Submit</button>
+              <button className="px-6 py-2 text-[12px] font-semibold tracking-wider transition" style={{ backgroundColor: "#4F7942", color: "#FAF9F6" }}>Submit</button>
             </div>
           </div>
         </div>
-        <div className="border-t border-[#4A3728]/20">
-          <div className="max-w-5xl mx-auto px-8 py-4 flex flex-wrap items-center justify-center gap-6 text-[11px] text-[#4A3728] tracking-wider uppercase">
+        <div className="border-t" style={{ borderColor: "#4F794220" }}>
+          <div className="max-w-5xl mx-auto px-8 py-4 flex flex-wrap items-center justify-center gap-6 text-[11px] text-[#9BA19C] tracking-wider uppercase">
             {["Contact", "Press", "Blog", "FAQs", "Event Calendar", "Privacy Policy", "Accessibility", "Sitemap"].map((l) => (
-              <a key={l} href="#" className="hover:text-[#2C2418] transition">{l}</a>
+              <a key={l} href="#" className="hover:text-[#FAF9F6] transition">{l}</a>
             ))}
           </div>
         </div>
