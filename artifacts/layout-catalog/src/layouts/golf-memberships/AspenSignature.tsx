@@ -234,11 +234,11 @@ export default function AspenGolfMemberships() {
       <section className="relative py-20 px-8 overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src="https://images.unsplash.com/photo-1500932334607-affbd100c637?w=1600&h=800&fit=crop&q=80"
-            alt="Golf course fairway at sunset"
+            src="https://images.unsplash.com/photo-1535131749006-b7f58c99034b?w=1600&h=800&fit=crop&q=80"
+            alt="Golf course fairway"
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0" style={{ background: "linear-gradient(to right, #1B3022E6 0%, #1B3022CC 50%, #1B302280 100%)" }} />
+          <div className="absolute inset-0" style={{ background: "linear-gradient(to right, #1B3022C0 0%, #1B302290 50%, #1B302250 100%)" }} />
         </div>
         <div className="max-w-3xl mx-auto relative">
           <LeafDecoration className="w-14 h-10 mb-6 opacity-50" />
