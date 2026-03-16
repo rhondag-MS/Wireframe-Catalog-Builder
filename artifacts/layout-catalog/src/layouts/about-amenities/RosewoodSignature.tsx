@@ -176,8 +176,8 @@ export default function RosewoodSignature() {
           <div className="flex items-center">
             <div>
               <div className="flex items-center gap-2 mb-4">
-                <div className="w-8 h-8 bg-[#E8EDF5] flex items-center justify-center">
-                  <Accessibility className="w-4 h-4 text-[#343A50]" />
+                <div className="w-8 h-8 bg-[#4A5168]/10 flex items-center justify-center">
+                  <Accessibility className="w-4 h-4 text-[#4A5168]" />
                 </div>
                 <h2 className="text-2xl font-bold text-gray-900">Accessibility</h2>
               </div>
@@ -187,7 +187,7 @@ export default function RosewoodSignature() {
               </p>
               <a
                 href="#"
-                className="inline-block bg-[#343A50] text-white px-6 py-3 text-sm font-semibold tracking-wider uppercase hover:bg-[#272C3D] transition"
+                className="inline-block bg-[#4A5168] text-white px-6 py-3 text-sm font-semibold tracking-wider uppercase hover:bg-[#3D4459] transition"
               >
                 View All ADA Rooms
               </a>
@@ -213,10 +213,10 @@ export default function RosewoodSignature() {
 
       <footer className="relative bg-[#343A50] text-white">
         <div
-          className="absolute inset-0 opacity-[0.08]"
+          className="absolute inset-0 opacity-[0.03]"
           style={{
-            backgroundImage: `url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='1' fill-rule='evenodd'%3E%3Cpolygon points='10 0 20 10 10 20 0 10'/%3E%3C/g%3E%3C/svg%3E")`,
-            backgroundSize: "16px 16px",
+            backgroundImage: `url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M12 0l12 12-12 12L0 12z' fill='none' stroke='%23ffffff' stroke-width='0.5'/%3E%3Cpath d='M12 4l8 8-8 8-8-8z' fill='none' stroke='%23ffffff' stroke-width='0.3'/%3E%3C/svg%3E")`,
+            backgroundSize: "24px 24px",
           }}
         />
         <div className="relative z-10">
