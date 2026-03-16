@@ -25,10 +25,6 @@ const courseImages = [
     caption: "Signature par-3 island green",
   },
   {
-    src: "https://images.unsplash.com/photo-1596727362302-b8d891c42ab8?w=1200&h=600&fit=crop&q=80",
-    caption: "Tree-lined fairway on the back nine",
-  },
-  {
     src: "https://images.unsplash.com/photo-1593111774240-d529f12cf4bb?w=1200&h=600&fit=crop&q=80",
     caption: "Morning dew on the practice green",
   },
