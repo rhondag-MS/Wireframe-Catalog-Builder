@@ -154,10 +154,13 @@ export default function RedwoodSignature() {
           </div>
           <div>
             <h2 className="text-3xl font-light text-[#3D4A3A] mb-4">Inclusive hospitality for every guest.</h2>
-            <p className="text-[#3D4A3A]/60 leading-relaxed">
+            <p className="text-[#3D4A3A]/60 leading-relaxed mb-6">
               We are committed to an inclusive experience. Our property features ADA-compliant rooms,
               accessible common areas, and trained staff to assist all guests.
             </p>
+            <a href="#" className="inline-flex items-center gap-2 bg-[#C2703E] hover:bg-[#A85E33] text-white px-6 py-3 text-xs font-bold tracking-wider uppercase transition">
+              View All ADA Rooms <ArrowRight className="w-3.5 h-3.5" />
+            </a>
           </div>
         </div>
       </section>
