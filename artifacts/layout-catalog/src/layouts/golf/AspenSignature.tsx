@@ -136,11 +136,11 @@ export default function AspenSignature() {
           </div>
           <div className="grid md:grid-cols-3 gap-8">
             {packages.map((pkg) => (
-              <div key={pkg.name} className="p-8" style={{ backgroundColor: "#E5F1EE" }}>
-                <h3 className="text-lg font-bold text-[#1B3022] mb-2" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{pkg.name}</h3>
-                <p className="text-2xl text-[#4F7942] mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{pkg.price}<span className="text-sm"> / person</span></p>
-                <p className="text-sm text-[#5C6660] leading-relaxed mb-6">{pkg.description}</p>
-                <a href="#" className="text-sm text-[#4F7942] tracking-wider uppercase hover:text-[#1B3022] transition inline-flex items-center gap-2">
+              <div key={pkg.name} className="p-8" style={{ backgroundColor: "#1B3022" }}>
+                <h3 className="text-lg font-bold text-[#FAF9F6] mb-2" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{pkg.name}</h3>
+                <p className="text-2xl text-[#E5F1EE] mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{pkg.price}<span className="text-sm text-[#9BA19C]"> / person</span></p>
+                <p className="text-sm text-[#9BA19C] leading-relaxed mb-6">{pkg.description}</p>
+                <a href="#" className="text-sm text-[#4F7942] tracking-wider uppercase hover:text-[#E5F1EE] transition inline-flex items-center gap-2">
                   Book Now <ArrowRight className="w-3.5 h-3.5" />
                 </a>
               </div>

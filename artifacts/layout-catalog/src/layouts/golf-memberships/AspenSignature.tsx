@@ -150,21 +150,15 @@ export default function AspenGolfMemberships() {
             Find Your Perfect Fit
           </h2>
           <div className="grid md:grid-cols-3 gap-6">
-            {membershipTiers.map((tier, i) => (
+            {membershipTiers.map((tier) => (
               <div
                 key={tier.title}
                 className="p-8 relative"
-                style={{
-                  backgroundColor: i === 2 ? "#1B3022" : "#E5F1EE",
-                  border: i === 2 ? "none" : "1px solid #9BA19C20",
-                }}
+                style={{ backgroundColor: "#1B3022" }}
               >
-                {i === 2 && (
-                  <div className="absolute top-0 left-0 right-0 h-1" style={{ background: "linear-gradient(90deg, #4F7942, #9BA19C, #4F7942)" }} />
-                )}
                 <p
                   className="text-xs tracking-[0.2em] uppercase mb-2"
-                  style={{ color: i === 2 ? "#4F7942" : "#4F7942" }}
+                  style={{ color: "#4F7942" }}
                 >
                   {tier.tagline}
                 </p>
@@ -172,7 +166,7 @@ export default function AspenGolfMemberships() {
                   className="text-xl mb-3"
                   style={{
                     fontFamily: "'Playfair Display', Georgia, serif",
-                    color: i === 2 ? "#FAF9F6" : "#1B3022",
+                    color: "#FAF9F6",
                   }}
                 >
                   {tier.title}
@@ -181,7 +175,7 @@ export default function AspenGolfMemberships() {
                   className="text-3xl mb-1"
                   style={{
                     fontFamily: "'Playfair Display', Georgia, serif",
-                    color: i === 2 ? "#E5F1EE" : "#4F7942",
+                    color: "#E5F1EE",
                   }}
                 >
                   {tier.price}
@@ -193,7 +187,7 @@ export default function AspenGolfMemberships() {
                   href="#"
                   className="inline-block w-full text-center px-6 py-3 text-[12px] tracking-[0.2em] uppercase transition hover:opacity-90"
                   style={{
-                    backgroundColor: i === 2 ? "#4F7942" : "#1B3022",
+                    backgroundColor: "#4F7942",
                     color: "#FAF9F6",
                   }}
                 >
