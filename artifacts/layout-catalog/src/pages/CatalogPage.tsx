@@ -81,7 +81,15 @@ export default function CatalogPage() {
                       }`} />
                     </div>
                     <p className={`text-sm mb-3 ${version.isIframe ? "text-gray-400" : "text-gray-500"}`}>
-                      {version.description}
+                      {(() => {
+                        const match = version.description.match(/^(.+?)\s+(style|layout|design)\s+with\s/i);
+                        if (match) {
+                          const boldPart = match[1];
+                          const rest = version.description.slice(boldPart.length);
+                          return <><strong className="font-semibold text-gray-700">{boldPart}</strong>{rest}</>;
+                        }
+                        return version.description;
+                      })()}
                     </p>
                     <div className="flex flex-wrap gap-1.5">
                       {version.tags.map((tag) => (
