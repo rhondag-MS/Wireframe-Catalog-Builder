@@ -1,5 +1,6 @@
 import { ArrowDown, Menu, Phone, ArrowRight } from "lucide-react";
 import GolfTabs from "../golf-shared/GolfTabs";
+import experienceFillImg from "@assets/image_1777394574529.png";
 
 const courseDetails = [
   { label: "Holes", value: "18" },
@@ -16,6 +17,7 @@ const golfImages = [
   { image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&h=1000&fit=crop&q=80", title: "The 19th Hole", span: "row-span-2" },
   { image: "https://images.unsplash.com/photo-1592919505780-303950717480?w=800&h=500&fit=crop&q=80", title: "Practice Range" },
   { image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&h=500&fit=crop&q=80", title: "Clubhouse" },
+  { image: experienceFillImg, title: "Course Panorama" },
 ];
 
 const packages = [
